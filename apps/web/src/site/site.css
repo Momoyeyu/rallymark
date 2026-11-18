@@ -6,6 +6,7 @@
 }
 .landing-intro {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: center;
   gap: clamp(24px, 4svh, 40px);
   min-height: calc(100svh - 88px);
