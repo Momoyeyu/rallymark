@@ -29,13 +29,23 @@ test('homepage exposes upload and preview without an admin entry across mobile s
       await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
     ).toBeTruthy();
     for (const selector of [
+      '.landing',
       '.app-header',
       '.landing-hero',
       '.landing-showcase',
       '.landing-footer',
     ]) {
-      const box = (await page.locator(selector).boundingBox())!;
-      expect(Math.abs(box.x + box.width / 2 - width / 2)).toBeLessThanOrEqual(1);
+      await expect
+        .poll(
+          () =>
+            page.locator(selector).evaluate((section) => {
+              const { x, width } = section.getBoundingClientRect();
+              const body = document.body.getBoundingClientRect();
+              return Math.abs(x + width / 2 - (body.x + body.width / 2));
+            }),
+          { message: `${selector} is centered in the ${width}px content viewport` },
+        )
+        .toBeLessThanOrEqual(1);
     }
   }
   await page.getByRole('link', { name: '上传视频', exact: true }).click();

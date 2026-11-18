@@ -389,6 +389,8 @@ test('round pages remain complete and the custom timeline supports keyboard seek
   await expect
     .poll(() => page.locator('video').evaluate((v) => (v as HTMLVideoElement).currentTime))
     .toBeGreaterThanOrEqual(7.7);
+  await page.getByRole('button', { name: '暂停', exact: true }).click();
+  await expect(page.getByRole('button', { name: '播放', exact: true })).toBeVisible();
   const range = page.getByLabel('视频进度', { exact: true });
   await range.fill('3');
   await expect(range).toHaveValue('3');

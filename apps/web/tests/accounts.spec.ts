@@ -26,8 +26,9 @@ test('guest upload dialog dismisses outside, opens the picker and offers login w
   const dialog = page.getByRole('dialog');
   await upload.press('Enter');
   await expect(dialog).toContainText('退出页面后');
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
-  await page.mouse.click(8, 8);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  const bounds = (await dialog.boundingBox())!;
+  await page.mouse.click(bounds.x + bounds.width / 2, bounds.y / 2);
   await expect(dialog).toBeHidden();
   await expect(upload).toBeFocused();
   await upload.click();
