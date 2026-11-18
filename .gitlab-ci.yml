@@ -1,0 +1,59 @@
+stages: [verify]
+variables:
+  ENVIRONMENT: test
+  PIP_INDEX_URL: https://pypi.tuna.tsinghua.edu.cn/simple
+  PIP_DEFAULT_TIMEOUT: '30'
+  PIP_DISABLE_PIP_VERSION_CHECK: '1'
+  UV_CACHE_DIR: $CI_PROJECT_DIR/.cache/uv
+  UV_PYTHON_INSTALL_DIR: $CI_PROJECT_DIR/.cache/python
+  UV_PYTHON_INSTALL_MIRROR: https://gh-proxy.org/https://github.com/astral-sh/python-build-standalone/releases/download
+  POSTGRES_DB: rallymark_test
+  POSTGRES_USER: postgres
+  POSTGRES_PASSWORD: test-only-password
+  DATABASE_URL: postgresql+psycopg://postgres:test-only-password@postgres:5432/rallymark_test
+  TEST_DATABASE_URL: postgresql+psycopg://postgres:test-only-password@postgres:5432/rallymark_test
+  INTERNAL_TOKEN: ci-only-internal-token-not-for-deployment
+  CONFIG_PATH: $CI_PROJECT_DIR/deploy/config.dev.yaml
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == 'web'
+python:
+  stage: verify
+  image: python:3.12-slim-bookworm
+  services: ['postgres:17-alpine']
+  before_script:
+    - pip install uv==0.13.7
+    - sed -i "s@http://deb.debian.org/debian@https://mirrors.tuna.tsinghua.edu.cn/debian@g" /etc/apt/sources.list.d/debian.sources
+    - apt-get -o Acquire::Retries=2 -o Acquire::https::Timeout=20 update && apt-get install -y --no-install-recommends ffmpeg
+  script:
+    - python3 -m unittest discover -s tests -p "test_*.py"
+    - cd services/api && uv sync --frozen && uv run ruff check . && uv run ruff format --check . && uv run pytest -q
+    - cd ../algorithm && uv sync --frozen && uv run ruff check . && uv run ruff format --check . && uv run pytest -q
+    - cd ../.. && services/algorithm/.venv/bin/ruff check scripts/experiments && services/algorithm/.venv/bin/ruff format --check scripts/experiments
+    - services/algorithm/.venv/bin/python -m pytest scripts/experiments/tests -q
+  cache:
+    key: python-locks
+    paths: [.cache/uv/, .cache/python/]
+web:
+  stage: verify
+  image: node:24-bookworm
+  variables:
+    PLAYWRIGHT_BROWSERS_PATH: $CI_PROJECT_DIR/.cache/ms-playwright
+  cache:
+    key:
+      files: [apps/web/pnpm-lock.yaml]
+    paths: [.cache/ms-playwright/, .cache/uv/, .cache/python/]
+  before_script:
+    - sed -i "s@http://deb.debian.org/debian@https://mirrors.tuna.tsinghua.edu.cn/debian@g" /etc/apt/sources.list.d/debian.sources
+    - apt-get -o Acquire::Retries=2 -o Acquire::https::Timeout=20 update && apt-get install -y --no-install-recommends python3 python3-pip ffmpeg
+    - pip3 install --break-system-packages uv==0.13.7
+    - corepack enable
+  script:
+    - cd apps/web
+    - pnpm install --frozen-lockfile
+    - pnpm check && pnpm test && pnpm build
+    - pnpm exec playwright install --with-deps --only-shell chromium
+    - pnpm test:e2e
+    - cd ../.. && uv sync --project services/api --frozen && python3 scripts/contracts.py --check

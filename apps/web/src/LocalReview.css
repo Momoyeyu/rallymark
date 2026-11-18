@@ -1,0 +1,6 @@
+.local-review .workspace-actions {
+  width: min(100%, 480px);
+}
+.local-review .workspace-actions > .select-trigger {
+  flex: 1;
+}

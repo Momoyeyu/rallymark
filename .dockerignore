@@ -1,0 +1,16 @@
+.git
+.implementation
+.cache
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+**/*.egg-info
+.runtime
+backups
+.env
+**/dist
+**/test-results
+**/playwright-report

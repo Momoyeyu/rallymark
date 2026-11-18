@@ -1,40 +1,65 @@
 # RallyMark
 
-乒乓球比赛视频回合标记与复盘工具。识别比赛中的回合，记录起止时间，让用户按回合跳转观看。
+RallyMark identifies rallies in table-tennis match videos and lets viewers jump between them while playing the original video. The mobile-first interface supports guests and optional accounts.
 
-## 基本思想
+The [RallyMark ModelScope release](https://www.modelscope.ai/models/momoyeyu/rallymark) provides the weights used by GPU deployments. The inference pipeline builds on [yubodata's FTT dual-adapter TAD and scoreboard OCR release](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw). The [Apache License 2.0](LICENSE), [third-party notices](THIRD_PARTY_NOTICES.md), and [algorithm provenance](services/algorithm/vendor/PROVENANCE.md) describe attribution, modifications and component licenses.
 
-- 在原视频时间轴上标记回合，按顺序提供回合导航和跳转。
-- 播放原视频，通过时间标记减少复盘时查找回合的操作，省去剪辑重新编码的等待。
-- 支持自由拖动时间轴，识别遗漏或边界偏差时，可以直接查看前后内容。
-- 前端以手机端适配为高优先级，同时支持桌面端使用。
-- 采用 monorepo 管理前端、业务后端和算法服务，各部分可以独立部署。
+## First release
 
-## 算法路线
+Upload an MP4/MOV video using H.264 or HEVC, up to 500 MB and 15 minutes. Local format and size checks run before transfer. The business service handles any required media preparation before analysis. Previous and next buttons seek and play in one action. Automatic skipping is enabled by default, pauses after the final rally, and turns off when the viewer manually scrubs. Guests can keep up to five videos while their session is active. Signing in saves the current guest session's accessible videos to the account for cross-device review.
 
-- TAD 作为主要回合检测方法，输出候选区间与置信度。
-- 比分 OCR 作为辅助，提供起止时间线索，辅助判断相邻小片段是否属于同一回合。
-- 在实验 demo 中继续迭代后处理，重点处理需要融合的小片段，并评估融合后的边界与回合覆盖情况。
+TAD is the primary detector. Scoreboard OCR assists boundaries where the supported broadcast layout is recognized; other layouts receive a TAD-only result with a warning. Algorithm parameters live in deployment YAML, not user-facing controls. Experimental tuning continues in the independent FTT demo repository.
 
-## 项目组成
+See [media ingestion](docs/media-ingestion.md) for supported formats, conversion and recovery.
 
-- 前端负责视频提交、分析进度、时间标记、回合跳转与原视频播放。
-- 后端负责面向用户的 API、分析任务和业务逻辑，通过内部 API 调用算法服务。
-- 算法服务封装 GPU 推理与后处理，输出结构化回合标记，支持独立部署与后续扩容。
+Production analyzes compatible original video bytes without experimental frame-rate,
+resolution or bitrate compression. The deployed original-input preset uses Top-195,
+a nine-second neighborhood, protected Top-100 and a 5.25-second OCR lookback.
+Necessary MOV/HEVC compatibility preparation follows the media-ingestion policy.
 
-## 算法来源
+## Development
 
-基于 FTT dual-adapter TAD 与比分 OCR 实验 demo 开发。该 demo 包含实验代码、模型权重和样例数据，由算法侧单独维护。产品项目后续按需复用和封装其中的实现，并记录来源版本。
+~~~sh
+make setup
+make dev
+make check
+make test
+~~~
 
-[ModelScope 实验 demo](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw)
+The development Compose stack uses a fake algorithm runner. It requires Docker Compose 2.24.4 or newer. Run `make help` for commands. Choose the SSH deployment target in `.runtime/target.env` and the target's GPU and paths in its `.runtime/deploy.env`. Use `make deploy VERSION=<commit-sha>` to build and deploy on that host. A GPU deployment verifies local weights and fetches missing files from the pinned ModelScope release. Run `make weights` to prepare them ahead of time. Follow [operations](docs/operations.md) for setup, migration, cleanup, backup and rollback.
 
-## 当前状态
+For playback with existing original videos and analysis JSON, use [local review](apps/web/LOCAL_REVIEW.md). Only the web application runs; no API or GPU is required. [Offline evaluation](scripts/experiments/README.md) documents reproducible parameter searches.
 
-项目处于准备阶段，尚未实现前端、后端或算法服务。实验 demo 仍在调整，具体技术选型、接口与部署方案待后续确定。默认分支为 `master`。
+The [score-constrained follow-up](docs/20261113-003/report.md) records the FTT-first implementation, 11,653 configurations, six-match results and the maintained algorithm problem set.
 
-## 待办
+The [omission-first follow-up](docs/20261113-002/report.md) tests longer exclusion distances with protected TAD candidates and preserves GPU-free review metadata.
 
-- [ ] 迭代 TAD 与比分 OCR 的组合及片段融合后处理。
-- [ ] 确定回合标记的数据格式和可封装的算法版本。
-- [ ] 设计移动端优先的视频播放与回合导航流程。
-- [ ] 确定前端、业务后端与算法服务的实现方案。
+The [six-match parameter experiment](docs/20261113-001/report.md) records recall/F1 tradeoffs, held-out parameter selection, known boundary failures, and the local review data layout.
+
+## Structure
+
+| Directory | Responsibility |
+| --- | --- |
+| apps/web | React, TypeScript and mobile playback |
+| services/api | FastAPI sessions, uploads, tasks and media |
+| services/algorithm | Internal FastAPI job API, GPU worker and algorithm adapter |
+| contracts | API schema and generated client types |
+| deploy | Docker images, Compose and configuration |
+| scripts | Shared development and operator commands |
+
+See [architecture](docs/architecture.md) for service and persistence boundaries. [AGENTS.md](AGENTS.md) summarizes repository conventions. GitHub is the public source repository. Internal development and CI use GitLab.
+
+## Product routes
+
+- `/` — product homepage
+- `/app` — upload, analysis, video history and optional account settings
+- `/preview` — six read-only matches, independent of algorithm availability
+- `/admin` — authenticated video, storage and user management; no public navigation entry
+
+All routes use the same web service and port. Export preview pairs with
+`make preview-export`, then deploy the application normally. The initial management
+account is `admin` / `admin`; user changes and session revocation are available in
+the panel. See [administration](docs/administration.md) and
+[storage operations](docs/operations.md#video-storage-on-a-data-disk).
+
+Deployment GPU selection: `make gpu-config GPU_DEVICE=<list> GPU_COUNT=<count>`, then `make config-apply` or deploy. See [GPU startup configuration](docs/operations.md#selecting-gpus-at-deployment).
