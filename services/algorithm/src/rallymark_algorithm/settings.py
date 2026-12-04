@@ -16,6 +16,7 @@ class InferenceConfig(BaseModel):
     protect_top_m: int = Field(default=100, ge=0, le=200)
     min_duration_s: float = Field(default=0.5, ge=0, le=5)
     score_filter: bool = True
+    multi_game: bool = False
     fragment_gap_s: float = Field(default=1, ge=0, le=5)
     score_confidence: float = Field(default=0.8, ge=0, le=1)
     edge_window_s: float = Field(default=60, ge=0, le=120)

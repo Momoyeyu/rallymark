@@ -1253,6 +1253,16 @@
               }
             ]
           },
+          "queue": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/QueueInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "rallies": {
             "items": {
               "$ref": "#/components/schemas/Rally"
@@ -1608,6 +1618,25 @@
         ],
         "title": "Progress"
       },
+      "QueueInfo": {
+        "properties": {
+          "ahead": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Ahead"
+          },
+          "waiting_for_capacity": {
+            "type": "boolean",
+            "title": "Waiting For Capacity"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ahead",
+          "waiting_for_capacity"
+        ],
+        "title": "QueueInfo"
+      },
       "Quota": {
         "properties": {
           "used": {
@@ -1646,6 +1675,18 @@
           "end_s": {
             "type": "number",
             "title": "End S"
+          },
+          "game_index": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Game Index"
           },
           "score": {
             "anyOf": [

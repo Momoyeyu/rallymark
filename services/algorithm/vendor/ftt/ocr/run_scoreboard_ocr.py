@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Modified for RallyMark from yubodata/ftt-dual-adapter-tad-ocr-15raw to
-# add score-transition rules, layout options, and OCR provider selection.
+# add score-transition rules, layout options, OCR provider selection, and game counters.
 """Scoreboard-only rally baseline for 15_raw.MP4.
 
 This script never reads the rally ground truth. It uses the broadcast score
@@ -86,6 +86,32 @@ def read_score(ocr: RapidOCR, frame: np.ndarray) -> tuple[tuple[int, int] | None
     if len(rows) != 2:
         return None, 0.0
     return (rows["top"][0], rows["bottom"][0]), min(rows["top"][1], rows["bottom"][1])
+
+
+def read_counter_cells(ocr: RapidOCR, frame: np.ndarray) -> dict:
+    """Read the four white-on-dark cells with the existing text recognizer."""
+    cells = []
+    for x0, x1 in ((421, 464), (470, 531)):
+        for y0, y1 in ((16, 54), (59, 104)):
+            mask = (frame[y0:y1, x0:x1].min(axis=2) > 140).astype(np.uint8) * 255
+            x, y, width, height = cv2.boundingRect(mask)
+            if width < 4 or height < 5:
+                cells.append(None)
+                continue
+            digit = 255 - mask[y:y + height, x:x + width]
+            digit = cv2.copyMakeBorder(digit, 5, 5, 5, 5, cv2.BORDER_CONSTANT, value=255)
+            cells.append(cv2.cvtColor(digit, cv2.COLOR_GRAY2BGR))
+    if not any(cell is not None for cell in cells):
+        return {}
+    recognized, _ = ocr.text_rec([cell for cell in cells if cell is not None])
+    values = iter(recognized)
+    reads = [next(values) if cell is not None else ("", 0.0) for cell in cells]
+    result = {}
+    for name, pair, width in (("game_wins", reads[:2], 1), ("point_digits", reads[2:], 3)):
+        if all(re.fullmatch(r"\d{1,%d}" % width, value) for value, _ in pair):
+            result[name] = [int(value) for value, _ in pair]
+            result[name + "_confidence"] = round(min(float(q) for _, q in pair), 4)
+    return result
 
 
 def stable_states(observations: list[dict]) -> list[dict]:
@@ -179,6 +205,7 @@ def main() -> None:
     parser.add_argument("--reuse-observations", action="store_true",
                         help="Reapply score-state rules to previously saved OCR reads")
     parser.add_argument("--execution-provider", choices=["cpu", "cuda"], default="cpu")
+    parser.add_argument("--game-counters", action="store_true")
     args = parser.parse_args()
     started = time.perf_counter()
     args.out.mkdir(parents=True, exist_ok=True)
@@ -209,10 +236,11 @@ def main() -> None:
                 raise RuntimeError(f"Bad frame: {path}")
             visible, fraction = score_visible(frame)
             score, confidence = read_score(ocr, frame) if visible else (None, 0.0)
+            counters = read_counter_cells(ocr, frame) if visible and args.game_counters else {}
             observations.append({"t_s": round(index / FPS, 3), "visible": visible,
                                  "magenta_fraction": round(fraction, 4),
                                  "score": list(score) if score else None,
-                                 "ocr_confidence": round(confidence, 4)})
+                                 "ocr_confidence": round(confidence, 4), **counters})
     states = stable_states(observations)
     rallies = proposals(states, RALLY_DURATION_S)
     model_dir = Path(__import__("rapidocr_onnxruntime").__file__).parent / "models"
