@@ -36,6 +36,7 @@ class Rally(BaseModel):
     id: str
     start_s: float
     end_s: float
+    game_index: int | None = Field(default=None, ge=1, exclude_if=lambda value: value is None)
     score: str | None = None
     score_status: Literal["observed", "inferred", "unknown"] = "unknown"
 
