@@ -1676,6 +1676,18 @@
             "type": "number",
             "title": "End S"
           },
+          "game_index": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Game Index"
+          },
           "score": {
             "anyOf": [
               {

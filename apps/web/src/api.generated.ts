@@ -690,6 +690,8 @@ export interface components {
             start_s: number;
             /** End S */
             end_s: number;
+            /** Game Index */
+            game_index?: number | null;
             /** Score */
             score?: string | null;
             /**
