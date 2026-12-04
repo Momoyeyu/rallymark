@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1142" width="860" height="1142" role="img" aria-labelledby="title desc">
+  <title id="title">回合如何保留、合并或剔除</title>
+  <desc id="desc">单局与整片共用的回合融合流程。按置信度合并 TAD，加入 OCR，再筛选孤立候选。可靠计分锚点约束碎片合并和比分推断。缺少可靠证据时保留候选。最后检查原片时间区间，输出通过校验的回合。</desc>
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9.5" refY="6" orient="auto">
+      <path d="M2 1.8 L10 6 L2.3 10.1" fill="none" stroke="#20675c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #253d36; }
+    .folio { font-size: 16px; font-weight: 650; fill: #20675c; }
+    .heading { font-size: 30px; font-weight: 700; }
+    .name { font-size: 21px; font-weight: 650; }
+    .copy { font-size: 17px; fill: #435a51; }
+    .rule { fill: none; stroke: #b9c5b6; stroke-width: 1.5; }
+    .wire { fill: none; stroke: #20675c; stroke-width: 2.15; stroke-linejoin: round; stroke-linecap: round; }
+    .transfer { marker-end: url(#tip); }
+    .paper { stroke: #6b8276; fill: #fffcf5; }
+    .mint { stroke: #468375; fill: #e8f1e9; }
+    .warm { stroke: #ae7963; fill: #f8ece2; }
+    .edge { stroke-width: 1.6; stroke-linejoin: round; }
+  </style>
+  <rect width="860" height="1142" rx="18" fill="#faf8f1"/>
+  <text class="folio" x="32" y="40">图 2 / 2　回合融合</text>
+  <text class="heading" x="32" y="81">回合如何保留、合并或剔除</text>
+  <path class="rule" d="M32 104 Q330 102.5 562 104 T828 103"/>
+
+  <g aria-hidden="true">
+    <path class="wire transfer" d="M228 246 V256 Q228 260 233 260 H331 Q337 260 337 265 V273"/>
+    <path class="wire transfer" d="M633 246 V255 Q633 260 627 260 H529 Q523 260 523 266 V273"/>
+    <path class="wire" d="M430 356 L430 371"/>
+    <path class="wire transfer" d="M430 371 H226 Q220 371 220 377 V386"/>
+    <path class="wire transfer" d="M430 371 H623 Q629 371 629 377 V386"/>
+    <path class="wire" d="M220 531 V546 Q220 552 226 552 H430"/>
+    <path class="wire" d="M629 531 V546 Q629 552 623 552 H430"/>
+    <path class="wire transfer" d="M430 552 V566"/>
+    <path class="wire" d="M430 654 V672"/>
+    <path class="wire transfer" d="M430 672 H267 Q261 672 261 678 V689"/>
+    <path class="wire transfer" d="M430 672 H663 Q669 672 669 678 V689"/>
+    <path class="wire" d="M261 890 V908 Q261 914 267 914 H430"/>
+    <path class="wire" d="M669 890 V908 Q669 914 663 914 H430"/>
+    <path class="wire transfer" d="M430 914 V929"/>
+    <path class="wire" d="M430 1022 V1040"/>
+    <path class="wire transfer" d="M430 1040 H251 Q245 1040 245 1046 V1054"/>
+    <path class="wire transfer" d="M430 1040 H647 Q653 1040 653 1046 V1054"/>
+  </g>
+  <g class="node" id="tad">
+    <path class="edge mint" d="M42 128 Q219 127.2 414 128.4 Q423 128 423 137 L422.6 235 Q423 245 413 245 Q176 245.8 41 244.8 Q32 245 32 236 L32.3 138 Q32 128 42 128 Z"/>
+    <text class="name" x="49" y="160">TAD 动作候选</text>
+    <text class="copy" x="49" y="190">按置信度取前 N 名，前 M 名受保护。</text>
+    <text class="copy" x="49" y="217">合并重叠或端点相接的区间。</text>
+  </g>
+  <g class="node" id="ocr">
+    <path class="edge paper" d="M449 128 Q625 127.2 819 128.4 Q828 128 828 137 L827.6 235 Q828 245 818 245 Q582 245.8 448 244.8 Q439 245 439 236 L439.3 138 Q439 128 449 128 Z"/>
+    <text class="name" x="456" y="160">OCR 计分候选</text>
+    <text class="copy" x="456" y="190">每个计分变化提供一个候选区间。</text>
+    <text class="copy" x="456" y="217">无可用 OCR 时，输入为空。</text>
+  </g>
+  <g class="node" id="mix">
+    <path class="edge mint" d="M151 277 Q418 276.2 710 277.4 Q719 277 719 286 L718.6 345 Q719 355 709 355 Q354 355.8 150 354.8 Q141 355 141 346 L141.3 287 Q141 277 151 277 Z"/>
+    <text class="name" x="158" y="309">融合两组区间</text>
+    <text class="copy" x="158" y="339">按起点排序，重叠或相接即合并，包含传递重叠。</text>
+  </g>
+  <g class="node" id="anchored">
+    <path class="edge paper" d="M42 390 Q212 389.2 399 390.4 Q408 390 408 399 L407.6 520 Q408 530 398 530 Q171 530.8 41 529.8 Q32 530 32 521 L32.3 400 Q32 390 42 390 Z"/>
+    <text class="name" x="49" y="422">含 OCR 的区间组</text>
+    <text class="copy" x="49" y="452">取组内最早起点、最晚 OCR 终点。</text>
+    <text class="copy" x="49" y="479">纯 OCR 候选同样保留，</text>
+    <text class="copy" x="49" y="506">成为筛选孤立 TAD 的初始参照。</text>
+  </g>
+  <g class="node" id="orphan">
+    <path class="edge paper" d="M440 390 Q621 389.2 819 390.4 Q828 390 828 399 L827.6 520 Q828 530 818 530 Q577 530.8 439 529.8 Q430 530 430 521 L430.3 400 Q430 390 440 390 Z"/>
+    <text class="name" x="447" y="422">仅含 TAD 的区间组</text>
+    <text class="copy" x="447" y="452">按置信度从高到低处理，过短即弃。</text>
+    <text class="copy" x="447" y="479">距已保留区间 ≤ G 且未受保护时舍弃，</text>
+    <text class="copy" x="447" y="506">其余加入参照，参与下一候选的判断。</text>
+  </g>
+  <g class="node" id="anchors">
+    <path class="edge mint" d="M141 570 Q418 569.2 720 570.4 Q729 570 729 579 L728.6 643 Q729 653 719 653 Q352 653.8 140 652.8 Q131 653 131 644 L131.3 580 Q131 570 141 570 Z"/>
+    <text class="name" x="148" y="602">识别可信计分锚点</text>
+    <text class="copy" x="148" y="632">按时间排序。高置信 OCR 须指向唯一、合法的一分变化。</text>
+  </g>
+  <g class="node" id="evidence">
+    <path class="edge paper" d="M42 693 Q251 692.2 481 693.4 Q490 693 490 702 L489.6 879 Q490 889 480 889 Q201 889.8 41 888.8 Q32 889 32 880 L32.3 703 Q32 693 42 693 Z"/>
+    <text class="name" x="49" y="725">存在可信锚点</text>
+    <text class="copy" x="49" y="754">在一致的相邻锚点间，先吸收紧邻的 TAD 碎片。</text>
+    <text class="copy" x="49" y="781">期间零得分则删除残余候选，有得分时保留。</text>
+    <text class="copy" x="49" y="808">比分可唯一确定时才补全，发生矛盾则保留区段。</text>
+    <text class="copy" x="49" y="835">整片模式另按首末锚点证据约束片头、片尾。</text>
+    <path d="M57 840 Q141 839 181 841 L181 873 Q112 872 56 873Z M316 840 Q384 839 443 841 L443 873 Q376 872 315 873Z" fill="#e8f1e9"/>
+    <text class="copy" x="66" y="864">左锚球后 3:2</text>
+    <text class="copy" x="325" y="864">右锚球前 3:2</text>
+    <path d="M186 856 Q248 855 311 856" fill="none" stroke="#b9c5b6" stroke-width="2"/>
+    <path d="M230 850 L263 849 L264 864 L230 863Z" fill="#ead6c8" stroke="#a55132"/>
+    <path d="M240 846 L254 867 M253 846 L241 867" fill="none" stroke="#a55132" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g class="node" id="noevidence">
+    <path class="edge paper" d="M520 693 Q662 692.2 819 693.4 Q828 693 828 702 L827.6 879 Q828 889 818 889 Q627 889.8 519 888.8 Q510 889 510 880 L510.3 703 Q510 693 520 693 Z"/>
+    <text class="name" x="527" y="725">无锚点或关闭比分过滤</text>
+    <text class="copy" x="527" y="754">保留时间融合后的回合。</text>
+    <text class="copy" x="527" y="781">启用过滤却找不到锚点时，</text>
+    <text class="copy" x="527" y="808">记录诊断提示。</text>
+  </g>
+  <g class="node" id="validate">
+    <path class="edge mint" d="M123 933 Q417 932.2 738 933.4 Q747 933 747 942 L746.6 1011 Q747 1021 737 1021 Q347 1021.8 122 1020.8 Q113 1021 113 1012 L113.3 943 Q113 933 123 933 Z"/>
+    <text class="name" x="130" y="965">还原原片时间，检查回合边界</text>
+    <text class="copy" x="130" y="995">时间须有限、区间有正长度、按顺序互不重叠，并符合片长限制。</text>
+  </g>
+  <g class="node" id="accepted">
+    <path class="edge mint" d="M42 1058 Q236 1057.2 449 1058.4 Q458 1058 458 1067 L457.6 1110 Q458 1120 448 1120 Q189 1120.8 41 1119.8 Q32 1120 32 1111 L32.3 1068 Q32 1058 42 1058 Z"/>
+    <text class="name" x="49" y="1097">通过　发布回合区间和比分状态</text>
+  </g>
+  <g class="node" id="rejected">
+    <path class="edge warm" d="M488 1058 Q646 1057.2 819 1058.4 Q828 1058 828 1067 L827.6 1110 Q828 1120 818 1120 Q607 1120.8 487 1119.8 Q478 1120 478 1111 L478.3 1068 Q478 1058 488 1058 Z"/>
+    <text class="name" x="495" y="1097">不通过　拒绝整组结果</text>
+  </g>
+</svg>

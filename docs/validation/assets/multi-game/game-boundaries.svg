@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="954" viewBox="0 0 860 954" role="img" aria-labelledby="title desc">
+  <title id="title">整场比赛在哪里换局</title>
+  <desc id="desc">从整场 TAD 和 OCR 输出寻找局数加一、低分重启的时间窗，结合动作区间选切点。合法切点产生逐局输入；分局关闭、缺观测或切点无效时，整段进入同一回合融合流程。</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#20675c" stroke-width="1.8" stroke-linejoin="round"/>
+    </marker>
+    <marker id="bypass-tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#a55132" stroke-width="1.8" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif; fill: #253d36 }
+      .kicker { font-size: 16px; font-weight: 650; fill: #20675c; letter-spacing: 1px }
+      .title { font-size: 30px; font-weight: 700 }
+      .heading { font-size: 22px; font-weight: 650 }
+      .body { font-size: 18px; fill: #435a51 }
+      .note { font-size: 17px; fill: #20675c }
+      .alt { font-size: 17px; fill: #a55132 }
+      .ink, .route, .bypass { stroke-linecap: round; stroke-linejoin: round }
+      .ink { stroke: #69877a; stroke-width: 1.6 }
+      .route, .bypass { fill: none; stroke-width: 2 }
+      .route { stroke: #20675c; marker-end: url(#tip) }
+      .bypass { stroke: #a55132; stroke-dasharray: 5 5; marker-end: url(#bypass-tip) }
+    </style>
+  </defs>
+  <rect width="860" height="954" rx="18" fill="#faf8f1"/>
+  <text x="32" y="40" class="kicker">图 1 / 2　比赛分局</text>
+  <text x="32" y="81" class="title">整场比赛在哪里换局</text>
+
+  <g class="node">
+    <path class="ink" fill="#edf3ea" d="M44 106 Q239 104 429 106 T813 105 Q827 105 827 119 L826 178 Q826 191 814 191 Q609 193 425 191 T45 192 Q33 192 33 179 L32 119 Q32 107 44 106Z"/>
+    <path d="M423 123 Q425 150 423 175" fill="none" stroke="#b3c2b3" stroke-width="1.5"/>
+    <text x="54" y="140" class="heading">TAD · 动作候选</text>
+    <text x="54" y="171" class="body">原片上的起止时刻与置信度</text>
+    <text x="446" y="140" class="heading">OCR · 记分牌</text>
+    <text x="446" y="171" class="body">计分候选及逐帧的局数、得分读数</text>
+  </g>
+  <path class="route" d="M367 194 Q368 216 367 239"/>
+  <text x="380" y="224" class="note">启用分局且有逐帧观测</text>
+  <path class="bypass" d="M783 194 Q781 302 783 421 T782 678"/>
+  <text x="768" y="224" text-anchor="end" class="alt">关闭或缺观测</text>
+
+  <g class="node">
+    <path class="ink" fill="#fffdf7" d="M47 243 Q204 241 371 243 T688 242 Q701 243 701 254 L702 335 Q702 347 688 348 Q505 346 369 348 T45 347 Q33 347 33 335 L34 255 Q33 243 47 243Z"/>
+    <text x="54" y="277" class="heading">用两列稳定读数确认换局窗口</text>
+    <text x="54" y="309" class="body">一方已胜局数加一，随后局内得分从低分再次增长。</text>
+    <text x="54" y="334" class="body">起点取可信末分或局数更新时刻，终点取新局的低分读数。</text>
+  </g>
+  <path class="route" d="M367 350 Q366 363 367 378"/>
+
+  <g class="node">
+    <path class="ink" fill="#fffdf7" d="M46 382 Q205 381 367 382 T687 381 Q701 381 702 394 L701 528 Q701 540 688 541 Q517 539 369 541 T46 540 Q32 540 33 528 L33 395 Q33 383 46 382Z"/>
+    <text x="54" y="417" class="heading">每个窗口选一个切点</text>
+    <text x="54" y="447" class="body">先找至少 0.5 秒的最早动作空档。没有空档时取窗口中点。</text>
+    <text x="58" y="483" class="body">窗口起点</text>
+    <text x="296" y="483" class="note">切点</text>
+    <text x="674" y="483" text-anchor="end" class="body">下一局低分</text>
+    <path d="M59 508 Q192 507 368 508 T674 507 M59 500 V516 M674 499 V515" fill="none" stroke="#72877b" stroke-width="1.8"/>
+    <path d="M59 500 Q165 498 269 500 L268 518 Q164 519 59 517Z M397 500 Q459 498 522 501 L523 517 Q461 518 397 516Z" fill="#c4d7ce" stroke="#69877a"/>
+    <path d="M313 487 Q312 506 313 525" stroke="#a55132" stroke-width="2.5"/>
+    <circle cx="313" cy="508" r="4.5" fill="#a55132"/>
+  </g>
+  <path class="route" d="M367 543 Q368 552 367 561"/>
+  <g class="node">
+    <path fill="#e4eee1" stroke="#57806d" stroke-width="1.7" d="M166 564 Q257 562 368 564 T566 564 L591 601 L566 633 Q464 635 367 633 T166 634 L141 601Z"/>
+    <text x="367" y="594" text-anchor="middle" class="heading">找到合法切点序列？</text>
+    <text x="367" y="624" text-anchor="middle" class="body">非空、严格递增，全部位于片内</text>
+  </g>
+  <path class="route" d="M268 636 Q267 658 268 678"/>
+  <text x="282" y="664" class="note">是</text>
+  <path class="bypass" d="M594 601 H667 Q674 601 674 609 V678"/>
+  <text x="686" y="652" class="alt">否</text>
+
+  <g class="node">
+    <path class="ink" fill="#edf3ea" d="M46 682 Q164 680 259 682 T480 681 Q493 681 493 694 L494 819 Q493 832 480 832 Q363 831 260 832 T45 833 Q33 833 33 819 L32 696 Q32 683 46 682Z"/>
+    <text x="54" y="717" class="heading">逐局处理</text>
+    <text x="54" y="749" class="body">TAD 按中点归局，裁到局界并换算为局内时间。</text>
+    <text x="54" y="777" class="body">合法的逐分变化生成 OCR 候选。末分缺读时，</text>
+    <text x="54" y="804" class="body">由上一分与胜局增量核验能否补全终分。</text>
+  </g>
+  <g class="node">
+    <path fill="#f6ede2" stroke="#b58c72" stroke-width="1.6" d="M535 682 Q606 680 671 682 T814 681 Q826 682 827 695 L826 818 Q827 832 814 833 Q738 831 673 833 T535 832 Q522 832 522 819 L521 696 Q522 683 535 682Z"/>
+    <text x="543" y="717" class="heading">整段处理</text>
+    <text x="543" y="749" class="body">保留原片时间，沿用整段</text>
+    <text x="543" y="777" class="body">TAD 与已有 OCR 候选。</text>
+    <text x="543" y="804" class="body">没有 OCR 时，仅用 TAD。</text>
+  </g>
+  <path d="M267 835 V855 Q267 861 274 861 H667 Q673 861 673 854 V835" fill="none" stroke="#20675c" stroke-width="2" stroke-linecap="round"/>
+  <path class="route" d="M430 861 V881"/>
+  <g class="node">
+    <path fill="#20675c" d="M149 885 Q289 884 431 885 T711 884 Q721 884 721 895 L720 919 Q720 931 708 931 Q567 932 429 930 T150 932 Q138 931 139 920 L138 898 Q138 886 149 885Z"/>
+    <text x="430" y="915" text-anchor="middle" style="font-size:21px;font-weight:650;fill:#fffdf7">每个处理范围共用同一套回合融合规则　→　图 2</text>
+  </g>
+</svg>
