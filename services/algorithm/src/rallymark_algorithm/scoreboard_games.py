@@ -7,6 +7,8 @@ from typing import NamedTuple
 
 from .scores import enrich_scores
 
+COUNTER_LAG_S = 12
+
 
 class Reading(NamedTuple):
     score: tuple[int, int]
@@ -50,7 +52,8 @@ def game_reads(observations, rules):
     for row in observations:
         pair = rules.score_pair(row.get("game_wins"))
         quality = row.get("game_wins_confidence", 0)
-        if pair is not None and max(pair) <= 4 and quality >= 0.75:
+        minimum = 0.60 if row.get("counter_color") == "red" else 0.75
+        if pair is not None and max(pair) <= 4 and quality >= minimum:
             yield Reading(pair, row["t_s"], row["t_s"], quality)
 
 
@@ -67,7 +70,25 @@ def restart_after(time, points):
     return None
 
 
-def game_transition_windows(points, wins):
+def recover_previous_counter(wins, points, raw, rules):
+    if not wins or not sum(wins[0].score):
+        return wins
+    first = wins[0]
+    for row in reversed(raw):
+        if not first.start - COUNTER_LAG_S <= row.start <= first.start + 2:
+            continue
+        if row.confidence < 0.9 or not rules.is_terminal(row.score):
+            continue
+        prior = next((p for p in reversed(points) if p.start < row.start), None)
+        winner = int(row.score[1] > row.score[0])
+        if prior is None or not rules.legal_step(prior.score, row.score) or not first.score[winner]:
+            continue
+        previous = (first.score[0] - (winner == 0), first.score[1] - (winner == 1))
+        return [Reading(previous, prior.start, prior.end, row.confidence, inferred=True), *wins]
+    return wins
+
+
+def game_transition_windows(points, wins, raw, rules):
     if not wins:
         return []
     previous = wins[0]
@@ -78,7 +99,21 @@ def game_transition_windows(points, wins):
         elif sum(current.score) == sum(previous.score) + 1 and forward(previous.score, current.score):
             restart = restart_after(current.start, points)
             if restart is not None:
-                windows.append((current.start, restart))
+                winner = int(current.score[1] > previous.score[1])
+                # The counter may become readable several seconds after the
+                # terminal points, by which time the next serve can be in play.
+                terminal = next(
+                    (
+                        row.start
+                        for row in reversed(raw)
+                        if max(previous.start, current.start - COUNTER_LAG_S) <= row.start <= current.start
+                        and row.confidence >= 0.9
+                        and rules.is_terminal(row.score)
+                        and row.score[winner] > row.score[1 - winner]
+                    ),
+                    current.start,
+                )
+                windows.append((terminal, restart))
             previous = current
     return windows
 
@@ -118,7 +153,7 @@ def game_score_sequence(points, raw, wins, rules, start, end):
         return chain
     prior = chain[-1]
     for old, new in pairwise(wins):
-        if not prior.start < new.start < end:
+        if not prior.start < new.start <= end + COUNTER_LAG_S:
             continue
         if sum(new.score) != sum(old.score) + 1 or not forward(old.score, new.score):
             continue
@@ -133,15 +168,15 @@ def game_score_sequence(points, raw, wins, rules, start, end):
                 r
                 for r in raw
                 if prior.end < r.start < end
-                and abs(r.start - new.start) <= 2
+                and -COUNTER_LAG_S <= r.start - new.start <= 2
                 and r.score == terminal
-                and r.confidence >= 0.95
+                and r.confidence >= 0.9
             ),
             None,
         )
         if observed is not None:
             return [*chain, observed]
-        if abs(new.start - prior.end) <= 4:
+        if new.start < end and abs(new.start - prior.end) <= 4:
             return [*chain, Reading(terminal, new.start, new.start, new.confidence, inferred=True)]
     return chain
 
@@ -182,7 +217,8 @@ def fuse_by_game(module, tad, observations, duration, lookback, options):
     raw = list(point_reads(observations, rules))
     points = list(stable_readings(raw, recover_early_display=True))
     wins = list(stable_readings(game_reads(observations, rules)))
-    windows = game_transition_windows(points, wins)
+    wins = recover_previous_counter(wins, points, raw, rules)
+    windows = game_transition_windows(points, wins, raw, rules)
     cuts = [choose_cut(window, tad) for window in windows]
     if not cuts or cuts != sorted(set(cuts)) or not 0 < cuts[0] <= cuts[-1] < duration:
         return None

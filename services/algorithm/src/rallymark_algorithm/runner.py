@@ -211,11 +211,13 @@ def run_ocr(video, attempt, stream, settings, config, deadline, check, device=No
     observations = None
     if (stream["width"], stream["height"]) == (config["ocr_width"], config["ocr_height"]):
         filters = "fps=2,crop=" + config["ocr_crop"]
+        counter_color = "magenta"
         if config["ocr_crop"] == "auto":
             layout_module = load_ftt(settings, "ocr/scoreboard_layout.py")
             layout = layout_module.detect_video_layout(video)
             (attempt / "layout.json").write_text(json.dumps(layout))
             filters = layout_module.crop_filter(layout["crop_xywh"][0])
+            counter_color = layout["counter_color"]
             if layout["warning"]:
                 warnings.append(layout["warning"])
             check()
@@ -253,6 +255,8 @@ def run_ocr(video, attempt, stream, settings, config, deadline, check, device=No
                         str(attempt / "ocr"),
                         "--execution-provider",
                         provider,
+                        "--counter-color",
+                        counter_color,
                         *(["--game-counters"] if config.get("multi_game") else []),
                     ],
                     attempt / "ocr.log",
@@ -306,7 +310,7 @@ def run_analysis(job, settings, progress, check, devices=None):
                     if time.monotonic() > deadline:
                         raise AnalysisFailure("analysis_timeout", "Video download timed out")
                     size += len(block)
-                    if size > 1_000_000_000:
+                    if size > settings.max_media_bytes:
                         raise AnalysisFailure("invalid_media", "Video exceeds maximum size")
                     digest.update(block)
                     stream.write(block)

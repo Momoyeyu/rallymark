@@ -87,6 +87,11 @@ export default function App() {
   const quota = session.data?.quota;
   const scope = session.data?.id ?? 'guest';
   const quotaFull = quota?.limit != null && quota.used >= quota.limit;
+  const uploadPolicy = useQuery({
+    queryKey: ['upload-policy'],
+    queryFn: () => request<UploadPolicy>('/upload-policy'),
+    enabled: session.isSuccess,
+  });
   const videos = useQuery({
     queryKey: ['videos', scope],
     queryFn: () => request<{ items: Video[] }>('/videos'),
@@ -185,7 +190,10 @@ export default function App() {
     setUploading(0);
     setChecking(true);
     try {
-      const policy = await request<UploadPolicy>('/upload-policy');
+      const policy = await client.fetchQuery({
+        queryKey: ['upload-policy'],
+        queryFn: () => request<UploadPolicy>('/upload-policy'),
+      });
       await preflight(file, policy);
       await request('/availability');
       setChecking(false);
@@ -372,7 +380,11 @@ export default function App() {
               disabled={!session.isSuccess || signingOut}
               onClick={beginUpload}
             />
-            <small>MP4 / MOV · 最大 500 MB / 15 分钟</small>
+            <small>
+              MP4 / MOV
+              {uploadPolicy.data &&
+                ` · 最大 ${Math.floor(uploadPolicy.data.max_upload_bytes / 1_000_000)} MB / ${Math.floor(uploadPolicy.data.max_duration_seconds / 60)} 分钟`}
+            </small>
             {!!videos.data?.items.length && (
               <ActionButton
                 icon={ClockCounterClockwise}

@@ -25,6 +25,7 @@ import cv2
 import numpy as np
 import onnx
 from rapidocr_onnxruntime import RapidOCR
+from scoreboard_layout import counter_mask
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "code"))
 from ftt_score_rules import valid_score, legal_step, is_terminal
@@ -32,7 +33,7 @@ from ftt_score_rules import valid_score, legal_step, is_terminal
 
 FPS = 2.0
 FRAME_CROP = (85, 915, 540, 120)  # x, y, width, height in 1920x1080 frame
-MAGENTA_CROP = (415, 15, 468, 110)  # x0,y0,x1,y1 within FRAME_CROP
+COUNTER_CROP = (415, 15, 468, 110)  # x0,y0,x1,y1 within FRAME_CROP
 SCORE_CROP = (465, 5, 535, 110)
 VISIBILITY_FRACTION = 0.50
 OCR_CONFIDENCE = 0.50
@@ -62,11 +63,9 @@ def onnx_constant_elements(path: Path) -> int:
     return count
 
 
-def score_visible(frame: np.ndarray) -> tuple[bool, float]:
-    x0, y0, x1, y1 = MAGENTA_CROP
-    b, g, r = cv2.split(frame[y0:y1, x0:x1].astype(np.float32))
-    mask = (r > 100) & (b > 90) & (r > 1.5 * g) & (b > 1.3 * g)
-    fraction = float(np.mean(mask))
+def score_visible(frame: np.ndarray, color: str = "magenta") -> tuple[bool, float]:
+    x0, y0, x1, y1 = COUNTER_CROP
+    fraction = float(counter_mask(frame[y0:y1, x0:x1], color).mean())
     return fraction >= VISIBILITY_FRACTION, fraction
 
 
@@ -88,26 +87,56 @@ def read_score(ocr: RapidOCR, frame: np.ndarray) -> tuple[tuple[int, int] | None
     return (rows["top"][0], rows["bottom"][0]), min(rows["top"][1], rows["bottom"][1])
 
 
-def read_counter_cells(ocr: RapidOCR, frame: np.ndarray) -> dict:
-    """Read the four white-on-dark cells with the existing text recognizer."""
+def character_image(mask: np.ndarray) -> np.ndarray | None:
+    x, y, width, height = cv2.boundingRect(mask)
+    if width < 4 or height < 5:
+        return None
+    digit = 255 - mask[y:y + height, x:x + width]
+    digit = cv2.copyMakeBorder(digit, 5, 5, 5, 5, cv2.BORDER_CONSTANT, value=255)
+    return cv2.cvtColor(digit, cv2.COLOR_GRAY2BGR)
+
+
+def red_counter_cells(frame: np.ndarray) -> list[np.ndarray | None]:
+    """Isolate the dark game digit from the red panel and its moving edges."""
     cells = []
-    for x0, x1 in ((421, 464), (470, 531)):
+    for y0, y1 in ((17, 55), (61, 105)):
+        channel = frame[y0:y1, 426:459, 2]
+        _, ink = cv2.threshold(channel, 0, 255, cv2.THRESH_BINARY_INV | cv2.THRESH_OTSU)
+        count, labels, stats, _ = cv2.connectedComponentsWithStats(ink, connectivity=8)
+        glyphs = [i for i in range(1, count) if (
+            4 <= stats[i, cv2.CC_STAT_WIDTH] <= 28
+            and 5 <= stats[i, cv2.CC_STAT_HEIGHT] <= 38
+            and stats[i, cv2.CC_STAT_AREA] <= 0.6 * ink.size
+        )]
+        if not glyphs:
+            cells.append(None)
+            continue
+        glyph = max(glyphs, key=lambda i: stats[i, cv2.CC_STAT_AREA])
+        cells.append(character_image((labels == glyph).astype(np.uint8) * 255))
+    return cells
+
+
+def read_counter_cells(ocr: RapidOCR, frame: np.ndarray, color: str = "magenta") -> dict:
+    """Read the games and points columns with the existing text recognizer."""
+    cells = []
+    for (x0, x1), dark_digit in (((421, 464), color == "red"), ((470, 531), False)):
         for y0, y1 in ((16, 54), (59, 104)):
-            mask = (frame[y0:y1, x0:x1].min(axis=2) > 140).astype(np.uint8) * 255
-            x, y, width, height = cv2.boundingRect(mask)
-            if width < 4 or height < 5:
-                cells.append(None)
-                continue
-            digit = 255 - mask[y:y + height, x:x + width]
-            digit = cv2.copyMakeBorder(digit, 5, 5, 5, 5, cv2.BORDER_CONSTANT, value=255)
-            cells.append(cv2.cvtColor(digit, cv2.COLOR_GRAY2BGR))
+            cell = frame[y0:y1, x0:x1]
+            ink = cell.max(axis=2) < 80 if dark_digit else cell.min(axis=2) > 140
+            cells.append(character_image(ink.astype(np.uint8) * 255))
+    if color == "red":
+        cells.extend(red_counter_cells(frame))
     if not any(cell is not None for cell in cells):
         return {}
     recognized, _ = ocr.text_rec([cell for cell in cells if cell is not None])
     values = iter(recognized)
     reads = [next(values) if cell is not None else ("", 0.0) for cell in cells]
+    if color == "red":
+        for index, (value, quality) in enumerate(reads[4:]):
+            if re.fullmatch(r"[0-4]", value) and quality >= 0.60:
+                reads[index] = (value, quality)
     result = {}
-    for name, pair, width in (("game_wins", reads[:2], 1), ("point_digits", reads[2:], 3)):
+    for name, pair, width in (("game_wins", reads[:2], 1), ("point_digits", reads[2:4], 3)):
         if all(re.fullmatch(r"\d{1,%d}" % width, value) for value, _ in pair):
             result[name] = [int(value) for value, _ in pair]
             result[name + "_confidence"] = round(min(float(q) for _, q in pair), 4)
@@ -206,6 +235,7 @@ def main() -> None:
                         help="Reapply score-state rules to previously saved OCR reads")
     parser.add_argument("--execution-provider", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--game-counters", action="store_true")
+    parser.add_argument("--counter-color", choices=["magenta", "red"], default="magenta")
     args = parser.parse_args()
     started = time.perf_counter()
     args.out.mkdir(parents=True, exist_ok=True)
@@ -234,11 +264,11 @@ def main() -> None:
             frame = cv2.imread(str(path))
             if frame is None or frame.shape[:2] != (120, 540):
                 raise RuntimeError(f"Bad frame: {path}")
-            visible, fraction = score_visible(frame)
+            visible, fraction = score_visible(frame, args.counter_color)
             score, confidence = read_score(ocr, frame) if visible else (None, 0.0)
-            counters = read_counter_cells(ocr, frame) if visible and args.game_counters else {}
+            counters = read_counter_cells(ocr, frame, args.counter_color) if visible and args.game_counters else {}
             observations.append({"t_s": round(index / FPS, 3), "visible": visible,
-                                 "magenta_fraction": round(fraction, 4),
+                                 "counter_fraction": round(fraction, 4), "counter_color": args.counter_color,
                                  "score": list(score) if score else None,
                                  "ocr_confidence": round(confidence, 4), **counters})
     states = stable_states(observations)
@@ -259,6 +289,7 @@ def main() -> None:
                 "assumed_rally_duration_s": RALLY_DURATION_S,
                 "terminal_game_point_rule": "single high-confidence legal game-winning update followed by >=4 absent overlay samples in 5 s",
                 "execution_provider": args.execution_provider,
+                "counter_color": args.counter_color,
                 "session_providers": execution_providers if not args.reuse_observations else {},
                 "cpu_wall_seconds": round(time.perf_counter() - started, 3),
                 "models": models, "vlm_tokens": 0, "gt_used_for_inference": False}

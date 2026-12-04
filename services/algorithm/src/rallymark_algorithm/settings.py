@@ -70,6 +70,7 @@ class Settings(BaseModel):
     environment: str = "production"
     log_level: str = "INFO"
     retention_days: int = Field(default=7, ge=1)
+    max_media_bytes: int = Field(default=1_000_000_000, gt=0, le=2_000_000_000)
     gpu_device: str = "0"
     gpu_pool: GpuPoolConfig = Field(default_factory=GpuPoolConfig)
     min_gpu_memory_gib: float = Field(default=12, gt=0, le=256)
@@ -85,6 +86,7 @@ class Settings(BaseModel):
         config_file = os.environ.get("CONFIG_PATH")
         raw = yaml.safe_load(Path(config_file).read_text()) if config_file else {}
         raw = raw or {}
+        application = raw.get("application", {})
         settings = cls(
             database_url=os.environ["DATABASE_URL"],
             internal_token=os.environ["INTERNAL_TOKEN"],
@@ -97,7 +99,11 @@ class Settings(BaseModel):
             algorithm=raw.get("algorithm", {}),
             environment=os.environ.get("ENVIRONMENT", "production"),
             log_level=raw.get("logging", {}).get("level", "INFO"),
-            retention_days=raw.get("application", {}).get("retention_days", 7),
+            retention_days=application.get("retention_days", 7),
+            max_media_bytes=max(
+                application.get("max_upload_bytes", 500_000_000),
+                application.get("max_normalized_bytes", 1_000_000_000),
+            ),
             gpu_device=os.environ.get("GPU_DEVICE", "0"),
             gpu_pool=yaml.safe_load(Path(os.environ["GPU_POOL_PATH"]).read_text())
             if os.environ.get("GPU_POOL_PATH")

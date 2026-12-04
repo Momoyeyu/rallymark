@@ -59,3 +59,32 @@ def test_transient_old_score_without_new_game_evidence_preserves_legacy():
         (30, (10, 6), (0, 0), 3),
     )
     assert fuse(observations) == fuse(observations, config=CONFIG | {"multi_game": False})
+
+
+def test_visible_terminal_keeps_next_serve_in_new_game_when_win_counter_lags():
+    observations = readings(
+        (8, (10, 6), (0, 0), 3),
+        (15, (11, 6), (0, 0), 1),
+        (25, None, (1, 0), 5),
+        (30, (0, 1), (1, 0), 3),
+        (36, (1, 1), (1, 0), 3),
+    )
+    result = fuse(observations, [{"start_s": 20, "end_s": 28, "score": 0.2}])
+    assert 15 < result["games"][1]["start_s"] < 20
+    assert result["games"][0]["terminal_score_top_bottom"] == [11, 6]
+    assert next(r for r in result["rallies"] if r["game_index"] == 2)["start_s"] == 20
+
+
+def test_first_readable_counter_can_confirm_the_observed_terminal_before_it():
+    observations = readings(
+        (8, (10, 6), (0, 0), 3),
+        (15, (11, 6), (1, 0), 1),
+        (15.5, None, (1, 0), 4),
+        (29, (0, 1), (1, 0), 3),
+        (35, (1, 1), (1, 0), 3),
+    )
+    for row in observations[:3]:
+        del row["game_wins"]
+    result = fuse(observations)
+    assert len(result["games"]) == 2
+    assert result["games"][0]["terminal_score_top_bottom"] == [11, 6]

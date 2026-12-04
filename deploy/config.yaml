@@ -1,6 +1,6 @@
 application:
-  max_upload_bytes: 650000000
-  max_duration_seconds: 900
+  max_upload_bytes: 2000000000
+  max_duration_seconds: 3600
   retention_days: 7
   session_cookie_secure: false
   poll_seconds: 2
