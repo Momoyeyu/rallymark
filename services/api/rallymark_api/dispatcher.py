@@ -24,9 +24,6 @@ def validate_result(result, duration):
             raise ValueError("Algorithm returned invalid or overlapping intervals")
         score = row.get("score")
         status = row.get("score_status", "unknown")
-        game = row.get("game_index")
-        if game is not None and (type(game) is not int or game < 1):
-            raise ValueError("Invalid game index")
         if score is not None and (
             not isinstance(score, str) or not re.fullmatch(r"\d{1,3}:\d{1,3}", score)
         ):

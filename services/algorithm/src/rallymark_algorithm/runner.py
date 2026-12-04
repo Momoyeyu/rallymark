@@ -124,31 +124,22 @@ def load_ftt(settings, relative):
 
 
 def fuse_predictions(settings, config, tad, ocr, duration, observations=None):
-    from .game_segmentation import fuse_games
-
     module = load_ftt(settings, "code/postprocess_rallies.py")
     lookback = config.get("ocr_lookback_seconds")
-    options = {
-        "top_k": config["tad_top_k"],
-        "nearby_seconds": config["nearby_seconds"],
-        "protect_top_m": config.get("protect_top_m", 0),
-        "min_duration_s": config.get("min_duration_s", 0),
-        "score_filter": config.get("score_filter", False),
-        "fragment_gap_s": config.get("fragment_gap_s", 1),
-        "score_confidence": config.get("score_confidence", 0.8),
-        "edge_window_s": config.get("edge_window_s", 30),
-    }
-    if config.get("multi_game") and observations:
-        grouped = fuse_games(module, tad, observations, duration, lookback or 4.5, options)
-        if grouped is not None:
-            return grouped
     if lookback is not None:
         ocr = [row | {"start_s": round(max(0, row["end_s"] - lookback), 3)} for row in ocr]
     # Missing fields belong to legacy snapshots; never apply new defaults to them.
     result = module.postprocess(
         tad,
         ocr,
-        **options,
+        top_k=config["tad_top_k"],
+        nearby_seconds=config["nearby_seconds"],
+        protect_top_m=config.get("protect_top_m", 0),
+        min_duration_s=config.get("min_duration_s", 0),
+        score_filter=config.get("score_filter", False),
+        fragment_gap_s=config.get("fragment_gap_s", 1),
+        score_confidence=config.get("score_confidence", 0.8),
+        edge_window_s=config.get("edge_window_s", 30),
         video_duration_s=duration,
         score_observations=observations,
     )
@@ -363,21 +354,14 @@ def run_analysis(job, settings, progress, check, devices=None):
         else:
             tad = tad_branch(check)
             ocr, observations, ocr_warnings = ocr_branch(check)
+        warnings.extend(ocr_warnings)
         progress("postprocessing")
         fused = fuse_predictions(settings, config, tad, ocr, duration, observations)
-        warnings.extend(
-            warning
-            for warning in ocr_warnings
-            if not fused.get("games") or warning != "No reliable scoreboard detected; results use TAD only"
-        )
         warnings.extend(fused.get("score_constraints", {}).get("warnings", []))
         (attempt / "postprocessed.json").write_text(json.dumps(fused, ensure_ascii=False))
         rallies = fused["rallies"]
         fused_rows, ocr_rows = rallies, ocr
     normalized = validate_rallies(rallies, duration)
-    for row, source in zip(normalized, rallies, strict=True):
-        if "game_index" in source:
-            row["game_index"] = source["game_index"]
     if not fused_rows:
         fused_rows = [{} for _ in normalized]
     result = {"rallies": enrich_scores(normalized, fused_rows, ocr_rows), "warnings": warnings}
