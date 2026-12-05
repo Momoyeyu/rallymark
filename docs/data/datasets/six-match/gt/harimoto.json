@@ -1,0 +1,109 @@
+{
+  "video": "蒯曼vs张本美和.mp4",
+  "title": "蒯曼vs张本美和",
+  "time_precision": "integer seconds transcribed from user-provided screenshot",
+  "source_image": "vs张本美和.jpg",
+  "interval_convention": "[start_s, end_s]",
+  "rallies": [
+    {
+      "start_s": 12,
+      "end_s": 15,
+      "score": "0:0"
+    },
+    {
+      "start_s": 28,
+      "end_s": 32,
+      "score": "0:1"
+    },
+    {
+      "start_s": 45,
+      "end_s": 50,
+      "score": "0:2"
+    },
+    {
+      "start_s": 66,
+      "end_s": 70,
+      "score": "0:3"
+    },
+    {
+      "start_s": 84,
+      "end_s": 88,
+      "score": "0:4"
+    },
+    {
+      "start_s": 102,
+      "end_s": 108,
+      "score": "1:4"
+    },
+    {
+      "start_s": 132,
+      "end_s": 138,
+      "score": "2:4"
+    },
+    {
+      "start_s": 151,
+      "end_s": 156,
+      "score": "2:5"
+    },
+    {
+      "start_s": 171,
+      "end_s": 176,
+      "score": "3:5"
+    },
+    {
+      "start_s": 190,
+      "end_s": 200,
+      "score": "4:5"
+    },
+    {
+      "start_s": 220,
+      "end_s": 230,
+      "score": "5:5"
+    },
+    {
+      "start_s": 250,
+      "end_s": 254,
+      "score": "6:5"
+    },
+    {
+      "start_s": 284,
+      "end_s": 290,
+      "score": "6:6"
+    },
+    {
+      "start_s": 308,
+      "end_s": 312,
+      "score": "7:6"
+    },
+    {
+      "start_s": 328,
+      "end_s": 331,
+      "score": "8:6"
+    },
+    {
+      "start_s": 347,
+      "end_s": 353,
+      "score": "8:7"
+    },
+    {
+      "start_s": 369,
+      "end_s": 371,
+      "score": "9:7"
+    },
+    {
+      "start_s": 385,
+      "end_s": 389,
+      "score": "10:7"
+    },
+    {
+      "start_s": 414,
+      "end_s": 418,
+      "score": "10:8"
+    },
+    {
+      "start_s": 431,
+      "end_s": 436,
+      "score": "10:9"
+    }
+  ]
+}

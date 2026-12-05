@@ -1,0 +1,76 @@
+{
+  "videos": [
+    {
+      "id": "chen",
+      "file": "videos/chen.mp4",
+      "bytes": 302438078,
+      "sha256": "db2108a6f2440b6befcbba8a188ce4ee60354747521528de918b0f015605124b",
+      "duration_s": 522.02,
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "codec": "h264",
+      "gt_count": 24
+    },
+    {
+      "id": "harimoto",
+      "file": "videos/harimoto.mp4",
+      "bytes": 260263653,
+      "sha256": "af6ec5ad4c10a1d7063f0325f4fa1266ce7885df9164e09ce67370b0608dd615",
+      "duration_s": 462.02,
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "codec": "h264",
+      "gt_count": 20
+    },
+    {
+      "id": "hayata",
+      "file": "videos/hayata.mp4",
+      "bytes": 307579910,
+      "sha256": "9398236d124dfb1cf5afae5096f894405f574dd772c9c60f31a4e34ba8031c14",
+      "duration_s": 548.02,
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "codec": "h264",
+      "gt_count": 24
+    },
+    {
+      "id": "nina",
+      "file": "videos/nina.mp4",
+      "bytes": 143459068,
+      "sha256": "7ca9a05e2f68284412519c18192154f8af5ce0e142a5c039417269ca04a5bf83",
+      "duration_s": 260.04,
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "codec": "h264",
+      "gt_count": 15
+    },
+    {
+      "id": "sun",
+      "file": "videos/sun.mp4",
+      "bytes": 240306036,
+      "sha256": "a4ecb0b74e95c391908c5ae6b83ff98c902bb2f279ca2de10095fb090bf529aa",
+      "duration_s": 411.02,
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "codec": "h264",
+      "gt_count": 19
+    },
+    {
+      "id": "wang",
+      "file": "videos/wang.mp4",
+      "bytes": 167559207,
+      "sha256": "71da4d5681541b7153be685c6b6d49ec839e3b7d397d820b1c4e1d04dab28245",
+      "duration_s": 312.02,
+      "width": 1920,
+      "height": 1080,
+      "fps": "50/1",
+      "codec": "h264",
+      "gt_count": 19
+    }
+  ]
+}

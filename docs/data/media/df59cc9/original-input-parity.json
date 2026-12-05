@@ -1,0 +1,61 @@
+{
+  "snapshot": {
+    "tad_top_k": 195,
+    "nearby_seconds": 9.0,
+    "protect_top_m": 100,
+    "min_duration_s": 0.5,
+    "score_filter": true,
+    "fragment_gap_s": 1.0,
+    "score_confidence": 0.9,
+    "edge_window_s": 60.0,
+    "ocr_lookback_seconds": 5.25,
+    "ocr_crop": "auto",
+    "ocr_width": 1920,
+    "ocr_height": 1080,
+    "parallel_inference": true,
+    "decoder_mode": "prefetch",
+    "decode_workers": 4,
+    "prefetch_depth": 4,
+    "ocr_execution_provider": "cuda",
+    "timeout_seconds": 2700
+  },
+  "api_algorithm_snapshots_equal": true,
+  "cases": [
+    {
+      "video": "chen",
+      "rallies": 24,
+      "ftt_output_sha256": "9cbca2f4eec1ea4a534eff4cb9293816d5cd0c5f770a9d15f6ce9dcdcd4221c0",
+      "equal": true
+    },
+    {
+      "video": "harimoto",
+      "rallies": 20,
+      "ftt_output_sha256": "10b4ecdf7c664ba36ee9c55c330e6dbf3ce025778c87dc8cb48ac1d17fda48f3",
+      "equal": true
+    },
+    {
+      "video": "hayata",
+      "rallies": 24,
+      "ftt_output_sha256": "ab6c92d22d351634f9c5c2d7a286b4fd78489762e3f5ec025adec4c24194b5e6",
+      "equal": true
+    },
+    {
+      "video": "nina",
+      "rallies": 15,
+      "ftt_output_sha256": "c08992932f87e735bdc2fa24ee4fd0f3c33394ff0ed83cb05a5bb8c49be6121b",
+      "equal": true
+    },
+    {
+      "video": "sun",
+      "rallies": 19,
+      "ftt_output_sha256": "a48308e7cf25134ec0a22376c0995a8500e9c9d9b49c34680bed2d2e7a1ab55b",
+      "equal": true
+    },
+    {
+      "video": "wang",
+      "rallies": 19,
+      "ftt_output_sha256": "338a7f3e17313217b581edcf450c6e9b6ec424a20d97b6957adbcf1bf7e07e1b",
+      "equal": true
+    }
+  ]
+}

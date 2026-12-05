@@ -1,0 +1,43 @@
+{
+  "single_game_regressions": {
+    "chen": {
+      "equal": true,
+      "rallies": 24,
+      "game_breaks": 0
+    },
+    "harimoto": {
+      "equal": true,
+      "rallies": 20,
+      "game_breaks": 0
+    },
+    "hayata": {
+      "equal": true,
+      "rallies": 24,
+      "game_breaks": 0
+    },
+    "nina": {
+      "equal": true,
+      "rallies": 15,
+      "game_breaks": 0
+    },
+    "sun": {
+      "equal": true,
+      "rallies": 19,
+      "game_breaks": 0
+    },
+    "wang": {
+      "equal": true,
+      "rallies": 19,
+      "game_breaks": 0
+    }
+  },
+  "cropped_observation_replays": {
+    "40:720": [
+      224.5,
+      573.5
+    ],
+    "285:740": [
+      573.5
+    ]
+  }
+}

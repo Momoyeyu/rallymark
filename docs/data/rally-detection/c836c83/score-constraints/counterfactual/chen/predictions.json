@@ -1,0 +1,268 @@
+{
+  "rallies": [
+    {
+      "start_s": 19.0,
+      "end_s": 23.5,
+      "score": 0.8083,
+      "pre_score_kuai_nina": "0:0",
+      "score_change_s": 25.5,
+      "post_score_top_bottom": [
+        0,
+        1
+      ],
+      "first_appearance": true
+    },
+    {
+      "start_s": 26.75,
+      "end_s": 31.25,
+      "score": 0.9908,
+      "pre_score_kuai_nina": "1:0",
+      "score_change_s": 32.0,
+      "post_score_top_bottom": [
+        1,
+        1
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 42.75,
+      "end_s": 47.25,
+      "score": 0.9916,
+      "pre_score_kuai_nina": "1:1",
+      "score_change_s": 48.0,
+      "post_score_top_bottom": [
+        2,
+        1
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 58.25,
+      "end_s": 62.75,
+      "score": 0.9996,
+      "pre_score_kuai_nina": "1:2",
+      "score_change_s": 63.5,
+      "post_score_top_bottom": [
+        2,
+        2
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 75.25,
+      "end_s": 79.75,
+      "score": 0.999,
+      "pre_score_kuai_nina": "2:2",
+      "score_change_s": 80.5,
+      "post_score_top_bottom": [
+        3,
+        2
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 91.75,
+      "end_s": 96.25,
+      "score": 0.9996,
+      "pre_score_kuai_nina": "2:3",
+      "score_change_s": 97.0,
+      "post_score_top_bottom": [
+        4,
+        2
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 120.25,
+      "end_s": 124.75,
+      "score": 0.999,
+      "pre_score_kuai_nina": "2:4",
+      "score_change_s": 125.5,
+      "post_score_top_bottom": [
+        4,
+        3
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 135.25,
+      "end_s": 139.75,
+      "score": 0.9996,
+      "pre_score_kuai_nina": "3:4",
+      "score_change_s": 140.5,
+      "post_score_top_bottom": [
+        4,
+        4
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 157.25,
+      "end_s": 161.75,
+      "score": 0.9996,
+      "pre_score_kuai_nina": "4:4",
+      "score_change_s": 162.5,
+      "post_score_top_bottom": [
+        4,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 181.75,
+      "end_s": 186.25,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "5:4",
+      "score_change_s": 187.0,
+      "post_score_top_bottom": [
+        5,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 201.75,
+      "end_s": 206.25,
+      "score": 0.9939,
+      "pre_score_kuai_nina": "5:5",
+      "score_change_s": 207.0,
+      "post_score_top_bottom": [
+        5,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 220.75,
+      "end_s": 225.25,
+      "score": 0.9916,
+      "pre_score_kuai_nina": "6:5",
+      "score_change_s": 226.0,
+      "post_score_top_bottom": [
+        6,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 248.75,
+      "end_s": 253.25,
+      "score": 0.9935,
+      "pre_score_kuai_nina": "6:6",
+      "score_change_s": 254.0,
+      "post_score_top_bottom": [
+        7,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 271.25,
+      "end_s": 275.75,
+      "score": 0.9926,
+      "pre_score_kuai_nina": "6:7",
+      "score_change_s": 276.5,
+      "post_score_top_bottom": [
+        8,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 291.75,
+      "end_s": 296.25,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "6:8",
+      "score_change_s": 297.0,
+      "post_score_top_bottom": [
+        8,
+        7
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 315.75,
+      "end_s": 320.25,
+      "score": 0.9992,
+      "pre_score_kuai_nina": "7:8",
+      "score_change_s": 321.0,
+      "post_score_top_bottom": [
+        8,
+        8
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 338.25,
+      "end_s": 342.75,
+      "score": 0.9979,
+      "pre_score_kuai_nina": "8:8",
+      "score_change_s": 343.5,
+      "post_score_top_bottom": [
+        9,
+        8
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 357.25,
+      "end_s": 361.75,
+      "score": 0.9995,
+      "pre_score_kuai_nina": "8:9",
+      "score_change_s": 362.5,
+      "post_score_top_bottom": [
+        10,
+        8
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 381.75,
+      "end_s": 386.25,
+      "score": 0.997,
+      "pre_score_kuai_nina": "8:10",
+      "score_change_s": 387.0,
+      "post_score_top_bottom": [
+        10,
+        9
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 401.25,
+      "end_s": 405.75,
+      "score": 0.9994,
+      "pre_score_kuai_nina": "9:10",
+      "score_change_s": 406.5,
+      "post_score_top_bottom": [
+        10,
+        10
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 421.25,
+      "end_s": 425.75,
+      "score": 0.9994,
+      "pre_score_kuai_nina": "10:10",
+      "score_change_s": 426.5,
+      "post_score_top_bottom": [
+        10,
+        11
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 444.75,
+      "end_s": 449.25,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "11:10",
+      "score_change_s": 450.0,
+      "post_score_top_bottom": [
+        11,
+        11
+      ],
+      "first_appearance": false
+    }
+  ]
+}

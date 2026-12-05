@@ -1,0 +1,112 @@
+{
+  "crop_xywh": [
+    -16,
+    915,
+    540,
+    120
+  ],
+  "detected_x": -16,
+  "accepted": true,
+  "warning": null,
+  "confidence": 0.9255213505461768,
+  "all_sample_median_occupancy": 0.30526315789473685,
+  "stability": {
+    "valid_samples": 6,
+    "consistent_samples": 5,
+    "total_samples": 12,
+    "x_min": -16,
+    "x_max": 91,
+    "x_mad_px": 0.0,
+    "search_boundary_hit": false
+  },
+  "samples": [
+    {
+      "time_s": 2.5,
+      "x": 91,
+      "occupancy": 0.6105263157894737
+    },
+    {
+      "time_s": 7.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 12.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 17.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 22.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 27.5,
+      "x": -16,
+      "occupancy": 0.9255213505461768
+    },
+    {
+      "time_s": 32.5,
+      "x": -16,
+      "occupancy": 0.9247269116186692
+    },
+    {
+      "time_s": 37.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 42.5,
+      "x": -16,
+      "occupancy": 0.9269116186693147
+    },
+    {
+      "time_s": 47.5,
+      "x": -16,
+      "occupancy": 0.9259185700099304
+    },
+    {
+      "time_s": 52.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 57.5,
+      "x": -16,
+      "occupancy": 0.9255213505461768
+    }
+  ],
+  "schema_version": 1,
+  "video": "chen.mp4",
+  "method": "magenta_occupancy_horizontal_translation",
+  "parameters": {
+    "sample_count": 12,
+    "sample_horizon_s": 60.0,
+    "actual_sample_horizon_s": 60.0,
+    "magenta_relative_xyxy": [
+      415,
+      15,
+      468,
+      110
+    ],
+    "crop_x_search_inclusive": [
+      -85,
+      150
+    ],
+    "minimum_occupancy": 0.5,
+    "minimum_visible_samples": 3,
+    "minimum_consistent_samples": 3,
+    "consistency_radius_px": 26.5,
+    "baseline_crop_xywh": [
+      85,
+      915,
+      540,
+      120
+    ]
+  }
+}

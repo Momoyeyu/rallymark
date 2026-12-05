@@ -1,0 +1,132 @@
+{
+  "game_count": 5,
+  "expected_game_count": 5,
+  "cuts": [
+    367.5,
+    683.0,
+    1153.5,
+    1468.5
+  ],
+  "manual_cut_windows": [
+    [
+      366.5,
+      371
+    ],
+    [
+      682,
+      687
+    ],
+    [
+      1152.5,
+      1157
+    ],
+    [
+      1467.5,
+      1471
+    ]
+  ],
+  "correct_cut_count": 4,
+  "terminal_scores": [
+    [
+      6,
+      11
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      7
+    ]
+  ],
+  "expected_terminal_scores": [
+    [
+      6,
+      11
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      7
+    ]
+  ],
+  "terminal_scores_correct": 5,
+  "candidate_counts": {
+    "1": 17,
+    "2": 15,
+    "3": 19,
+    "4": 14,
+    "5": 22
+  },
+  "warnings": [
+    "Score reset or contradiction: intervening candidates retained"
+  ],
+  "timings": {
+    "upload_bytes": 1363082578,
+    "upload_s": 11.745,
+    "duration_s": 1984.679184,
+    "elapsed_s": 846.684,
+    "rallies": 87,
+    "warnings": [
+      "Score reset or contradiction: intervening candidates retained"
+    ],
+    "timeline": [
+      [
+        "queued",
+        11.776
+      ],
+      [
+        "downloading",
+        15.832
+      ],
+      [
+        "tad",
+        25.983
+      ],
+      [
+        "postprocessing",
+        844.606
+      ],
+      [
+        "succeeded",
+        846.632
+      ]
+    ],
+    "games": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "range_matches_original": true,
+    "session_isolation": true
+  },
+  "ocr_points_by_game": [
+    17,
+    14,
+    18,
+    14,
+    18
+  ]
+}

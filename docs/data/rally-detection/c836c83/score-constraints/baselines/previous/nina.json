@@ -1,0 +1,3191 @@
+{
+  "parameters": {
+    "tad_threshold": null,
+    "top_k": 200,
+    "nearby_seconds": 9,
+    "protect_top_m": 100,
+    "min_duration_s": 0.5,
+    "score_filter": false,
+    "fragment_gap_s": 1,
+    "score_confidence": 0.8,
+    "edge_window_s": 30
+  },
+  "selected_tad": [
+    {
+      "start_s": 186.889,
+      "end_s": 190.019,
+      "score": 0.78125,
+      "kind": "tad",
+      "index": 165
+    },
+    {
+      "start_s": 36.516,
+      "end_s": 40.276,
+      "score": 0.691406,
+      "kind": "tad",
+      "index": 57
+    },
+    {
+      "start_s": 218.934,
+      "end_s": 222.084,
+      "score": 0.46875,
+      "kind": "tad",
+      "index": 185
+    },
+    {
+      "start_s": 123.484,
+      "end_s": 125.769,
+      "score": 0.371094,
+      "kind": "tad",
+      "index": 116
+    },
+    {
+      "start_s": 82.093,
+      "end_s": 85.083,
+      "score": 0.337891,
+      "kind": "tad",
+      "index": 98
+    },
+    {
+      "start_s": 52.973,
+      "end_s": 55.098,
+      "score": 0.332031,
+      "kind": "tad",
+      "index": 72
+    },
+    {
+      "start_s": 38.406,
+      "end_s": 40.264,
+      "score": 0.297304,
+      "kind": "tad",
+      "index": 59
+    },
+    {
+      "start_s": 18.068,
+      "end_s": 21.113,
+      "score": 0.253906,
+      "kind": "tad",
+      "index": 45
+    },
+    {
+      "start_s": 84.003,
+      "end_s": 85.138,
+      "score": 0.215651,
+      "kind": "tad",
+      "index": 101
+    },
+    {
+      "start_s": 235.471,
+      "end_s": 237.657,
+      "score": 0.129883,
+      "kind": "tad",
+      "index": 193
+    },
+    {
+      "start_s": 220.459,
+      "end_s": 222.084,
+      "score": 0.124454,
+      "kind": "tad",
+      "index": 188
+    },
+    {
+      "start_s": 177.526,
+      "end_s": 178.175,
+      "score": 0.124023,
+      "kind": "tad",
+      "index": 162
+    },
+    {
+      "start_s": 68.19,
+      "end_s": 70.411,
+      "score": 0.119141,
+      "kind": "tad",
+      "index": 85
+    },
+    {
+      "start_s": 15.642,
+      "end_s": 18.723,
+      "score": 0.111028,
+      "kind": "tad",
+      "index": 39
+    },
+    {
+      "start_s": 36.186,
+      "end_s": 38.086,
+      "score": 0.110549,
+      "kind": "tad",
+      "index": 54
+    },
+    {
+      "start_s": 186.889,
+      "end_s": 189.999,
+      "score": 0.107375,
+      "kind": "tad",
+      "index": 166
+    },
+    {
+      "start_s": 207.759,
+      "end_s": 208.458,
+      "score": 0.084961,
+      "kind": "tad",
+      "index": 180
+    },
+    {
+      "start_s": 84.024,
+      "end_s": 84.603,
+      "score": 0.07962,
+      "kind": "tad",
+      "index": 102
+    },
+    {
+      "start_s": 39.524,
+      "end_s": 40.32,
+      "score": 0.078347,
+      "kind": "tad",
+      "index": 62
+    },
+    {
+      "start_s": 18.199,
+      "end_s": 18.843,
+      "score": 0.078298,
+      "kind": "tad",
+      "index": 47
+    },
+    {
+      "start_s": 151.373,
+      "end_s": 153.369,
+      "score": 0.069336,
+      "kind": "tad",
+      "index": 134
+    },
+    {
+      "start_s": 53.768,
+      "end_s": 55.038,
+      "score": 0.064056,
+      "kind": "tad",
+      "index": 73
+    },
+    {
+      "start_s": 123.509,
+      "end_s": 125.314,
+      "score": 0.057192,
+      "kind": "tad",
+      "index": 117
+    },
+    {
+      "start_s": 20.048,
+      "end_s": 21.243,
+      "score": 0.056534,
+      "kind": "tad",
+      "index": 49
+    },
+    {
+      "start_s": 188.221,
+      "end_s": 189.814,
+      "score": 0.05511,
+      "kind": "tad",
+      "index": 167
+    },
+    {
+      "start_s": 177.092,
+      "end_s": 178.382,
+      "score": 0.053587,
+      "kind": "tad",
+      "index": 160
+    },
+    {
+      "start_s": 206.072,
+      "end_s": 208.207,
+      "score": 0.052111,
+      "kind": "tad",
+      "index": 178
+    },
+    {
+      "start_s": 124.984,
+      "end_s": 125.837,
+      "score": 0.050303,
+      "kind": "tad",
+      "index": 120
+    },
+    {
+      "start_s": 140.307,
+      "end_s": 140.787,
+      "score": 0.050293,
+      "kind": "tad",
+      "index": 129
+    },
+    {
+      "start_s": 219.094,
+      "end_s": 222.244,
+      "score": 0.046878,
+      "kind": "tad",
+      "index": 186
+    },
+    {
+      "start_s": 106.334,
+      "end_s": 107.537,
+      "score": 0.046631,
+      "kind": "tad",
+      "index": 108
+    },
+    {
+      "start_s": 237.176,
+      "end_s": 237.964,
+      "score": 0.043297,
+      "kind": "tad",
+      "index": 196
+    },
+    {
+      "start_s": 52.963,
+      "end_s": 53.768,
+      "score": 0.042923,
+      "kind": "tad",
+      "index": 71
+    },
+    {
+      "start_s": 6.761,
+      "end_s": 8.061,
+      "score": 0.041992,
+      "kind": "tad",
+      "index": 15
+    },
+    {
+      "start_s": 84.232,
+      "end_s": 84.712,
+      "score": 0.041853,
+      "kind": "tad",
+      "index": 103
+    },
+    {
+      "start_s": 69.143,
+      "end_s": 69.997,
+      "score": 0.040866,
+      "kind": "tad",
+      "index": 87
+    },
+    {
+      "start_s": 54.743,
+      "end_s": 55.245,
+      "score": 0.038637,
+      "kind": "tad",
+      "index": 76
+    },
+    {
+      "start_s": 245.095,
+      "end_s": 245.798,
+      "score": 0.037354,
+      "kind": "tad",
+      "index": 199
+    },
+    {
+      "start_s": 37.638,
+      "end_s": 38.328,
+      "score": 0.037232,
+      "kind": "tad",
+      "index": 58
+    },
+    {
+      "start_s": 124.582,
+      "end_s": 125.282,
+      "score": 0.036948,
+      "kind": "tad",
+      "index": 119
+    },
+    {
+      "start_s": 139.531,
+      "end_s": 140.785,
+      "score": 0.036498,
+      "kind": "tad",
+      "index": 128
+    },
+    {
+      "start_s": 221.68,
+      "end_s": 222.018,
+      "score": 0.035705,
+      "kind": "tad",
+      "index": 191
+    },
+    {
+      "start_s": 39.959,
+      "end_s": 40.474,
+      "score": 0.035612,
+      "kind": "tad",
+      "index": 64
+    },
+    {
+      "start_s": 14.674,
+      "end_s": 15.042,
+      "score": 0.035156,
+      "kind": "tad",
+      "index": 34
+    },
+    {
+      "start_s": 152.855,
+      "end_s": 153.342,
+      "score": 0.035099,
+      "kind": "tad",
+      "index": 137
+    },
+    {
+      "start_s": 18.743,
+      "end_s": 21.233,
+      "score": 0.034031,
+      "kind": "tad",
+      "index": 48
+    },
+    {
+      "start_s": 36.256,
+      "end_s": 40.096,
+      "score": 0.032668,
+      "kind": "tad",
+      "index": 55
+    },
+    {
+      "start_s": 167.351,
+      "end_s": 168.331,
+      "score": 0.031982,
+      "kind": "tad",
+      "index": 144
+    },
+    {
+      "start_s": 189.404,
+      "end_s": 189.992,
+      "score": 0.03178,
+      "kind": "tad",
+      "index": 169
+    },
+    {
+      "start_s": 220.465,
+      "end_s": 221.092,
+      "score": 0.030975,
+      "kind": "tad",
+      "index": 189
+    },
+    {
+      "start_s": 82.263,
+      "end_s": 85.143,
+      "score": 0.03073,
+      "kind": "tad",
+      "index": 99
+    },
+    {
+      "start_s": 125.499,
+      "end_s": 126.288,
+      "score": 0.030601,
+      "kind": "tad",
+      "index": 122
+    },
+    {
+      "start_s": 236.891,
+      "end_s": 237.577,
+      "score": 0.029462,
+      "kind": "tad",
+      "index": 195
+    },
+    {
+      "start_s": 80.53,
+      "end_s": 80.927,
+      "score": 0.028442,
+      "kind": "tad",
+      "index": 96
+    },
+    {
+      "start_s": 235.66,
+      "end_s": 236.391,
+      "score": 0.028101,
+      "kind": "tad",
+      "index": 194
+    },
+    {
+      "start_s": 14.32,
+      "end_s": 14.669,
+      "score": 0.027222,
+      "kind": "tad",
+      "index": 31
+    },
+    {
+      "start_s": 15.467,
+      "end_s": 18.303,
+      "score": 0.027078,
+      "kind": "tad",
+      "index": 38
+    },
+    {
+      "start_s": 52.927,
+      "end_s": 54.848,
+      "score": 0.02629,
+      "kind": "tad",
+      "index": 70
+    },
+    {
+      "start_s": 153.369,
+      "end_s": 154.621,
+      "score": 0.026001,
+      "kind": "tad",
+      "index": 139
+    },
+    {
+      "start_s": 7.989,
+      "end_s": 8.576,
+      "score": 0.025918,
+      "kind": "tad",
+      "index": 17
+    },
+    {
+      "start_s": 168.006,
+      "end_s": 168.771,
+      "score": 0.025614,
+      "kind": "tad",
+      "index": 145
+    },
+    {
+      "start_s": 55.117,
+      "end_s": 55.352,
+      "score": 0.025268,
+      "kind": "tad",
+      "index": 77
+    },
+    {
+      "start_s": 12.731,
+      "end_s": 12.899,
+      "score": 0.025146,
+      "kind": "tad",
+      "index": 23
+    },
+    {
+      "start_s": 106.516,
+      "end_s": 108.757,
+      "score": 0.025004,
+      "kind": "tad",
+      "index": 109
+    },
+    {
+      "start_s": 40.336,
+      "end_s": 40.881,
+      "score": 0.024861,
+      "kind": "tad",
+      "index": 66
+    },
+    {
+      "start_s": 15.431,
+      "end_s": 15.808,
+      "score": 0.024679,
+      "kind": "tad",
+      "index": 37
+    },
+    {
+      "start_s": 176.519,
+      "end_s": 177.967,
+      "score": 0.024254,
+      "kind": "tad",
+      "index": 159
+    },
+    {
+      "start_s": 69.861,
+      "end_s": 70.906,
+      "score": 0.024001,
+      "kind": "tad",
+      "index": 89
+    },
+    {
+      "start_s": 12.578,
+      "end_s": 12.731,
+      "score": 0.022949,
+      "kind": "tad",
+      "index": 22
+    },
+    {
+      "start_s": 207.412,
+      "end_s": 208.535,
+      "score": 0.022829,
+      "kind": "tad",
+      "index": 179
+    },
+    {
+      "start_s": 8.364,
+      "end_s": 8.873,
+      "score": 0.022727,
+      "kind": "tad",
+      "index": 18
+    },
+    {
+      "start_s": 12.988,
+      "end_s": 13.21,
+      "score": 0.022339,
+      "kind": "tad",
+      "index": 25
+    },
+    {
+      "start_s": 237.844,
+      "end_s": 238.358,
+      "score": 0.022122,
+      "kind": "tad",
+      "index": 197
+    },
+    {
+      "start_s": 38.521,
+      "end_s": 40.181,
+      "score": 0.021854,
+      "kind": "tad",
+      "index": 61
+    },
+    {
+      "start_s": 17.937,
+      "end_s": 19.033,
+      "score": 0.02169,
+      "kind": "tad",
+      "index": 44
+    },
+    {
+      "start_s": 13.201,
+      "end_s": 13.383,
+      "score": 0.021582,
+      "kind": "tad",
+      "index": 26
+    },
+    {
+      "start_s": 14.644,
+      "end_s": 14.844,
+      "score": 0.021513,
+      "kind": "tad",
+      "index": 33
+    },
+    {
+      "start_s": 55.341,
+      "end_s": 55.507,
+      "score": 0.021206,
+      "kind": "tad",
+      "index": 79
+    },
+    {
+      "start_s": 12.851,
+      "end_s": 13.05,
+      "score": 0.020635,
+      "kind": "tad",
+      "index": 24
+    },
+    {
+      "start_s": 107.537,
+      "end_s": 108.019,
+      "score": 0.020582,
+      "kind": "tad",
+      "index": 110
+    },
+    {
+      "start_s": 15.751,
+      "end_s": 16.106,
+      "score": 0.020447,
+      "kind": "tad",
+      "index": 40
+    },
+    {
+      "start_s": 12.394,
+      "end_s": 12.564,
+      "score": 0.020386,
+      "kind": "tad",
+      "index": 21
+    },
+    {
+      "start_s": 7.687,
+      "end_s": 8.134,
+      "score": 0.019652,
+      "kind": "tad",
+      "index": 16
+    },
+    {
+      "start_s": 70.763,
+      "end_s": 71.333,
+      "score": 0.019648,
+      "kind": "tad",
+      "index": 90
+    },
+    {
+      "start_s": 221.299,
+      "end_s": 222.217,
+      "score": 0.019641,
+      "kind": "tad",
+      "index": 190
+    },
+    {
+      "start_s": 55.474,
+      "end_s": 55.896,
+      "score": 0.01963,
+      "kind": "tad",
+      "index": 80
+    },
+    {
+      "start_s": 189.935,
+      "end_s": 190.462,
+      "score": 0.01963,
+      "kind": "tad",
+      "index": 170
+    },
+    {
+      "start_s": 245.253,
+      "end_s": 246.34,
+      "score": 0.019387,
+      "kind": "tad",
+      "index": 200
+    },
+    {
+      "start_s": 14.802,
+      "end_s": 15.245,
+      "score": 0.0192,
+      "kind": "tad",
+      "index": 35
+    },
+    {
+      "start_s": 21.676,
+      "end_s": 22.071,
+      "score": 0.019165,
+      "kind": "tad",
+      "index": 52
+    },
+    {
+      "start_s": 67.6,
+      "end_s": 69.106,
+      "score": 0.019156,
+      "kind": "tad",
+      "index": 84
+    },
+    {
+      "start_s": 123.519,
+      "end_s": 124.094,
+      "score": 0.0187,
+      "kind": "tad",
+      "index": 118
+    },
+    {
+      "start_s": 217.922,
+      "end_s": 218.26,
+      "score": 0.018555,
+      "kind": "tad",
+      "index": 184
+    },
+    {
+      "start_s": 40.2,
+      "end_s": 40.455,
+      "score": 0.018483,
+      "kind": "tad",
+      "index": 65
+    },
+    {
+      "start_s": 125.124,
+      "end_s": 125.606,
+      "score": 0.017983,
+      "kind": "tad",
+      "index": 121
+    },
+    {
+      "start_s": 140.638,
+      "end_s": 140.885,
+      "score": 0.017966,
+      "kind": "tad",
+      "index": 130
+    },
+    {
+      "start_s": 13.39,
+      "end_s": 13.552,
+      "score": 0.017944,
+      "kind": "tad",
+      "index": 27
+    },
+    {
+      "start_s": 177.43,
+      "end_s": 178.087,
+      "score": 0.017785,
+      "kind": "tad",
+      "index": 161
+    },
+    {
+      "start_s": 154.144,
+      "end_s": 155.14,
+      "score": 0.017628,
+      "kind": "tad",
+      "index": 140
+    },
+    {
+      "start_s": 84.493,
+      "end_s": 85.223,
+      "score": 0.017588,
+      "kind": "tad",
+      "index": 104
+    },
+    {
+      "start_s": 69.508,
+      "end_s": 69.899,
+      "score": 0.017508,
+      "kind": "tad",
+      "index": 88
+    },
+    {
+      "start_s": 40.929,
+      "end_s": 41.146,
+      "score": 0.017456,
+      "kind": "tad",
+      "index": 67
+    },
+    {
+      "start_s": 71.49,
+      "end_s": 71.932,
+      "score": 0.017456,
+      "kind": "tad",
+      "index": 92
+    },
+    {
+      "start_s": 126.536,
+      "end_s": 127.016,
+      "score": 0.017456,
+      "kind": "tad",
+      "index": 125
+    },
+    {
+      "start_s": 186.016,
+      "end_s": 186.465,
+      "score": 0.017456,
+      "kind": "tad",
+      "index": 164
+    },
+    {
+      "start_s": 139.14,
+      "end_s": 139.605,
+      "score": 0.0169,
+      "kind": "tad",
+      "index": 127
+    },
+    {
+      "start_s": 151.583,
+      "end_s": 153.899,
+      "score": 0.016713,
+      "kind": "tad",
+      "index": 135
+    },
+    {
+      "start_s": 176.341,
+      "end_s": 176.667,
+      "score": 0.016689,
+      "kind": "tad",
+      "index": 158
+    },
+    {
+      "start_s": 80.664,
+      "end_s": 81.07,
+      "score": 0.016628,
+      "kind": "tad",
+      "index": 97
+    },
+    {
+      "start_s": 21.408,
+      "end_s": 21.6,
+      "score": 0.016357,
+      "kind": "tad",
+      "index": 51
+    },
+    {
+      "start_s": 209.143,
+      "end_s": 209.611,
+      "score": 0.016357,
+      "kind": "tad",
+      "index": 182
+    },
+    {
+      "start_s": 205.994,
+      "end_s": 207.039,
+      "score": 0.016156,
+      "kind": "tad",
+      "index": 176
+    },
+    {
+      "start_s": 13.52,
+      "end_s": 13.709,
+      "score": 0.016034,
+      "kind": "tad",
+      "index": 28
+    },
+    {
+      "start_s": 15.037,
+      "end_s": 15.566,
+      "score": 0.016015,
+      "kind": "tad",
+      "index": 36
+    },
+    {
+      "start_s": 5.916,
+      "end_s": 7.731,
+      "score": 0.015963,
+      "kind": "tad",
+      "index": 13
+    },
+    {
+      "start_s": 172.688,
+      "end_s": 172.919,
+      "score": 0.015869,
+      "kind": "tad",
+      "index": 153
+    },
+    {
+      "start_s": 5.646,
+      "end_s": 5.95,
+      "score": 0.015861,
+      "kind": "tad",
+      "index": 12
+    },
+    {
+      "start_s": 20.398,
+      "end_s": 21.151,
+      "score": 0.015783,
+      "kind": "tad",
+      "index": 50
+    },
+    {
+      "start_s": 2.739,
+      "end_s": 3.035,
+      "score": 0.015442,
+      "kind": "tad",
+      "index": 5
+    },
+    {
+      "start_s": 189.092,
+      "end_s": 189.839,
+      "score": 0.015423,
+      "kind": "tad",
+      "index": 168
+    },
+    {
+      "start_s": 82.33,
+      "end_s": 83.02,
+      "score": 0.01536,
+      "kind": "tad",
+      "index": 100
+    },
+    {
+      "start_s": 36.266,
+      "end_s": 37.066,
+      "score": 0.015349,
+      "kind": "tad",
+      "index": 56
+    },
+    {
+      "start_s": 167.343,
+      "end_s": 167.658,
+      "score": 0.015083,
+      "kind": "tad",
+      "index": 143
+    },
+    {
+      "start_s": 3.072,
+      "end_s": 3.369,
+      "score": 0.014954,
+      "kind": "tad",
+      "index": 6
+    },
+    {
+      "start_s": 3.638,
+      "end_s": 3.759,
+      "score": 0.014954,
+      "kind": "tad",
+      "index": 8
+    },
+    {
+      "start_s": 4.858,
+      "end_s": 5.075,
+      "score": 0.014954,
+      "kind": "tad",
+      "index": 10
+    },
+    {
+      "start_s": 61.449,
+      "end_s": 61.536,
+      "score": 0.014954,
+      "kind": "tad",
+      "index": 82
+    },
+    {
+      "start_s": 171.727,
+      "end_s": 171.969,
+      "score": 0.014954,
+      "kind": "tad",
+      "index": 149
+    },
+    {
+      "start_s": 12.231,
+      "end_s": 12.417,
+      "score": 0.01481,
+      "kind": "tad",
+      "index": 20
+    },
+    {
+      "start_s": 208.09,
+      "end_s": 208.856,
+      "score": 0.01468,
+      "kind": "tad",
+      "index": 181
+    },
+    {
+      "start_s": 16.1,
+      "end_s": 16.526,
+      "score": 0.014596,
+      "kind": "tad",
+      "index": 42
+    },
+    {
+      "start_s": 219.186,
+      "end_s": 220.399,
+      "score": 0.014577,
+      "kind": "tad",
+      "index": 187
+    },
+    {
+      "start_s": 2.447,
+      "end_s": 2.644,
+      "score": 0.014526,
+      "kind": "tad",
+      "index": 4
+    },
+    {
+      "start_s": 141.104,
+      "end_s": 141.702,
+      "score": 0.014526,
+      "kind": "tad",
+      "index": 131
+    },
+    {
+      "start_s": 156.128,
+      "end_s": 156.295,
+      "score": 0.014526,
+      "kind": "tad",
+      "index": 142
+    },
+    {
+      "start_s": 84.549,
+      "end_s": 84.715,
+      "score": 0.014286,
+      "kind": "tad",
+      "index": 105
+    },
+    {
+      "start_s": 56.165,
+      "end_s": 56.637,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 81
+    },
+    {
+      "start_s": 67.08,
+      "end_s": 67.563,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 83
+    },
+    {
+      "start_s": 110.625,
+      "end_s": 110.851,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 112
+    },
+    {
+      "start_s": 112.464,
+      "end_s": 112.555,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 115
+    },
+    {
+      "start_s": 171.481,
+      "end_s": 171.624,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 147
+    },
+    {
+      "start_s": 173.555,
+      "end_s": 174.019,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 155
+    },
+    {
+      "start_s": 190.725,
+      "end_s": 191.077,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 172
+    },
+    {
+      "start_s": 195.34,
+      "end_s": 195.479,
+      "score": 0.014038,
+      "kind": "tad",
+      "index": 173
+    },
+    {
+      "start_s": 8.857,
+      "end_s": 9.184,
+      "score": 0.014028,
+      "kind": "tad",
+      "index": 19
+    },
+    {
+      "start_s": 39.899,
+      "end_s": 40.277,
+      "score": 0.013895,
+      "kind": "tad",
+      "index": 63
+    },
+    {
+      "start_s": 80.451,
+      "end_s": 80.57,
+      "score": 0.013844,
+      "kind": "tad",
+      "index": 95
+    },
+    {
+      "start_s": 18.16,
+      "end_s": 18.66,
+      "score": 0.013823,
+      "kind": "tad",
+      "index": 46
+    },
+    {
+      "start_s": 13.676,
+      "end_s": 13.87,
+      "score": 0.013798,
+      "kind": "tad",
+      "index": 29
+    },
+    {
+      "start_s": 3.471,
+      "end_s": 3.604,
+      "score": 0.013611,
+      "kind": "tad",
+      "index": 7
+    },
+    {
+      "start_s": 178.883,
+      "end_s": 179.461,
+      "score": 0.013611,
+      "kind": "tad",
+      "index": 163
+    },
+    {
+      "start_s": 6.0,
+      "end_s": 6.331,
+      "score": 0.013594,
+      "kind": "tad",
+      "index": 14
+    },
+    {
+      "start_s": 195.469,
+      "end_s": 195.617,
+      "score": 0.013575,
+      "kind": "tad",
+      "index": 174
+    },
+    {
+      "start_s": 54.188,
+      "end_s": 54.788,
+      "score": 0.013541,
+      "kind": "tad",
+      "index": 75
+    },
+    {
+      "start_s": 126.042,
+      "end_s": 126.587,
+      "score": 0.013422,
+      "kind": "tad",
+      "index": 124
+    },
+    {
+      "start_s": 71.222,
+      "end_s": 71.528,
+      "score": 0.013372,
+      "kind": "tad",
+      "index": 91
+    },
+    {
+      "start_s": 106.323,
+      "end_s": 106.713,
+      "score": 0.013286,
+      "kind": "tad",
+      "index": 107
+    },
+    {
+      "start_s": 5.157,
+      "end_s": 5.602,
+      "score": 0.013245,
+      "kind": "tad",
+      "index": 11
+    },
+    {
+      "start_s": 13.987,
+      "end_s": 14.296,
+      "score": 0.013245,
+      "kind": "tad",
+      "index": 30
+    },
+    {
+      "start_s": 45.338,
+      "end_s": 45.666,
+      "score": 0.013245,
+      "kind": "tad",
+      "index": 68
+    },
+    {
+      "start_s": 190.509,
+      "end_s": 190.697,
+      "score": 0.013245,
+      "kind": "tad",
+      "index": 171
+    },
+    {
+      "start_s": 2.3,
+      "end_s": 2.496,
+      "score": 0.013072,
+      "kind": "tad",
+      "index": 3
+    },
+    {
+      "start_s": 38.406,
+      "end_s": 38.896,
+      "score": 0.012997,
+      "kind": "tad",
+      "index": 60
+    },
+    {
+      "start_s": 172.572,
+      "end_s": 172.758,
+      "score": 0.01294,
+      "kind": "tad",
+      "index": 152
+    },
+    {
+      "start_s": 55.233,
+      "end_s": 55.448,
+      "score": 0.012879,
+      "kind": "tad",
+      "index": 78
+    },
+    {
+      "start_s": 171.66,
+      "end_s": 171.765,
+      "score": 0.012854,
+      "kind": "tad",
+      "index": 148
+    },
+    {
+      "start_s": 33.798,
+      "end_s": 34.1,
+      "score": 0.012817,
+      "kind": "tad",
+      "index": 53
+    },
+    {
+      "start_s": 72.246,
+      "end_s": 72.549,
+      "score": 0.012817,
+      "kind": "tad",
+      "index": 94
+    },
+    {
+      "start_s": 110.929,
+      "end_s": 111.185,
+      "score": 0.012817,
+      "kind": "tad",
+      "index": 113
+    },
+    {
+      "start_s": 155.235,
+      "end_s": 155.864,
+      "score": 0.012817,
+      "kind": "tad",
+      "index": 141
+    },
+    {
+      "start_s": 172.069,
+      "end_s": 172.322,
+      "score": 0.012817,
+      "kind": "tad",
+      "index": 150
+    },
+    {
+      "start_s": 216.853,
+      "end_s": 217.157,
+      "score": 0.012817,
+      "kind": "tad",
+      "index": 183
+    },
+    {
+      "start_s": 16.645,
+      "end_s": 17.185,
+      "score": 0.012704,
+      "kind": "tad",
+      "index": 43
+    },
+    {
+      "start_s": 168.682,
+      "end_s": 169.301,
+      "score": 0.012698,
+      "kind": "tad",
+      "index": 146
+    },
+    {
+      "start_s": 68.291,
+      "end_s": 70.076,
+      "score": 0.012661,
+      "kind": "tad",
+      "index": 86
+    },
+    {
+      "start_s": 175.444,
+      "end_s": 176.662,
+      "score": 0.012571,
+      "kind": "tad",
+      "index": 157
+    },
+    {
+      "start_s": 14.491,
+      "end_s": 14.697,
+      "score": 0.012495,
+      "kind": "tad",
+      "index": 32
+    },
+    {
+      "start_s": 3.77,
+      "end_s": 3.915,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 9
+    },
+    {
+      "start_s": 71.967,
+      "end_s": 72.129,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 93
+    },
+    {
+      "start_s": 105.341,
+      "end_s": 106.271,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 106
+    },
+    {
+      "start_s": 112.303,
+      "end_s": 112.394,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 114
+    },
+    {
+      "start_s": 138.484,
+      "end_s": 138.691,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 126
+    },
+    {
+      "start_s": 205.298,
+      "end_s": 205.944,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 175
+    },
+    {
+      "start_s": 222.789,
+      "end_s": 223.168,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 192
+    },
+    {
+      "start_s": 238.63,
+      "end_s": 238.999,
+      "score": 0.012451,
+      "kind": "tad",
+      "index": 198
+    },
+    {
+      "start_s": 152.954,
+      "end_s": 153.575,
+      "score": 0.012418,
+      "kind": "tad",
+      "index": 138
+    },
+    {
+      "start_s": 172.869,
+      "end_s": 173.075,
+      "score": 0.012396,
+      "kind": "tad",
+      "index": 154
+    },
+    {
+      "start_s": 125.592,
+      "end_s": 125.667,
+      "score": 0.012364,
+      "kind": "tad",
+      "index": 123
+    },
+    {
+      "start_s": 16.007,
+      "end_s": 16.239,
+      "score": 0.012357,
+      "kind": "tad",
+      "index": 41
+    },
+    {
+      "start_s": 2.166,
+      "end_s": 2.324,
+      "score": 0.012323,
+      "kind": "tad",
+      "index": 2
+    },
+    {
+      "start_s": 172.449,
+      "end_s": 172.595,
+      "score": 0.012313,
+      "kind": "tad",
+      "index": 151
+    },
+    {
+      "start_s": 150.866,
+      "end_s": 151.723,
+      "score": 0.012273,
+      "kind": "tad",
+      "index": 133
+    },
+    {
+      "start_s": 206.049,
+      "end_s": 206.305,
+      "score": 0.012155,
+      "kind": "tad",
+      "index": 177
+    },
+    {
+      "start_s": 151.651,
+      "end_s": 151.877,
+      "score": 0.012133,
+      "kind": "tad",
+      "index": 136
+    },
+    {
+      "start_s": 52.778,
+      "end_s": 53.053,
+      "score": 0.012127,
+      "kind": "tad",
+      "index": 69
+    },
+    {
+      "start_s": 53.768,
+      "end_s": 54.338,
+      "score": 0.012086,
+      "kind": "tad",
+      "index": 74
+    },
+    {
+      "start_s": 1.19,
+      "end_s": 1.393,
+      "score": 0.012024,
+      "kind": "tad",
+      "index": 1
+    },
+    {
+      "start_s": 110.297,
+      "end_s": 110.484,
+      "score": 0.012024,
+      "kind": "tad",
+      "index": 111
+    },
+    {
+      "start_s": 149.671,
+      "end_s": 150.036,
+      "score": 0.012024,
+      "kind": "tad",
+      "index": 132
+    },
+    {
+      "start_s": 174.357,
+      "end_s": 174.774,
+      "score": 0.012024,
+      "kind": "tad",
+      "index": 156
+    }
+  ],
+  "rallies": [
+    {
+      "start_s": 4.5,
+      "end_s": 9.0,
+      "score": 0.8233,
+      "source": "tad_ocr",
+      "tad_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "ocr_indices": [
+        1
+      ],
+      "tad_score": 0.041992,
+      "ocr_score": 0.8233
+    },
+    {
+      "start_s": 12.578,
+      "end_s": 13.383,
+      "score": 0.025146,
+      "source": "tad_only",
+      "tad_indices": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.025146,
+      "ocr_score": null
+    },
+    {
+      "start_s": 14.32,
+      "end_s": 23.25,
+      "score": 0.7695,
+      "source": "tad_ocr",
+      "tad_indices": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "ocr_indices": [
+        2
+      ],
+      "tad_score": 0.253906,
+      "ocr_score": 0.7695
+    },
+    {
+      "start_s": 36.186,
+      "end_s": 40.75,
+      "score": 0.9967,
+      "source": "tad_ocr",
+      "tad_indices": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "ocr_indices": [
+        3
+      ],
+      "tad_score": 0.691406,
+      "ocr_score": 0.9967
+    },
+    {
+      "start_s": 51.25,
+      "end_s": 55.75,
+      "score": 0.9973,
+      "source": "tad_ocr",
+      "tad_indices": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "ocr_indices": [
+        4
+      ],
+      "tad_score": 0.332031,
+      "ocr_score": 0.9973
+    },
+    {
+      "start_s": 67.08,
+      "end_s": 71.75,
+      "score": 0.9938,
+      "source": "tad_ocr",
+      "tad_indices": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "ocr_indices": [
+        5
+      ],
+      "tad_score": 0.119141,
+      "ocr_score": 0.9938
+    },
+    {
+      "start_s": 80.451,
+      "end_s": 81.07,
+      "score": 0.028442,
+      "source": "tad_only",
+      "tad_indices": [
+        95,
+        96,
+        97
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.028442,
+      "ocr_score": null
+    },
+    {
+      "start_s": 81.25,
+      "end_s": 85.75,
+      "score": 0.9974,
+      "source": "tad_ocr",
+      "tad_indices": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "ocr_indices": [
+        6
+      ],
+      "tad_score": 0.337891,
+      "ocr_score": 0.9974
+    },
+    {
+      "start_s": 105.341,
+      "end_s": 110.75,
+      "score": 0.9968,
+      "source": "tad_ocr",
+      "tad_indices": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "ocr_indices": [
+        7
+      ],
+      "tad_score": 0.046631,
+      "ocr_score": 0.9968
+    },
+    {
+      "start_s": 122.75,
+      "end_s": 127.25,
+      "score": 0.9927,
+      "source": "tad_ocr",
+      "tad_indices": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "ocr_indices": [
+        8
+      ],
+      "tad_score": 0.371094,
+      "ocr_score": 0.9927
+    },
+    {
+      "start_s": 137.25,
+      "end_s": 141.75,
+      "score": 0.9979,
+      "source": "tad_ocr",
+      "tad_indices": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "ocr_indices": [
+        9
+      ],
+      "tad_score": 0.050293,
+      "ocr_score": 0.9979
+    },
+    {
+      "start_s": 150.866,
+      "end_s": 156.25,
+      "score": 0.9952,
+      "source": "tad_ocr",
+      "tad_indices": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "ocr_indices": [
+        10
+      ],
+      "tad_score": 0.069336,
+      "ocr_score": 0.9952
+    },
+    {
+      "start_s": 167.343,
+      "end_s": 169.301,
+      "score": 0.031982,
+      "source": "tad_only",
+      "tad_indices": [
+        143,
+        144,
+        145,
+        146
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.031982,
+      "ocr_score": null
+    },
+    {
+      "start_s": 175.444,
+      "end_s": 180.25,
+      "score": 0.946,
+      "source": "tad_ocr",
+      "tad_indices": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163
+      ],
+      "ocr_indices": [
+        11
+      ],
+      "tad_score": 0.124023,
+      "ocr_score": 0.946
+    },
+    {
+      "start_s": 186.75,
+      "end_s": 191.25,
+      "score": 0.9994,
+      "source": "tad_ocr",
+      "tad_indices": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172
+      ],
+      "ocr_indices": [
+        12
+      ],
+      "tad_score": 0.78125,
+      "ocr_score": 0.9994
+    },
+    {
+      "start_s": 204.75,
+      "end_s": 209.25,
+      "score": 0.9994,
+      "source": "tad_ocr",
+      "tad_indices": [
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "ocr_indices": [
+        13
+      ],
+      "tad_score": 0.084961,
+      "ocr_score": 0.9994
+    },
+    {
+      "start_s": 217.922,
+      "end_s": 222.75,
+      "score": 0.9994,
+      "source": "tad_ocr",
+      "tad_indices": [
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "ocr_indices": [
+        14
+      ],
+      "tad_score": 0.46875,
+      "ocr_score": 0.9994
+    },
+    {
+      "start_s": 234.25,
+      "end_s": 238.75,
+      "score": 0.9995,
+      "source": "tad_ocr",
+      "tad_indices": [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "ocr_indices": [
+        15
+      ],
+      "tad_score": 0.129883,
+      "ocr_score": 0.9995
+    },
+    {
+      "start_s": 245.095,
+      "end_s": 246.34,
+      "score": 0.037354,
+      "source": "tad_only",
+      "tad_indices": [
+        199,
+        200
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.037354,
+      "ocr_score": null
+    }
+  ],
+  "tad_merged": [
+    {
+      "start_s": 1.19,
+      "end_s": 1.393,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        1
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null
+    },
+    {
+      "start_s": 2.166,
+      "end_s": 2.644,
+      "score": 0.014526,
+      "source": "tad_only",
+      "tad_indices": [
+        2,
+        3,
+        4
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014526,
+      "ocr_score": null
+    },
+    {
+      "start_s": 2.739,
+      "end_s": 3.035,
+      "score": 0.015442,
+      "source": "tad_only",
+      "tad_indices": [
+        5
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.015442,
+      "ocr_score": null
+    },
+    {
+      "start_s": 3.072,
+      "end_s": 3.369,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        6
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null
+    },
+    {
+      "start_s": 3.471,
+      "end_s": 3.604,
+      "score": 0.013611,
+      "source": "tad_only",
+      "tad_indices": [
+        7
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013611,
+      "ocr_score": null
+    },
+    {
+      "start_s": 3.638,
+      "end_s": 3.759,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        8
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null
+    },
+    {
+      "start_s": 3.77,
+      "end_s": 3.915,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        9
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 4.858,
+      "end_s": 5.075,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        10
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null
+    },
+    {
+      "start_s": 5.157,
+      "end_s": 5.602,
+      "score": 0.013245,
+      "source": "tad_only",
+      "tad_indices": [
+        11
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013245,
+      "ocr_score": null
+    },
+    {
+      "start_s": 5.646,
+      "end_s": 9.184,
+      "score": 0.041992,
+      "source": "tad_only",
+      "tad_indices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.041992,
+      "ocr_score": null
+    },
+    {
+      "start_s": 12.231,
+      "end_s": 12.564,
+      "score": 0.020386,
+      "source": "tad_only",
+      "tad_indices": [
+        20,
+        21
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.020386,
+      "ocr_score": null
+    },
+    {
+      "start_s": 12.578,
+      "end_s": 13.383,
+      "score": 0.025146,
+      "source": "tad_only",
+      "tad_indices": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.025146,
+      "ocr_score": null
+    },
+    {
+      "start_s": 13.39,
+      "end_s": 13.87,
+      "score": 0.017944,
+      "source": "tad_only",
+      "tad_indices": [
+        27,
+        28,
+        29
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.017944,
+      "ocr_score": null
+    },
+    {
+      "start_s": 13.987,
+      "end_s": 14.296,
+      "score": 0.013245,
+      "source": "tad_only",
+      "tad_indices": [
+        30
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013245,
+      "ocr_score": null
+    },
+    {
+      "start_s": 14.32,
+      "end_s": 21.243,
+      "score": 0.253906,
+      "source": "tad_only",
+      "tad_indices": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.253906,
+      "ocr_score": null
+    },
+    {
+      "start_s": 21.408,
+      "end_s": 21.6,
+      "score": 0.016357,
+      "source": "tad_only",
+      "tad_indices": [
+        51
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.016357,
+      "ocr_score": null
+    },
+    {
+      "start_s": 21.676,
+      "end_s": 22.071,
+      "score": 0.019165,
+      "source": "tad_only",
+      "tad_indices": [
+        52
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.019165,
+      "ocr_score": null
+    },
+    {
+      "start_s": 33.798,
+      "end_s": 34.1,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        53
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null
+    },
+    {
+      "start_s": 36.186,
+      "end_s": 40.881,
+      "score": 0.691406,
+      "source": "tad_only",
+      "tad_indices": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.691406,
+      "ocr_score": null
+    },
+    {
+      "start_s": 40.929,
+      "end_s": 41.146,
+      "score": 0.017456,
+      "source": "tad_only",
+      "tad_indices": [
+        67
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.017456,
+      "ocr_score": null
+    },
+    {
+      "start_s": 45.338,
+      "end_s": 45.666,
+      "score": 0.013245,
+      "source": "tad_only",
+      "tad_indices": [
+        68
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013245,
+      "ocr_score": null
+    },
+    {
+      "start_s": 52.778,
+      "end_s": 55.896,
+      "score": 0.332031,
+      "source": "tad_only",
+      "tad_indices": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.332031,
+      "ocr_score": null
+    },
+    {
+      "start_s": 56.165,
+      "end_s": 56.637,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        81
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 61.449,
+      "end_s": 61.536,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        82
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null
+    },
+    {
+      "start_s": 67.08,
+      "end_s": 67.563,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        83
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 67.6,
+      "end_s": 71.932,
+      "score": 0.119141,
+      "source": "tad_only",
+      "tad_indices": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.119141,
+      "ocr_score": null
+    },
+    {
+      "start_s": 71.967,
+      "end_s": 72.129,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        93
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 72.246,
+      "end_s": 72.549,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        94
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null
+    },
+    {
+      "start_s": 80.451,
+      "end_s": 81.07,
+      "score": 0.028442,
+      "source": "tad_only",
+      "tad_indices": [
+        95,
+        96,
+        97
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.028442,
+      "ocr_score": null
+    },
+    {
+      "start_s": 82.093,
+      "end_s": 85.223,
+      "score": 0.337891,
+      "source": "tad_only",
+      "tad_indices": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.337891,
+      "ocr_score": null
+    },
+    {
+      "start_s": 105.341,
+      "end_s": 106.271,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        106
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 106.323,
+      "end_s": 108.757,
+      "score": 0.046631,
+      "source": "tad_only",
+      "tad_indices": [
+        107,
+        108,
+        109,
+        110
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.046631,
+      "ocr_score": null
+    },
+    {
+      "start_s": 110.297,
+      "end_s": 110.484,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        111
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null
+    },
+    {
+      "start_s": 110.625,
+      "end_s": 110.851,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        112
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 110.929,
+      "end_s": 111.185,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        113
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null
+    },
+    {
+      "start_s": 112.303,
+      "end_s": 112.394,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        114
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 112.464,
+      "end_s": 112.555,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        115
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 123.484,
+      "end_s": 127.016,
+      "score": 0.371094,
+      "source": "tad_only",
+      "tad_indices": [
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.371094,
+      "ocr_score": null
+    },
+    {
+      "start_s": 138.484,
+      "end_s": 138.691,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        126
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 139.14,
+      "end_s": 140.885,
+      "score": 0.050293,
+      "source": "tad_only",
+      "tad_indices": [
+        127,
+        128,
+        129,
+        130
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.050293,
+      "ocr_score": null
+    },
+    {
+      "start_s": 141.104,
+      "end_s": 141.702,
+      "score": 0.014526,
+      "source": "tad_only",
+      "tad_indices": [
+        131
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014526,
+      "ocr_score": null
+    },
+    {
+      "start_s": 149.671,
+      "end_s": 150.036,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        132
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null
+    },
+    {
+      "start_s": 150.866,
+      "end_s": 155.14,
+      "score": 0.069336,
+      "source": "tad_only",
+      "tad_indices": [
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.069336,
+      "ocr_score": null
+    },
+    {
+      "start_s": 155.235,
+      "end_s": 155.864,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        141
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null
+    },
+    {
+      "start_s": 156.128,
+      "end_s": 156.295,
+      "score": 0.014526,
+      "source": "tad_only",
+      "tad_indices": [
+        142
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014526,
+      "ocr_score": null
+    },
+    {
+      "start_s": 167.343,
+      "end_s": 169.301,
+      "score": 0.031982,
+      "source": "tad_only",
+      "tad_indices": [
+        143,
+        144,
+        145,
+        146
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.031982,
+      "ocr_score": null
+    },
+    {
+      "start_s": 171.481,
+      "end_s": 171.624,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        147
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 171.66,
+      "end_s": 171.969,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        148,
+        149
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null
+    },
+    {
+      "start_s": 172.069,
+      "end_s": 172.322,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        150
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null
+    },
+    {
+      "start_s": 172.449,
+      "end_s": 173.075,
+      "score": 0.015869,
+      "source": "tad_only",
+      "tad_indices": [
+        151,
+        152,
+        153,
+        154
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.015869,
+      "ocr_score": null
+    },
+    {
+      "start_s": 173.555,
+      "end_s": 174.019,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        155
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 174.357,
+      "end_s": 174.774,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        156
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null
+    },
+    {
+      "start_s": 175.444,
+      "end_s": 178.382,
+      "score": 0.124023,
+      "source": "tad_only",
+      "tad_indices": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.124023,
+      "ocr_score": null
+    },
+    {
+      "start_s": 178.883,
+      "end_s": 179.461,
+      "score": 0.013611,
+      "source": "tad_only",
+      "tad_indices": [
+        163
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013611,
+      "ocr_score": null
+    },
+    {
+      "start_s": 186.016,
+      "end_s": 186.465,
+      "score": 0.017456,
+      "source": "tad_only",
+      "tad_indices": [
+        164
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.017456,
+      "ocr_score": null
+    },
+    {
+      "start_s": 186.889,
+      "end_s": 190.462,
+      "score": 0.78125,
+      "source": "tad_only",
+      "tad_indices": [
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.78125,
+      "ocr_score": null
+    },
+    {
+      "start_s": 190.509,
+      "end_s": 190.697,
+      "score": 0.013245,
+      "source": "tad_only",
+      "tad_indices": [
+        171
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013245,
+      "ocr_score": null
+    },
+    {
+      "start_s": 190.725,
+      "end_s": 191.077,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        172
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 195.34,
+      "end_s": 195.617,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        173,
+        174
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null
+    },
+    {
+      "start_s": 205.298,
+      "end_s": 205.944,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        175
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 205.994,
+      "end_s": 208.856,
+      "score": 0.084961,
+      "source": "tad_only",
+      "tad_indices": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.084961,
+      "ocr_score": null
+    },
+    {
+      "start_s": 209.143,
+      "end_s": 209.611,
+      "score": 0.016357,
+      "source": "tad_only",
+      "tad_indices": [
+        182
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.016357,
+      "ocr_score": null
+    },
+    {
+      "start_s": 216.853,
+      "end_s": 217.157,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        183
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null
+    },
+    {
+      "start_s": 217.922,
+      "end_s": 218.26,
+      "score": 0.018555,
+      "source": "tad_only",
+      "tad_indices": [
+        184
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.018555,
+      "ocr_score": null
+    },
+    {
+      "start_s": 218.934,
+      "end_s": 222.244,
+      "score": 0.46875,
+      "source": "tad_only",
+      "tad_indices": [
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.46875,
+      "ocr_score": null
+    },
+    {
+      "start_s": 222.789,
+      "end_s": 223.168,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        192
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 235.471,
+      "end_s": 238.358,
+      "score": 0.129883,
+      "source": "tad_only",
+      "tad_indices": [
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.129883,
+      "ocr_score": null
+    },
+    {
+      "start_s": 238.63,
+      "end_s": 238.999,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        198
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null
+    },
+    {
+      "start_s": 245.095,
+      "end_s": 246.34,
+      "score": 0.037354,
+      "source": "tad_only",
+      "tad_indices": [
+        199,
+        200
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.037354,
+      "ocr_score": null
+    }
+  ],
+  "discarded_tad": [
+    {
+      "start_s": 12.231,
+      "end_s": 12.564,
+      "score": 0.020386,
+      "source": "tad_only",
+      "tad_indices": [
+        20,
+        21
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.020386,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 13.39,
+      "end_s": 13.87,
+      "score": 0.017944,
+      "source": "tad_only",
+      "tad_indices": [
+        27,
+        28,
+        29
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.017944,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 40.929,
+      "end_s": 41.146,
+      "score": 0.017456,
+      "source": "tad_only",
+      "tad_indices": [
+        67
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.017456,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 186.016,
+      "end_s": 186.465,
+      "score": 0.017456,
+      "source": "tad_only",
+      "tad_indices": [
+        164
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.017456,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 172.449,
+      "end_s": 173.075,
+      "score": 0.015869,
+      "source": "tad_only",
+      "tad_indices": [
+        151,
+        152,
+        153,
+        154
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.015869,
+      "ocr_score": null,
+      "nearest_legal_gap_s": 2.3689999999999998
+    },
+    {
+      "start_s": 2.739,
+      "end_s": 3.035,
+      "score": 0.015442,
+      "source": "tad_only",
+      "tad_indices": [
+        5
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.015442,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 3.072,
+      "end_s": 3.369,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        6
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 3.638,
+      "end_s": 3.759,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        8
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 61.449,
+      "end_s": 61.536,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        82
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 171.66,
+      "end_s": 171.969,
+      "score": 0.014954,
+      "source": "tad_only",
+      "tad_indices": [
+        148,
+        149
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014954,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 2.166,
+      "end_s": 2.644,
+      "score": 0.014526,
+      "source": "tad_only",
+      "tad_indices": [
+        2,
+        3,
+        4
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014526,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 56.165,
+      "end_s": 56.637,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        81
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 112.464,
+      "end_s": 112.555,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        115
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 171.481,
+      "end_s": 171.624,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        147
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 173.555,
+      "end_s": 174.019,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        155
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 195.34,
+      "end_s": 195.617,
+      "score": 0.014038,
+      "source": "tad_only",
+      "tad_indices": [
+        173,
+        174
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.014038,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 3.471,
+      "end_s": 3.604,
+      "score": 0.013611,
+      "source": "tad_only",
+      "tad_indices": [
+        7
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013611,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 13.987,
+      "end_s": 14.296,
+      "score": 0.013245,
+      "source": "tad_only",
+      "tad_indices": [
+        30
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013245,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 45.338,
+      "end_s": 45.666,
+      "score": 0.013245,
+      "source": "tad_only",
+      "tad_indices": [
+        68
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.013245,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 33.798,
+      "end_s": 34.1,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        53
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 72.246,
+      "end_s": 72.549,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        94
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 110.929,
+      "end_s": 111.185,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        113
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 172.069,
+      "end_s": 172.322,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        150
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 216.853,
+      "end_s": 217.157,
+      "score": 0.012817,
+      "source": "tad_only",
+      "tad_indices": [
+        183
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012817,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 3.77,
+      "end_s": 3.915,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        9
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 71.967,
+      "end_s": 72.129,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        93
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 112.303,
+      "end_s": 112.394,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        114
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 222.789,
+      "end_s": 223.168,
+      "score": 0.012451,
+      "source": "tad_only",
+      "tad_indices": [
+        192
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012451,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 1.19,
+      "end_s": 1.393,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        1
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 149.671,
+      "end_s": 150.036,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        132
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    },
+    {
+      "start_s": 174.357,
+      "end_s": 174.774,
+      "score": 0.012024,
+      "source": "tad_only",
+      "tad_indices": [
+        156
+      ],
+      "ocr_indices": [],
+      "tad_score": 0.012024,
+      "ocr_score": null,
+      "drop_reason": "short_orphan"
+    }
+  ]
+}

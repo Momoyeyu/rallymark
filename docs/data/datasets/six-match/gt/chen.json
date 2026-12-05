@@ -1,0 +1,129 @@
+{
+  "video": "蒯曼vs陈熠.mp4",
+  "title": "蒯曼vs陈熠",
+  "time_precision": "integer seconds transcribed from user-provided screenshot",
+  "source_image": "vs陈熠.jpg",
+  "interval_convention": "[start_s, end_s]",
+  "rallies": [
+    {
+      "start_s": 9,
+      "end_s": 12,
+      "score": "0:0"
+    },
+    {
+      "start_s": 24,
+      "end_s": 30,
+      "score": "1:0"
+    },
+    {
+      "start_s": 42,
+      "end_s": 47,
+      "score": "1:1"
+    },
+    {
+      "start_s": 58,
+      "end_s": 63,
+      "score": "1:2"
+    },
+    {
+      "start_s": 76,
+      "end_s": 80,
+      "score": "2:2"
+    },
+    {
+      "start_s": 91,
+      "end_s": 95,
+      "score": "2:3"
+    },
+    {
+      "start_s": 119,
+      "end_s": 124,
+      "score": "2:4"
+    },
+    {
+      "start_s": 137,
+      "end_s": 139,
+      "score": "3:4"
+    },
+    {
+      "start_s": 152,
+      "end_s": 161,
+      "score": "4:4"
+    },
+    {
+      "start_s": 179,
+      "end_s": 186,
+      "score": "5:4"
+    },
+    {
+      "start_s": 200,
+      "end_s": 206,
+      "score": "5:5"
+    },
+    {
+      "start_s": 220,
+      "end_s": 225,
+      "score": "6:5"
+    },
+    {
+      "start_s": 247,
+      "end_s": 253,
+      "score": "6:6"
+    },
+    {
+      "start_s": 269,
+      "end_s": 274,
+      "score": "6:7"
+    },
+    {
+      "start_s": 291,
+      "end_s": 295,
+      "score": "6:8"
+    },
+    {
+      "start_s": 310,
+      "end_s": 319,
+      "score": "7:8"
+    },
+    {
+      "start_s": 340,
+      "end_s": 342,
+      "score": "8:8"
+    },
+    {
+      "start_s": 358,
+      "end_s": 360,
+      "score": "8:9"
+    },
+    {
+      "start_s": 382,
+      "end_s": 385,
+      "score": "8:10"
+    },
+    {
+      "start_s": 400,
+      "end_s": 405,
+      "score": "9:10"
+    },
+    {
+      "start_s": 422,
+      "end_s": 424,
+      "score": "10:10"
+    },
+    {
+      "start_s": 444,
+      "end_s": 448,
+      "score": "11:10"
+    },
+    {
+      "start_s": 466,
+      "end_s": 471,
+      "score": "11:11"
+    },
+    {
+      "start_s": 489,
+      "end_s": 491,
+      "score": "12:11"
+    }
+  ]
+}

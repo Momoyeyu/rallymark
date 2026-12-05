@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "method": "broadcast scoreboard visibility + RapidOCR digits + fixed timing",
+    "rapidocr_version": "1.4.4",
+    "frames": 3969,
+    "onnx_intra_threads": 4,
+    "onnx_inter_threads": 1,
+    "sample_fps": 2.0,
+    "crop_xywh": [
+      85,
+      915,
+      540,
+      120
+    ],
+    "visibility_fraction": 0.5,
+    "ocr_confidence": 0.5,
+    "stable_samples": 3,
+    "stable_horizon_samples": 6,
+    "normal_score_lag_s": 0.75,
+    "first_appearance_lag_s": 2.0,
+    "assumed_rally_duration_s": 4.5,
+    "terminal_game_point_rule": "single high-confidence legal game-winning update followed by >=4 absent overlay samples in 5 s",
+    "execution_provider": "cuda",
+    "counter_color": "magenta",
+    "session_providers": {
+      "text_det": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "text_cls": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "text_rec": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ]
+    },
+    "cpu_wall_seconds": 170.137,
+    "models": {
+      "ch_PP-OCRv4_det_infer.onnx": {
+        "bytes": 4745517,
+        "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+        "onnx_constant_elements": 1171841
+      },
+      "ch_PP-OCRv4_rec_infer.onnx": {
+        "bytes": 10857958,
+        "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+        "onnx_constant_elements": 2690407
+      },
+      "ch_ppocr_mobile_v2.0_cls_infer.onnx": {
+        "bytes": 585532,
+        "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+        "onnx_constant_elements": 133777
+      }
+    },
+    "vlm_tokens": 0,
+    "gt_used_for_inference": false
+  },
+  "rallies": [
+    {
+      "start_s": 1.0,
+      "end_s": 5.5,
+      "score": 0.5635,
+      "pre_score_kuai_nina": "0:0",
+      "score_change_s": 7.5,
+      "post_score_top_bottom": [
+        1,
+        0
+      ],
+      "first_appearance": true
+    },
+    {
+      "start_s": 25.25,
+      "end_s": 29.75,
+      "score": 0.9871,
+      "pre_score_kuai_nina": "0:1",
+      "score_change_s": 30.5,
+      "post_score_top_bottom": [
+        1,
+        1
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 48.75,
+      "end_s": 53.25,
+      "score": 0.9922,
+      "pre_score_kuai_nina": "1:1",
+      "score_change_s": 54.0,
+      "post_score_top_bottom": [
+        2,
+        1
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 68.75,
+      "end_s": 73.25,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "1:2",
+      "score_change_s": 74.0,
+      "post_score_top_bottom": [
+        2,
+        2
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 87.25,
+      "end_s": 91.75,
+      "score": 0.9988,
+      "pre_score_kuai_nina": "2:2",
+      "score_change_s": 92.5,
+      "post_score_top_bottom": [
+        2,
+        3
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 105.25,
+      "end_s": 109.75,
+      "score": 0.9992,
+      "pre_score_kuai_nina": "3:2",
+      "score_change_s": 110.5,
+      "post_score_top_bottom": [
+        3,
+        3
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 135.75,
+      "end_s": 140.25,
+      "score": 0.9989,
+      "pre_score_kuai_nina": "3:3",
+      "score_change_s": 141.0,
+      "post_score_top_bottom": [
+        4,
+        3
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 156.75,
+      "end_s": 161.25,
+      "score": 0.999,
+      "pre_score_kuai_nina": "3:4",
+      "score_change_s": 162.0,
+      "post_score_top_bottom": [
+        4,
+        4
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 176.75,
+      "end_s": 181.25,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "4:4",
+      "score_change_s": 182.0,
+      "post_score_top_bottom": [
+        5,
+        4
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 194.75,
+      "end_s": 199.25,
+      "score": 0.9994,
+      "pre_score_kuai_nina": "4:5",
+      "score_change_s": 200.0,
+      "post_score_top_bottom": [
+        5,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 217.75,
+      "end_s": 222.25,
+      "score": 0.9968,
+      "pre_score_kuai_nina": "5:5",
+      "score_change_s": 223.0,
+      "post_score_top_bottom": [
+        5,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 242.25,
+      "end_s": 246.75,
+      "score": 0.9994,
+      "pre_score_kuai_nina": "6:5",
+      "score_change_s": 247.5,
+      "post_score_top_bottom": [
+        5,
+        7
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 270.75,
+      "end_s": 275.25,
+      "score": 0.9995,
+      "pre_score_kuai_nina": "7:5",
+      "score_change_s": 276.0,
+      "post_score_top_bottom": [
+        5,
+        8
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 294.75,
+      "end_s": 299.25,
+      "score": 0.9958,
+      "pre_score_kuai_nina": "8:5",
+      "score_change_s": 300.0,
+      "post_score_top_bottom": [
+        6,
+        8
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 320.25,
+      "end_s": 324.75,
+      "score": 0.9913,
+      "pre_score_kuai_nina": "8:6",
+      "score_change_s": 325.5,
+      "post_score_top_bottom": [
+        6,
+        9
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 340.25,
+      "end_s": 344.75,
+      "score": 0.9966,
+      "pre_score_kuai_nina": "9:6",
+      "score_change_s": 345.5,
+      "post_score_top_bottom": [
+        6,
+        10
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 1129.25,
+      "end_s": 1133.75,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "10:6",
+      "score_change_s": 1134.5,
+      "post_score_top_bottom": [
+        7,
+        10
+      ],
+      "first_appearance": false
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "top_k": [
+    160,
+    200
+  ],
+  "nearby_seconds": [
+    5,
+    8,
+    10,
+    12,
+    15,
+    20,
+    25,
+    30,
+    45,
+    60,
+    600
+  ],
+  "min_duration_s": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "protect_top_m": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "stage": "refine",
+  "configurations_per_video": 207009,
+  "method": "Only TAD-only orphan candidates: drop short intervals; protect candidates containing any globally top-M selected TAD member against nearby exclusion. OCR fusion unchanged.",
+  "selection": "No loss of any GT-positive second covered by previous200,2; no per-video IoU03/05 FN increase. Then minimize omissions, FN, fake rallies, boundary FP; prefer smaller M and shorter gap on exact score ties.",
+  "inference_reads_gt": false,
+  "source_sha256": {
+    "search": "8de96b5ef6ce26af5641f235f7101abd5b9a245221c8a94ebd0f8d2996380fe5",
+    "extended_helpers": "b58c1c65fb7f1b0f49cfa7fa36256d6862bf0e30c9ca0545f34df53d369e01ed"
+  },
+  "input_provenance": {
+    "nina": {
+      "gt": {
+        "path": "gt/nina.json",
+        "sha256": "64424f793566abeb1cecba741ddb470903cf0e2f11ccf09b1aa62a10e319cb25"
+      },
+      "tad": {
+        "path": "raw/nina/tad/predictions.json",
+        "sha256": "f617c93921ae2c16e9f2489220ebcb9bbbabec18ffb22e2b6da8fc5995af4049"
+      },
+      "ocr": {
+        "path": "raw/nina/ocr/predictions.json",
+        "sha256": "03892792e127ff3c632d442f24d15a6940d1ae8d0b395c4e63c3e323b02f1500"
+      }
+    },
+    "sun": {
+      "gt": {
+        "path": "gt/sun.json",
+        "sha256": "025b3b26ae0e56d662dc401d85f90caad2607d7f007711bd0313da2116c6fb72"
+      },
+      "tad": {
+        "path": "raw/sun/tad/predictions.json",
+        "sha256": "09b6ccfa9b5042f60e73137a2e90d38073d776a2ed2cbe9a0ce879fe4737986e"
+      },
+      "ocr": {
+        "path": "raw/sun/ocr/predictions.json",
+        "sha256": "e201238d06144e983751b5640a347fb0ad74d6eebbe322f4d780df4bba25d1eb"
+      }
+    },
+    "harimoto": {
+      "gt": {
+        "path": "gt/harimoto.json",
+        "sha256": "77cc9ed5c8f9efe56c0f9c9644e20b44590f9e88fbf73202c764bd28c1f679b0"
+      },
+      "tad": {
+        "path": "raw/harimoto/tad/predictions.json",
+        "sha256": "03261d08a8895a205a61160b726d9eb12f50c04d50bb0c39aec4f20925042066"
+      },
+      "ocr": {
+        "path": "raw/harimoto/ocr/predictions.json",
+        "sha256": "1db482b02b9c9662ab8ef6368c227145397c97894de4c978f286956a78314007"
+      }
+    },
+    "hayata": {
+      "gt": {
+        "path": "gt/hayata.json",
+        "sha256": "7d782a9ec48823115b8182808bfc411785c530dd60c09ae7dfbe7d5747ea7464"
+      },
+      "tad": {
+        "path": "raw/hayata/tad/predictions.json",
+        "sha256": "8f9c175b50197f6e026778bf53914667784bdad0ab941f093b93483f0044395e"
+      },
+      "ocr": {
+        "path": "raw/hayata/ocr/predictions.json",
+        "sha256": "6d86b078ae4453ce292ae070795b6a832c864807c727fa9257b676448f5640ed"
+      }
+    },
+    "wang": {
+      "gt": {
+        "path": "gt/wang.json",
+        "sha256": "c72893324b60bd40b8ab134116423584684c1c54987863ebdc1c32ebbd87cec5"
+      },
+      "tad": {
+        "path": "raw/wang/tad/predictions.json",
+        "sha256": "bca74ca3d46ac324fbe6d4e96ff0f7a2626846182b97c713d125c49f43769e78"
+      },
+      "ocr": {
+        "path": "raw/wang/ocr/predictions.json",
+        "sha256": "2ca8d30e814af8eaaae367030ea90fd772c017b24fdf660e52e1473d3432a60e"
+      }
+    },
+    "chen": {
+      "gt": {
+        "path": "gt/chen.json",
+        "sha256": "fcbfc88637fec961f70c445f677ad0b16e7f9dea546242409b1c9b435fe554d5"
+      },
+      "tad": {
+        "path": "raw/chen/tad/predictions.json",
+        "sha256": "0c1f31dc4f2c46f31c991ec3724f1b3fb0b69e76ef3f8d3eae3208d4a45b7d04"
+      },
+      "ocr": {
+        "path": "raw/chen/ocr/predictions.json",
+        "sha256": "b59914db1f619ffcfa4a468b7f6e6af56e097cc97d3a62acd5bc2fcb6a975f63"
+      }
+    }
+  }
+}

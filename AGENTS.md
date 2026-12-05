@@ -1,6 +1,6 @@
 # Working in RallyMark
 
-Read README.md for setup, docs/architecture.md for service boundaries, and docs/operations.md before deployment work.
+Read README.md for setup, handbook/architecture.md for service boundaries, and handbook/operations.md before deployment work.
 
 - apps/web owns browser interactions. services/api owns sessions, media and orchestration. services/algorithm owns inference and its durable jobs. Keep service database schemas and Python dependencies separate.
 - Keep generated contract types derived from the API. Run scripts/contracts.py after public API changes and commit the generated result.
@@ -15,12 +15,12 @@ Read README.md for setup, docs/architecture.md for service boundaries, and docs/
 - Reuse web UI primitives in apps/web/src/ui. Icon controls keep accessible names and at least 44px touch targets. Scores and counters use stable dimensions and tabular numbers; inferred/unknown states use graphics and compact labels rather than changing-length prose.
 - Local import and experiment preloading are development-only. Keep their lazy entry behind import.meta.env.DEV; pnpm build must verify no debug UI or data endpoint leaks into production assets.
 
-- Follow docs/design/interface.md for the UI language. Visible selectors, file pickers, progress and tooltips use the shared custom components; preserve semantic keyboard controls underneath. Verify expanded controls and viewport edges, not only collapsed screenshots.
+- Follow handbook/design/interface.md for the UI language. Visible selectors, file pickers, progress and tooltips use the shared custom components; preserve semantic keyboard controls underneath. Verify expanded controls and viewport edges, not only collapsed screenshots.
 - Create reversible Git checkpoints for stable UI milestones and push both remotes. ui-baseline-20261113 records the pre-workspace version.
 
 - `apps/web/src/site`, `/preview` and `/admin` share one production web image.
   The six-match preview reuses the player and has no upload/import/API dependency.
-  Keep management entry points out of public navigation. See docs/administration.md.
+  Keep management entry points out of public navigation. See handbook/administration.md.
 - Admin and product tokens have separate scopes. Product media ownership uses
   `Video.user_id` for accounts and the active guest owner hash for visitors.
   Claim only the current guest's accessible videos on successful product login.
@@ -46,5 +46,5 @@ Read README.md for setup, docs/architecture.md for service boundaries, and docs/
   extensions as codec/container validation. `preparing` must stay protected by
   drain/cleanup and excluded from algorithm submission until hashes are updated.
 - Production uses original-input analysis; keep compatible MP4 bytes, frame rate
-  and dimensions intact. See docs/media-ingestion.md for the required compatibility
-  preparation and docs/operations.md for the validated original-input preset.
+  and dimensions intact. See handbook/media-ingestion.md for the required compatibility
+  preparation and handbook/operations.md for the validated original-input preset.

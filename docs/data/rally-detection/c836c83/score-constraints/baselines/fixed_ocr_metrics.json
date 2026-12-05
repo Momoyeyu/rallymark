@@ -1,0 +1,82 @@
+{
+  "video_count": 6,
+  "macro": {
+    "gt_count": 20.166666666666668,
+    "prediction_count": 23.833333333333332,
+    "gt_duration_s": 98.66666666666667,
+    "prediction_duration_s": 111.65800000000002,
+    "duration_tp_s": 86.03500000000001,
+    "duration_fp_s": 25.623,
+    "duration_fn_s": 12.631666666666652,
+    "duration_precision": 0.7695684866768578,
+    "duration_recall": 0.8820915245922093,
+    "duration_f1": 0.8193232925740999,
+    "duration_f2": 0.8551807284394844,
+    "event_03_tp": 20.166666666666668,
+    "event_03_fp": 3.6666666666666665,
+    "event_03_fn": 0.0,
+    "event_03_missed_rounds": 0.0,
+    "event_03_precision": 0.8497013825665927,
+    "event_03_recall": 1.0,
+    "event_03_f1": 0.9176016869587321,
+    "event_03_f2": 0.9649853023009992,
+    "event_05_tp": 18.5,
+    "event_05_fp": 5.333333333333333,
+    "event_05_fn": 1.6666666666666667,
+    "event_05_missed_rounds": 1.6666666666666667,
+    "event_05_precision": 0.7833883771815908,
+    "event_05_recall": 0.9245614035087719,
+    "event_05_f1": 0.8470585198355377,
+    "event_05_f2": 0.8915958835418357,
+    "coverage_zero_missed_rounds": 0.0,
+    "coverage_90_count": 11.666666666666666,
+    "coverage_90_recall": 0.5994883040935672,
+    "coverage_05_count": 20.166666666666668,
+    "coverage_05_missed_rounds": 0.0,
+    "coverage_05_recall": 1.0,
+    "coverage_mean": 0.895878133151165,
+    "selection_f1": 0.8331909062048188,
+    "selection_f2": 0.8733883059906602,
+    "selection_recall": 0.9033264640504907,
+    "selection_precision": 0.7764784319292244
+  },
+  "pooled": {
+    "duration": {
+      "tp": 516.21,
+      "fp": 153.738,
+      "fn": 75.7899999999999,
+      "precision": 0.7705224883125257,
+      "recall": 0.8719763513513514,
+      "f1": 0.8181161188892094,
+      "f2": 0.8496030873471174
+    },
+    "event_03": {
+      "tp": 121,
+      "fp": 22,
+      "fn": 0,
+      "precision": 0.8461538461538461,
+      "recall": 1.0,
+      "f1": 0.9166666666666666,
+      "f2": 0.9649122807017544
+    },
+    "event_05": {
+      "tp": 111,
+      "fp": 32,
+      "fn": 10,
+      "precision": 0.7762237762237763,
+      "recall": 0.9173553719008265,
+      "f1": 0.8409090909090909,
+      "f2": 0.8851674641148325
+    },
+    "coverage_05": {
+      "count": 121,
+      "missed_rounds": 0,
+      "recall": 1.0
+    },
+    "coverage_zero_missed_rounds": 0,
+    "coverage_90": {
+      "count": 70,
+      "recall": 0.5785123966942148
+    }
+  }
+}

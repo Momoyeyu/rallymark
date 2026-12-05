@@ -1,0 +1,104 @@
+{
+  "video": "蒯曼vs孙颖莎.mp4",
+  "title": "蒯曼vs孙颖莎",
+  "time_precision": "integer seconds transcribed from user-provided screenshot",
+  "source_image": "vs孙颖莎.jpg",
+  "interval_convention": "[start_s, end_s]",
+  "rallies": [
+    {
+      "start_s": 9,
+      "end_s": 13,
+      "score": "0:0"
+    },
+    {
+      "start_s": 25,
+      "end_s": 28,
+      "score": "1:0"
+    },
+    {
+      "start_s": 43,
+      "end_s": 47,
+      "score": "1:1"
+    },
+    {
+      "start_s": 61,
+      "end_s": 65,
+      "score": "2:1"
+    },
+    {
+      "start_s": 76,
+      "end_s": 81,
+      "score": "2:2"
+    },
+    {
+      "start_s": 92,
+      "end_s": 95,
+      "score": "3:2"
+    },
+    {
+      "start_s": 117,
+      "end_s": 120,
+      "score": "3:3"
+    },
+    {
+      "start_s": 133,
+      "end_s": 140,
+      "score": "4:3"
+    },
+    {
+      "start_s": 156,
+      "end_s": 160,
+      "score": "5:3"
+    },
+    {
+      "start_s": 172,
+      "end_s": 176,
+      "score": "5:4"
+    },
+    {
+      "start_s": 194,
+      "end_s": 200,
+      "score": "5:5"
+    },
+    {
+      "start_s": 215,
+      "end_s": 223,
+      "score": "6:5"
+    },
+    {
+      "start_s": 246,
+      "end_s": 251,
+      "score": "6:6"
+    },
+    {
+      "start_s": 263,
+      "end_s": 269,
+      "score": "6:7"
+    },
+    {
+      "start_s": 284,
+      "end_s": 288,
+      "score": "6:8"
+    },
+    {
+      "start_s": 303,
+      "end_s": 310,
+      "score": "6:9"
+    },
+    {
+      "start_s": 327,
+      "end_s": 331,
+      "score": "7:9"
+    },
+    {
+      "start_s": 346,
+      "end_s": 350,
+      "score": "8:9"
+    },
+    {
+      "start_s": 371,
+      "end_s": 376,
+      "score": "8:10"
+    }
+  ]
+}

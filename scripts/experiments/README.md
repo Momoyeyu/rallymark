@@ -83,7 +83,7 @@ An explicitly chosen operating point from the completed grid can also be exporte
 
 ## Omission-first expanded search
 
-The follow-up [six-match study](../../docs/20261113-002/report.md) separates the unchanged-rule search from an experimental protected-orphan rule. Production postprocessing and deployment defaults are not changed.
+The follow-up [six-match study](../../docs/001-rally-detection.md#候选保护与漏检优先搜索) separates the unchanged-rule search from an experimental protected-orphan rule. Production postprocessing and deployment defaults are not changed.
 
 ```sh
 services/algorithm/.venv/bin/python scripts/experiments/search_extended.py \
@@ -124,4 +124,4 @@ services/algorithm/.venv/bin/python scripts/experiments/import_ftt_results.py \
   --output .runtime/experiments/20261113-003
 ```
 
-导入会校验原片 SHA-256、保留原始数据并生成六份可离线播放的 review metadata。研究指标和边界见 [本次实验报告](../../docs/20261113-003/report.md)。
+导入会校验原片 SHA-256、保留原始数据并生成六份可离线播放的 review metadata。研究指标和边界见 [本次实验报告](../../docs/001-rally-detection.md#比分约束)。

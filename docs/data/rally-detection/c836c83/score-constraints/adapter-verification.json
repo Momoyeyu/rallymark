@@ -1,0 +1,43 @@
+{
+  "ftt_commit": "c836c83bbbfa0327a25f6cb6077cafa83bb69f10",
+  "algorithm_version": "ftt-c836c83",
+  "exact_match": true,
+  "videos": [
+    {
+      "id": "chen",
+      "metadata": "chen.json",
+      "metadata_sha256": "ff92ed88d653a88ea42e0459da7667670d138ad5e408a84956ee16320c7c076c",
+      "rallies": 24
+    },
+    {
+      "id": "harimoto",
+      "metadata": "harimoto.json",
+      "metadata_sha256": "dc523b6c904fc3edd56068bce93c535526b89277f71161120f86174b98816ebd",
+      "rallies": 20
+    },
+    {
+      "id": "hayata",
+      "metadata": "hayata.json",
+      "metadata_sha256": "e2ffcef802ef40e6bcf9a7b63db3042ebbb051f1f56d220669c1652a72f7260e",
+      "rallies": 24
+    },
+    {
+      "id": "nina",
+      "metadata": "nina.json",
+      "metadata_sha256": "af78a4d334414d82e2a372c7783b9eb3c0d100f491fc8e434a258c404001f6e4",
+      "rallies": 15
+    },
+    {
+      "id": "sun",
+      "metadata": "sun.json",
+      "metadata_sha256": "985d00caf8a02129d5b695bef5160de15aaa66c2b0ce2c66f61635d47be5aa56",
+      "rallies": 19
+    },
+    {
+      "id": "wang",
+      "metadata": "wang.json",
+      "metadata_sha256": "a8c34bd3e4e2d43f53ae35a0f5870cda8b291797e152d53a90e0cf44fcf97246",
+      "rallies": 19
+    }
+  ]
+}

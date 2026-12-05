@@ -1,0 +1,27 @@
+{
+  "best": {
+    "stage": "round1_score",
+    "top_k": 200,
+    "nearby_seconds": 9,
+    "protect_top_m": 100,
+    "min_duration_s": 0.5,
+    "fragment_gap_s": 1,
+    "score_confidence": 0.8,
+    "edge_window_s": 60,
+    "lost_previous_positive_s": 0,
+    "per_video_fn_regression": 1,
+    "zero_misses": 0,
+    "under_half_misses": 0,
+    "fn03": 0,
+    "fp03": 0,
+    "fn05": 8,
+    "fp05": 8,
+    "f1": 0.9338842975206612,
+    "macro_f1": 0.9398391812865498,
+    "time_recall": 0.8786368243243246,
+    "time_f1": 0.8375191606662115,
+    "predictions": 121
+  },
+  "seconds": 51.4331543748267,
+  "unique_configs": 1367
+}

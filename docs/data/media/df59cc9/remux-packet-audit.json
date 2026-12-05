@@ -1,0 +1,23 @@
+{
+  "config_hash": "1ed75219d314d2ad29b3919a1a2b6b0377bcc9cdb0b95571c7d335c9a9e81821",
+  "media": [
+    {
+      "role": ".source",
+      "sha256": "7ca9a05e2f68284412519c18192154f8af5ce0e142a5c039417269ca04a5bf83",
+      "bytes": 143459068,
+      "major_brand": "qt  ",
+      "frames": "13001",
+      "fps": "650050/13003",
+      "packet_digest": "5b437bb4c986991a5206415c10ffe12aded86bb44d73e710debb09ac3c2b2268"
+    },
+    {
+      "role": ".mp4",
+      "sha256": "a15367aab872c32a54656b131bcefa289323e2b69851d60674854e370a99a902",
+      "bytes": 143581529,
+      "major_brand": "isom",
+      "frames": "13001",
+      "fps": "50/1",
+      "packet_digest": "5b437bb4c986991a5206415c10ffe12aded86bb44d73e710debb09ac3c2b2268"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "top_k": [
+    1,
+    200
+  ],
+  "nearby_seconds": [
+    1,
+    30
+  ],
+  "step_s": 0.25,
+  "rule": "Unchanged fusion; only experiment distance validation expanded to30. Production unchanged.",
+  "strict_priority": [
+    "zero_intersection_misses",
+    "under_50pct_coverage_misses",
+    "IoU03_FN",
+    "IoU05_FN",
+    "IoU03_FP",
+    "IoU05_FP",
+    "max_duration_TP",
+    "max_combined_F1",
+    "longer_gap_tie",
+    "larger_N_tie"
+  ],
+  "coarse_priority": "Same except IoU03_FP precedes IoU05_FN. A rally with IoU0.3..0.5 is a boundary error, not a wholly fake rally.",
+  "model_inference": "Reused unchanged six-video raw predictions; no GPU or GT access in fusion.",
+  "code_sha256": {
+    "production_helpers": "791fcbeead1a541c11f84e7ae26ddabf0a06160bbabf31b191a5dedeb39aa86c",
+    "metrics": "0b9c287a0065a995d8c916ce33f91b7f9338eb1c2a37f30d7a77f13ee653ea69",
+    "search": "81843002f53807228e4249a0458874a812dd43a84bd4ce08e7b351b47b4c2ad9"
+  },
+  "input_provenance": {
+    "nina": {
+      "tad": {
+        "path": "raw/nina/tad/predictions.json",
+        "sha256": "f617c93921ae2c16e9f2489220ebcb9bbbabec18ffb22e2b6da8fc5995af4049"
+      },
+      "ocr": {
+        "path": "raw/nina/ocr/predictions.json",
+        "sha256": "03892792e127ff3c632d442f24d15a6940d1ae8d0b395c4e63c3e323b02f1500"
+      },
+      "gt": {
+        "path": "gt/nina.json",
+        "sha256": "64424f793566abeb1cecba741ddb470903cf0e2f11ccf09b1aa62a10e319cb25"
+      }
+    },
+    "sun": {
+      "tad": {
+        "path": "raw/sun/tad/predictions.json",
+        "sha256": "09b6ccfa9b5042f60e73137a2e90d38073d776a2ed2cbe9a0ce879fe4737986e"
+      },
+      "ocr": {
+        "path": "raw/sun/ocr/predictions.json",
+        "sha256": "e201238d06144e983751b5640a347fb0ad74d6eebbe322f4d780df4bba25d1eb"
+      },
+      "gt": {
+        "path": "gt/sun.json",
+        "sha256": "025b3b26ae0e56d662dc401d85f90caad2607d7f007711bd0313da2116c6fb72"
+      }
+    },
+    "harimoto": {
+      "tad": {
+        "path": "raw/harimoto/tad/predictions.json",
+        "sha256": "03261d08a8895a205a61160b726d9eb12f50c04d50bb0c39aec4f20925042066"
+      },
+      "ocr": {
+        "path": "raw/harimoto/ocr/predictions.json",
+        "sha256": "1db482b02b9c9662ab8ef6368c227145397c97894de4c978f286956a78314007"
+      },
+      "gt": {
+        "path": "gt/harimoto.json",
+        "sha256": "77cc9ed5c8f9efe56c0f9c9644e20b44590f9e88fbf73202c764bd28c1f679b0"
+      }
+    },
+    "hayata": {
+      "tad": {
+        "path": "raw/hayata/tad/predictions.json",
+        "sha256": "8f9c175b50197f6e026778bf53914667784bdad0ab941f093b93483f0044395e"
+      },
+      "ocr": {
+        "path": "raw/hayata/ocr/predictions.json",
+        "sha256": "6d86b078ae4453ce292ae070795b6a832c864807c727fa9257b676448f5640ed"
+      },
+      "gt": {
+        "path": "gt/hayata.json",
+        "sha256": "7d782a9ec48823115b8182808bfc411785c530dd60c09ae7dfbe7d5747ea7464"
+      }
+    },
+    "wang": {
+      "tad": {
+        "path": "raw/wang/tad/predictions.json",
+        "sha256": "bca74ca3d46ac324fbe6d4e96ff0f7a2626846182b97c713d125c49f43769e78"
+      },
+      "ocr": {
+        "path": "raw/wang/ocr/predictions.json",
+        "sha256": "2ca8d30e814af8eaaae367030ea90fd772c017b24fdf660e52e1473d3432a60e"
+      },
+      "gt": {
+        "path": "gt/wang.json",
+        "sha256": "c72893324b60bd40b8ab134116423584684c1c54987863ebdc1c32ebbd87cec5"
+      }
+    },
+    "chen": {
+      "tad": {
+        "path": "raw/chen/tad/predictions.json",
+        "sha256": "0c1f31dc4f2c46f31c991ec3724f1b3fb0b69e76ef3f8d3eae3208d4a45b7d04"
+      },
+      "ocr": {
+        "path": "raw/chen/ocr/predictions.json",
+        "sha256": "b59914db1f619ffcfa4a468b7f6e6af56e097cc97d3a62acd5bc2fcb6a975f63"
+      },
+      "gt": {
+        "path": "gt/chen.json",
+        "sha256": "fcbfc88637fec961f70c445f677ad0b16e7f9dea546242409b1c9b435fe554d5"
+      }
+    }
+  }
+}

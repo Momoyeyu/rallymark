@@ -1,0 +1,1024 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1198" viewBox="0 0 1400 1198" role="img" aria-labelledby="title desc">
+<title id="title">上传到结果：实际执行轨迹</title><desc id="desc">两次各以选片为 0 s，并非同时执行。条带为实际发生区间；父子与 CPU / CUDA 区间不可相加。</desc>
+<rect width="1400" height="1198" rx="18" fill="#f7f9fc"/>
+<g font-family="PingFang SC,Microsoft YaHei,Arial,sans-serif">
+<text x="30" y="40" fill="#21314b" font-size="25" font-weight="700">上传到结果：实际执行轨迹</text>
+<text x="30" y="70" fill="#65758b" font-size="14">两次各以选片为 0 s，并非同时执行。条带为实际发生区间；父子与 CPU / CUDA 区间不可相加。</text>
+<text x="30" y="111" font-size="17" fill="#21314b" text-anchor="start">RUN-A</text>
+<text x="30" y="132" font-size="12" fill="#60718a" text-anchor="start">端到端 446.23 s</text>
+<path d="M224.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="224.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">0s</text>
+<path d="M350.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="350.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">50s</text>
+<path d="M476.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="476.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">100s</text>
+<path d="M602.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="602.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">150s</text>
+<path d="M728.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="728.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">200s</text>
+<path d="M854.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="854.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">250s</text>
+<path d="M980.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="980.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">300s</text>
+<path d="M1106.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="1106.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">350s</text>
+<path d="M1232.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="1232.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">400s</text>
+<path d="M1358.0 135V592" stroke="#dfe5ef" stroke-width="1"/>
+<text x="1358.0" y="128" font-size="11" fill="#60718a" text-anchor="middle">450s</text>
+<text x="212" y="163" font-size="12" fill="#60718a" text-anchor="end">文件上传</text>
+<rect x="224" y="150" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="224.130" y="152" width="51.925" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>browser.upload_transfer · 20.605349s</title></rect>
+<text x="212" y="189" font-size="12" fill="#60718a" text-anchor="end">API 接收 / 解析</text>
+<rect x="224" y="176" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="224.153" y="178" width="53.247" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.multipart_parse_and_spool · 21.129745s</title></rect>
+<text x="212" y="215" font-size="12" fill="#60718a" text-anchor="end">API 复制 / 校验 / 入队</text>
+<rect x="224" y="202" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="277.486" y="204" width="1.100" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.copy_spool_and_sha256 · 0.422314s</title></rect>
+<rect x="278.555" y="204" width="1.100" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.validate_media · 0.098848s</title></rect>
+<rect x="278.897" y="204" width="1.100" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.commit_video_and_task · 0.021914s</title></rect>
+<text x="212" y="241" font-size="12" fill="#60718a" text-anchor="end">调度 / 取得原片</text>
+<rect x="224" y="228" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="281.767" y="230" width="2.714" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>worker.download_and_sha256 · 1.077086s</title></rect>
+<rect x="278.953" y="230" width="2.805" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>derived.queue_handoff · 1.112990s</title></rect>
+<text x="212" y="267" font-size="12" fill="#60718a" text-anchor="end">TAD 初始化</text>
+<rect x="224" y="254" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="284.890" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.argparse · 0.004036s</title></rect>
+<rect x="284.904" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.csv · 0.000922s</title></rect>
+<rect x="284.909" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.json · 0.000003s</title></rect>
+<rect x="284.912" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.os · 0.000007s</title></rect>
+<rect x="284.915" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.subprocess · 0.007433s</title></rect>
+<rect x="284.938" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sys · 0.000006s</title></rect>
+<rect x="284.940" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.time · 0.000003s</title></rect>
+<rect x="284.943" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.collections · 0.000009s</title></rect>
+<rect x="284.946" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.fractions · 0.003926s</title></rect>
+<rect x="284.960" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.pathlib · 0.008367s</title></rect>
+<rect x="284.984" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.numpy · 0.128309s</title></rect>
+<rect x="285.312" y="256" width="4.031" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.torch · 1.599625s</title></rect>
+<rect x="289.346" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.mmengine · 0.256373s</title></rect>
+<rect x="289.995" y="256" width="1.743" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.opentad.datasets · 0.691607s</title></rect>
+<rect x="291.742" y="256" width="2.889" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sports_dual_adapter_model · 1.146453s</title></rect>
+<rect x="294.635" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sports_e2e_pair_data · 0.002699s</title></rect>
+<rect x="294.644" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sports_e2e_validation · 0.038667s</title></rect>
+<rect x="296.184" y="256" width="69.132" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.construct_model_and_backbones · 27.433297s</title></rect>
+<rect x="365.320" y="256" width="4.866" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.model_to_gpu · 1.931076s</title></rect>
+<rect x="370.190" y="256" width="1.197" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.load_adapter_checkpoint · 0.474883s</title></rect>
+<rect x="371.402" y="256" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.apply_adapter_state · 0.097474s</title></rect>
+<text x="212" y="293" font-size="12" fill="#60718a" text-anchor="end">TAD 逐窗解码</text>
+<rect x="224" y="280" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="371.679" y="282" width="14.060" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 5.579224s</title></rect>
+<rect x="395.595" y="282" width="14.606" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 5.796060s</title></rect>
+<rect x="417.222" y="282" width="16.570" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.575266s</title></rect>
+<rect x="440.811" y="282" width="16.582" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.579995s</title></rect>
+<rect x="464.419" y="282" width="16.728" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.638128s</title></rect>
+<rect x="488.149" y="282" width="16.545" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.565296s</title></rect>
+<rect x="511.711" y="282" width="16.235" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.442485s</title></rect>
+<rect x="534.973" y="282" width="16.404" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.509481s</title></rect>
+<rect x="558.410" y="282" width="17.906" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.105610s</title></rect>
+<rect x="583.343" y="282" width="16.824" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.676109s</title></rect>
+<rect x="607.201" y="282" width="18.410" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.305635s</title></rect>
+<rect x="632.661" y="282" width="17.220" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.833310s</title></rect>
+<rect x="656.908" y="282" width="16.832" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.679303s</title></rect>
+<rect x="680.776" y="282" width="16.931" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.718608s</title></rect>
+<rect x="704.841" y="282" width="18.012" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.147709s</title></rect>
+<rect x="729.899" y="282" width="17.281" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.857659s</title></rect>
+<rect x="754.192" y="282" width="16.619" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.594939s</title></rect>
+<rect x="777.834" y="282" width="17.108" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.788836s</title></rect>
+<rect x="802.071" y="282" width="16.790" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.662807s</title></rect>
+<rect x="825.891" y="282" width="17.505" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.946514s</title></rect>
+<rect x="850.408" y="282" width="16.730" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.638777s</title></rect>
+<rect x="874.198" y="282" width="17.046" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.764147s</title></rect>
+<rect x="898.275" y="282" width="17.434" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.918433s</title></rect>
+<rect x="922.717" y="282" width="16.593" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.584509s</title></rect>
+<rect x="946.340" y="282" width="17.689" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.019372s</title></rect>
+<rect x="971.081" y="282" width="18.245" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.240222s</title></rect>
+<rect x="996.441" y="282" width="17.164" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.811280s</title></rect>
+<rect x="1020.641" y="282" width="15.540" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.166483s</title></rect>
+<rect x="1043.228" y="282" width="15.999" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.348780s</title></rect>
+<rect x="1066.275" y="282" width="16.160" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.412769s</title></rect>
+<rect x="1089.519" y="282" width="17.023" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.755009s</title></rect>
+<rect x="1113.587" y="282" width="16.079" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.380737s</title></rect>
+<rect x="1137.246" y="282" width="17.569" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.971961s</title></rect>
+<text x="212" y="319" font-size="12" fill="#60718a" text-anchor="end">TAD 主机调用 / 等待</text>
+<rect x="224" y="306" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="385.781" y="308" width="9.797" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 3.887629s</title></rect>
+<rect x="410.236" y="308" width="6.971" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.766458s</title></rect>
+<rect x="433.824" y="308" width="6.968" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.764971s</title></rect>
+<rect x="457.428" y="308" width="6.976" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768165s</title></rect>
+<rect x="481.174" y="308" width="6.960" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.762069s</title></rect>
+<rect x="504.723" y="308" width="6.973" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.766943s</title></rect>
+<rect x="527.979" y="308" width="6.979" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.769399s</title></rect>
+<rect x="551.413" y="308" width="6.982" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.770532s</title></rect>
+<rect x="576.352" y="308" width="6.976" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768269s</title></rect>
+<rect x="600.200" y="308" width="6.984" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.771392s</title></rect>
+<rect x="625.648" y="308" width="6.997" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.776743s</title></rect>
+<rect x="649.915" y="308" width="6.977" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768809s</title></rect>
+<rect x="673.775" y="308" width="6.986" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.772315s</title></rect>
+<rect x="697.837" y="308" width="6.988" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.772900s</title></rect>
+<rect x="722.895" y="308" width="6.988" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.773155s</title></rect>
+<rect x="747.207" y="308" width="6.969" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.765387s</title></rect>
+<rect x="770.844" y="308" width="6.974" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.767571s</title></rect>
+<rect x="795.058" y="308" width="6.996" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.776134s</title></rect>
+<rect x="818.894" y="308" width="6.981" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.770336s</title></rect>
+<rect x="843.423" y="308" width="6.969" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.765372s</title></rect>
+<rect x="867.177" y="308" width="7.004" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.779218s</title></rect>
+<rect x="891.283" y="308" width="6.976" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768306s</title></rect>
+<rect x="915.752" y="308" width="6.950" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.757755s</title></rect>
+<rect x="939.342" y="308" width="6.983" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.770937s</title></rect>
+<rect x="964.068" y="308" width="6.998" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.776971s</title></rect>
+<rect x="989.367" y="308" width="7.027" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.788671s</title></rect>
+<rect x="1013.645" y="308" width="6.982" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.770542s</title></rect>
+<rect x="1036.217" y="308" width="6.996" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.776064s</title></rect>
+<rect x="1059.267" y="308" width="6.993" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.774944s</title></rect>
+<rect x="1082.474" y="308" width="7.028" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.788980s</title></rect>
+<rect x="1106.578" y="308" width="6.994" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.775524s</title></rect>
+<rect x="1129.709" y="308" width="7.407" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.939233s</title></rect>
+<rect x="1155.013" y="308" width="7.185" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.851036s</title></rect>
+<text x="212" y="345" font-size="12" fill="#60718a" text-anchor="end">CUDA · VideoMAEv2</text>
+<rect x="224" y="332" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="385.782" y="334" width="5.829" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 2.313157s</title></rect>
+<rect x="410.238" y="334" width="3.067" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.217136s</title></rect>
+<rect x="433.828" y="334" width="3.054" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.211807s</title></rect>
+<rect x="457.433" y="334" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216551s</title></rect>
+<rect x="481.180" y="334" width="3.050" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.210508s</title></rect>
+<rect x="504.730" y="334" width="3.055" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.212406s</title></rect>
+<rect x="527.987" y="334" width="3.062" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.215059s</title></rect>
+<rect x="551.422" y="334" width="3.071" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218672s</title></rect>
+<rect x="576.362" y="334" width="3.061" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.214570s</title></rect>
+<rect x="600.211" y="334" width="3.067" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.217055s</title></rect>
+<rect x="625.661" y="334" width="3.073" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219250s</title></rect>
+<rect x="649.927" y="334" width="3.061" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.214789s</title></rect>
+<rect x="673.789" y="334" width="3.069" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.217828s</title></rect>
+<rect x="697.852" y="334" width="3.065" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216398s</title></rect>
+<rect x="722.910" y="334" width="3.062" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.215125s</title></rect>
+<rect x="747.223" y="334" width="3.052" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.211047s</title></rect>
+<rect x="770.861" y="334" width="3.058" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.213313s</title></rect>
+<rect x="795.077" y="334" width="3.070" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218266s</title></rect>
+<rect x="818.913" y="334" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216828s</title></rect>
+<rect x="843.442" y="334" width="3.051" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.210672s</title></rect>
+<rect x="867.198" y="334" width="3.084" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.223641s</title></rect>
+<rect x="891.304" y="334" width="3.061" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.214672s</title></rect>
+<rect x="915.773" y="334" width="3.070" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218391s</title></rect>
+<rect x="939.364" y="334" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216750s</title></rect>
+<rect x="964.091" y="334" width="3.080" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.222375s</title></rect>
+<rect x="989.390" y="334" width="3.065" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216125s</title></rect>
+<rect x="1013.668" y="334" width="3.065" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216187s</title></rect>
+<rect x="1036.242" y="334" width="3.074" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219875s</title></rect>
+<rect x="1059.292" y="334" width="3.075" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.220125s</title></rect>
+<rect x="1082.499" y="334" width="3.073" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219469s</title></rect>
+<rect x="1106.604" y="334" width="3.072" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219062s</title></rect>
+<rect x="1129.736" y="334" width="3.086" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.224781s</title></rect>
+<rect x="1155.039" y="334" width="3.073" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219344s</title></rect>
+<text x="212" y="371" font-size="12" fill="#60718a" text-anchor="end">CUDA · V-JEPA2.1</text>
+<rect x="224" y="358" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="391.611" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515027s</title></rect>
+<rect x="413.305" y="360" width="3.806" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.510395s</title></rect>
+<rect x="436.881" y="360" width="3.815" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.513914s</title></rect>
+<rect x="460.499" y="360" width="3.810" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.512098s</title></rect>
+<rect x="484.230" y="360" width="3.811" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.512184s</title></rect>
+<rect x="507.785" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514590s</title></rect>
+<rect x="531.049" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514742s</title></rect>
+<rect x="554.493" y="360" width="3.812" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.512641s</title></rect>
+<rect x="579.423" y="360" width="3.816" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514250s</title></rect>
+<rect x="603.278" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514687s</title></rect>
+<rect x="628.733" y="360" width="3.825" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.517695s</title></rect>
+<rect x="652.989" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514711s</title></rect>
+<rect x="676.858" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515070s</title></rect>
+<rect x="700.917" y="360" width="3.816" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514398s</title></rect>
+<rect x="725.972" y="360" width="3.824" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.517609s</title></rect>
+<rect x="750.275" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514672s</title></rect>
+<rect x="773.918" y="360" width="3.815" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514063s</title></rect>
+<rect x="798.147" y="360" width="3.816" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514297s</title></rect>
+<rect x="821.979" y="360" width="3.815" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.513922s</title></rect>
+<rect x="846.493" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514703s</title></rect>
+<rect x="870.281" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515109s</title></rect>
+<rect x="894.365" y="360" width="3.816" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514188s</title></rect>
+<rect x="918.843" y="360" width="3.783" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.501016s</title></rect>
+<rect x="942.430" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515078s</title></rect>
+<rect x="967.171" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514938s</title></rect>
+<rect x="992.454" y="360" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514719s</title></rect>
+<rect x="1016.733" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515234s</title></rect>
+<rect x="1039.316" y="360" width="3.822" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516687s</title></rect>
+<rect x="1062.366" y="360" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515156s</title></rect>
+<rect x="1085.572" y="360" width="3.824" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.517281s</title></rect>
+<rect x="1109.676" y="360" width="3.821" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516281s</title></rect>
+<rect x="1132.823" y="360" width="3.820" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515750s</title></rect>
+<rect x="1158.112" y="360" width="3.820" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516000s</title></rect>
+<text x="212" y="397" font-size="12" fill="#60718a" text-anchor="end">TAD 输出 / NMS</text>
+<rect x="224" y="384" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="395.583" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000931s</title></rect>
+<rect x="395.588" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001195s</title></rect>
+<rect x="417.212" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000802s</title></rect>
+<rect x="417.217" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000922s</title></rect>
+<rect x="440.796" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000869s</title></rect>
+<rect x="440.801" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.002929s</title></rect>
+<rect x="464.408" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000836s</title></rect>
+<rect x="464.414" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000924s</title></rect>
+<rect x="488.139" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000839s</title></rect>
+<rect x="488.144" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000927s</title></rect>
+<rect x="511.700" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000815s</title></rect>
+<rect x="511.706" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000956s</title></rect>
+<rect x="534.962" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000818s</title></rect>
+<rect x="534.968" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000953s</title></rect>
+<rect x="558.400" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000830s</title></rect>
+<rect x="558.405" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001009s</title></rect>
+<rect x="583.333" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000839s</title></rect>
+<rect x="583.338" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000957s</title></rect>
+<rect x="607.189" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000757s</title></rect>
+<rect x="607.194" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000940s</title></rect>
+<rect x="632.650" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000841s</title></rect>
+<rect x="632.655" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001032s</title></rect>
+<rect x="656.897" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000771s</title></rect>
+<rect x="656.902" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001061s</title></rect>
+<rect x="680.766" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000757s</title></rect>
+<rect x="680.771" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000898s</title></rect>
+<rect x="704.829" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000849s</title></rect>
+<rect x="704.835" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001012s</title></rect>
+<rect x="729.888" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000851s</title></rect>
+<rect x="729.893" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000984s</title></rect>
+<rect x="754.181" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000862s</title></rect>
+<rect x="754.186" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000934s</title></rect>
+<rect x="777.822" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000809s</title></rect>
+<rect x="777.827" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000950s</title></rect>
+<rect x="802.059" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000825s</title></rect>
+<rect x="802.064" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001128s</title></rect>
+<rect x="825.880" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000900s</title></rect>
+<rect x="825.885" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000920s</title></rect>
+<rect x="850.396" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000865s</title></rect>
+<rect x="850.402" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000942s</title></rect>
+<rect x="874.187" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000784s</title></rect>
+<rect x="874.192" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001185s</title></rect>
+<rect x="898.265" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000812s</title></rect>
+<rect x="898.270" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000912s</title></rect>
+<rect x="922.706" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000638s</title></rect>
+<rect x="922.712" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000765s</title></rect>
+<rect x="946.330" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000825s</title></rect>
+<rect x="946.335" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001021s</title></rect>
+<rect x="971.071" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000779s</title></rect>
+<rect x="971.076" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000933s</title></rect>
+<rect x="996.414" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000807s</title></rect>
+<rect x="996.435" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000941s</title></rect>
+<rect x="1020.631" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000837s</title></rect>
+<rect x="1020.636" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000977s</title></rect>
+<rect x="1043.217" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000882s</title></rect>
+<rect x="1043.222" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000954s</title></rect>
+<rect x="1066.264" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000892s</title></rect>
+<rect x="1066.269" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000984s</title></rect>
+<rect x="1089.507" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000852s</title></rect>
+<rect x="1089.512" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001076s</title></rect>
+<rect x="1113.577" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000806s</title></rect>
+<rect x="1113.582" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000914s</title></rect>
+<rect x="1137.140" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000807s</title></rect>
+<rect x="1137.176" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001005s</title></rect>
+<rect x="1162.222" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000894s</title></rect>
+<rect x="1162.234" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000982s</title></rect>
+<rect x="1170.706" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.soft_nms · 0.190764s</title></rect>
+<rect x="1171.197" y="386" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.soft_nms · 0.059097s</title></rect>
+<text x="212" y="423" font-size="12" fill="#60718a" text-anchor="end">OCR 校准 / 抽帧</text>
+<rect x="224" y="410" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1176.631" y="412" width="4.022" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.layout_calibration · 1.595900s</title></rect>
+<rect x="1180.763" y="412" width="20.174" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.extract_frames · 8.005425s</title></rect>
+<text x="212" y="449" font-size="12" fill="#60718a" text-anchor="end">OCR 模型加载</text>
+<rect x="224" y="436" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1203.663" y="438" width="1.100" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.load_onnx_models · 0.420334s</title></rect>
+<text x="212" y="475" font-size="12" fill="#60718a" text-anchor="end">OCR 逐帧处理</text>
+<rect x="224" y="462" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1204.837" y="464" width="135.038" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.frame_loop · 53.586320s</title></rect>
+<text x="212" y="501" font-size="12" fill="#60718a" text-anchor="end">后处理 / 持久化</text>
+<rect x="224" y="488" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1340.690" y="490" width="1.100" height="14" rx="2" fill="#298272" opacity="0.86"><title>worker.postprocess · 0.174309s</title></rect>
+<rect x="1341.160" y="490" width="1.100" height="14" rx="2" fill="#298272" opacity="0.86"><title>worker.atomic_result_publish · 0.001428s</title></rect>
+<rect x="1341.167" y="490" width="1.100" height="14" rx="2" fill="#298272" opacity="0.86"><title>worker.commit_result · 0.005414s</title></rect>
+<text x="212" y="527" font-size="12" fill="#60718a" text-anchor="end">结果提交→前端可见</text>
+<rect x="224" y="514" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1341.181" y="516" width="7.268" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>derived.result_delivery · 2.883994s</title></rect>
+<text x="212" y="553" font-size="12" fill="#60718a" text-anchor="end">前端状态请求</text>
+<rect x="224" y="540" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="279.051" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.026499s</title></rect>
+<rect x="284.212" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="289.298" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012799s</title></rect>
+<rect x="294.373" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012799s</title></rect>
+<rect x="299.449" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013199s</title></rect>
+<rect x="304.524" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016299s</title></rect>
+<rect x="309.608" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012499s</title></rect>
+<rect x="314.684" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015299s</title></rect>
+<rect x="319.767" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015599s</title></rect>
+<rect x="324.850" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012599s</title></rect>
+<rect x="329.927" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="335.008" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="340.094" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013899s</title></rect>
+<rect x="345.175" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014499s</title></rect>
+<rect x="350.255" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.011799s</title></rect>
+<rect x="355.329" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.224690s</title></rect>
+<rect x="360.940" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016899s</title></rect>
+<rect x="366.028" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013300s</title></rect>
+<rect x="371.107" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="376.190" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="381.276" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016899s</title></rect>
+<rect x="386.363" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014299s</title></rect>
+<rect x="391.445" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013499s</title></rect>
+<rect x="396.525" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014299s</title></rect>
+<rect x="401.604" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="406.689" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014100s</title></rect>
+<rect x="411.770" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="416.857" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="421.939" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015599s</title></rect>
+<rect x="427.023" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="432.110" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014500s</title></rect>
+<rect x="437.191" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="442.275" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.043198s</title></rect>
+<rect x="447.429" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015099s</title></rect>
+<rect x="452.512" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.021599s</title></rect>
+<rect x="457.611" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013799s</title></rect>
+<rect x="462.688" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014199s</title></rect>
+<rect x="467.767" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015499s</title></rect>
+<rect x="472.850" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="477.930" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.020699s</title></rect>
+<rect x="483.028" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016399s</title></rect>
+<rect x="488.115" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012599s</title></rect>
+<rect x="493.194" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013500s</title></rect>
+<rect x="498.273" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014899s</title></rect>
+<rect x="503.357" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016099s</title></rect>
+<rect x="508.441" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014999s</title></rect>
+<rect x="513.524" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014600s</title></rect>
+<rect x="518.605" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012799s</title></rect>
+<rect x="523.681" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012499s</title></rect>
+<rect x="528.755" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019799s</title></rect>
+<rect x="533.850" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017999s</title></rect>
+<rect x="538.939" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="544.026" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019999s</title></rect>
+<rect x="549.120" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017399s</title></rect>
+<rect x="554.210" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018999s</title></rect>
+<rect x="559.303" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015999s</title></rect>
+<rect x="564.386" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016499s</title></rect>
+<rect x="569.472" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017099s</title></rect>
+<rect x="574.560" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014500s</title></rect>
+<rect x="579.642" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017199s</title></rect>
+<rect x="584.730" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017699s</title></rect>
+<rect x="589.821" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015099s</title></rect>
+<rect x="594.901" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018499s</title></rect>
+<rect x="599.993" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016699s</title></rect>
+<rect x="605.082" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016199s</title></rect>
+<rect x="610.166" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014799s</title></rect>
+<rect x="615.247" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014199s</title></rect>
+<rect x="620.328" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015499s</title></rect>
+<rect x="625.411" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.021899s</title></rect>
+<rect x="630.510" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019899s</title></rect>
+<rect x="635.606" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015699s</title></rect>
+<rect x="640.692" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015899s</title></rect>
+<rect x="645.774" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018099s</title></rect>
+<rect x="650.866" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.020999s</title></rect>
+<rect x="655.960" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015599s</title></rect>
+<rect x="661.043" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015899s</title></rect>
+<rect x="666.129" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014699s</title></rect>
+<rect x="671.210" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014999s</title></rect>
+<rect x="676.292" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019299s</title></rect>
+<rect x="681.386" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018999s</title></rect>
+<rect x="686.479" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014199s</title></rect>
+<rect x="691.558" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014200s</title></rect>
+<rect x="696.640" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014299s</title></rect>
+<rect x="701.720" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015499s</title></rect>
+<rect x="706.802" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012699s</title></rect>
+<rect x="711.880" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013699s</title></rect>
+<rect x="716.958" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.045898s</title></rect>
+<rect x="722.120" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.020399s</title></rect>
+<rect x="727.215" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014699s</title></rect>
+<rect x="732.293" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016899s</title></rect>
+<rect x="737.380" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019299s</title></rect>
+<rect x="742.474" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.020999s</title></rect>
+<rect x="747.575" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.021399s</title></rect>
+<rect x="752.675" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="757.762" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016899s</title></rect>
+<rect x="762.849" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013400s</title></rect>
+<rect x="767.928" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018899s</title></rect>
+<rect x="773.021" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018999s</title></rect>
+<rect x="778.112" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017599s</title></rect>
+<rect x="783.202" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013199s</title></rect>
+<rect x="788.281" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015200s</title></rect>
+<rect x="793.365" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015099s</title></rect>
+<rect x="798.449" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013099s</title></rect>
+<rect x="803.526" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.022099s</title></rect>
+<rect x="808.627" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015199s</title></rect>
+<rect x="813.712" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014499s</title></rect>
+<rect x="818.794" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014199s</title></rect>
+<rect x="823.874" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="828.955" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="834.032" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.025599s</title></rect>
+<rect x="839.141" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014199s</title></rect>
+<rect x="844.223" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019399s</title></rect>
+<rect x="849.318" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015399s</title></rect>
+<rect x="854.402" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013300s</title></rect>
+<rect x="859.481" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="864.559" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015899s</title></rect>
+<rect x="869.644" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015399s</title></rect>
+<rect x="874.726" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013699s</title></rect>
+<rect x="879.803" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013799s</title></rect>
+<rect x="884.884" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014699s</title></rect>
+<rect x="889.969" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014099s</title></rect>
+<rect x="895.048" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015399s</title></rect>
+<rect x="900.130" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015099s</title></rect>
+<rect x="905.215" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014999s</title></rect>
+<rect x="910.297" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="915.380" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014500s</title></rect>
+<rect x="920.460" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013799s</title></rect>
+<rect x="925.536" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019399s</title></rect>
+<rect x="930.630" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016499s</title></rect>
+<rect x="935.715" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014399s</title></rect>
+<rect x="940.795" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012600s</title></rect>
+<rect x="945.871" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.021399s</title></rect>
+<rect x="950.970" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013299s</title></rect>
+<rect x="956.049" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013699s</title></rect>
+<rect x="961.124" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="966.207" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.020099s</title></rect>
+<rect x="971.305" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012699s</title></rect>
+<rect x="976.384" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017699s</title></rect>
+<rect x="981.474" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.025499s</title></rect>
+<rect x="986.582" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013999s</title></rect>
+<rect x="991.662" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014900s</title></rect>
+<rect x="996.746" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017899s</title></rect>
+<rect x="1001.836" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014499s</title></rect>
+<rect x="1006.917" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014599s</title></rect>
+<rect x="1011.999" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015199s</title></rect>
+<rect x="1017.082" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013199s</title></rect>
+<rect x="1022.161" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016999s</title></rect>
+<rect x="1027.245" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015499s</title></rect>
+<rect x="1032.329" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.011599s</title></rect>
+<rect x="1037.403" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016599s</title></rect>
+<rect x="1042.486" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013699s</title></rect>
+<rect x="1047.566" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013200s</title></rect>
+<rect x="1052.644" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017099s</title></rect>
+<rect x="1057.734" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015499s</title></rect>
+<rect x="1062.818" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013699s</title></rect>
+<rect x="1067.897" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015899s</title></rect>
+<rect x="1072.981" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014799s</title></rect>
+<rect x="1078.063" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017799s</title></rect>
+<rect x="1083.156" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016899s</title></rect>
+<rect x="1088.245" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014599s</title></rect>
+<rect x="1093.325" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013900s</title></rect>
+<rect x="1098.402" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013399s</title></rect>
+<rect x="1103.482" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015199s</title></rect>
+<rect x="1108.566" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.021599s</title></rect>
+<rect x="1113.687" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015799s</title></rect>
+<rect x="1118.771" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015899s</title></rect>
+<rect x="1123.854" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015299s</title></rect>
+<rect x="1128.938" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017200s</title></rect>
+<rect x="1134.029" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015399s</title></rect>
+<rect x="1139.113" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013699s</title></rect>
+<rect x="1144.193" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014499s</title></rect>
+<rect x="1149.273" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014999s</title></rect>
+<rect x="1154.354" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.026799s</title></rect>
+<rect x="1159.465" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014299s</title></rect>
+<rect x="1164.547" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019399s</title></rect>
+<rect x="1169.642" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.013099s</title></rect>
+<rect x="1174.720" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.037098s</title></rect>
+<rect x="1179.861" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.010899s</title></rect>
+<rect x="1184.934" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.011199s</title></rect>
+<rect x="1190.007" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.011099s</title></rect>
+<rect x="1195.079" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016699s</title></rect>
+<rect x="1200.169" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.012299s</title></rect>
+<rect x="1205.244" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015299s</title></rect>
+<rect x="1210.327" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.020699s</title></rect>
+<rect x="1215.423" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017299s</title></rect>
+<rect x="1220.509" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017599s</title></rect>
+<rect x="1225.596" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017199s</title></rect>
+<rect x="1230.683" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015599s</title></rect>
+<rect x="1235.768" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016299s</title></rect>
+<rect x="1240.854" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019799s</title></rect>
+<rect x="1245.949" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014200s</title></rect>
+<rect x="1251.030" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016699s</title></rect>
+<rect x="1256.117" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015299s</title></rect>
+<rect x="1261.203" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018299s</title></rect>
+<rect x="1266.294" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.018799s</title></rect>
+<rect x="1271.388" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015399s</title></rect>
+<rect x="1276.473" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015999s</title></rect>
+<rect x="1281.558" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014399s</title></rect>
+<rect x="1286.640" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.019699s</title></rect>
+<rect x="1291.733" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015599s</title></rect>
+<rect x="1296.818" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015699s</title></rect>
+<rect x="1301.903" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015399s</title></rect>
+<rect x="1306.986" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014599s</title></rect>
+<rect x="1312.067" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.011399s</title></rect>
+<rect x="1317.140" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.015499s</title></rect>
+<rect x="1322.223" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.011299s</title></rect>
+<rect x="1327.293" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.017499s</title></rect>
+<rect x="1332.383" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016299s</title></rect>
+<rect x="1337.469" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014099s</title></rect>
+<rect x="1342.551" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.014199s</title></rect>
+<rect x="1347.632" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716 · 0.016599s</title></rect>
+<rect x="1347.716" y="542" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716/media · 0.300886s</title></rect>
+<rect x="1347.702" y="542" width="2.164" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716/poster · 0.858860s</title></rect>
+<rect x="1347.736" y="542" width="2.239" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716/rallies/3/thumbnail · 0.888659s</title></rect>
+<rect x="1347.736" y="542" width="2.240" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716/rallies/1/thumbnail · 0.888859s</title></rect>
+<rect x="1347.736" y="542" width="2.254" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/6a604a99-ca70-424a-8acd-d3e63047c716/rallies/2/thumbnail · 0.894459s</title></rect>
+<text x="212" y="579" font-size="12" fill="#60718a" text-anchor="end">GPU 利用率 · 1 Hz</text>
+<polyline points="226.19,584.00 228.86,584.00 231.29,584.00 233.80,584.00 236.24,584.00 238.71,584.00 241.38,584.00 243.77,584.00 246.53,584.00 248.83,584.00 251.54,584.00 253.83,584.00 256.39,584.00 259.09,584.00 261.62,584.00 264.05,584.00 266.54,584.00 269.15,584.00 271.56,584.00 274.04,584.00 276.53,584.00 279.31,584.00 281.65,584.00 284.36,584.00 286.57,584.00 289.32,584.00 291.64,584.00 294.26,584.00 296.86,584.00 299.41,584.00 301.75,584.00 304.49,584.00 306.98,584.00 309.38,584.00 311.91,584.00 314.32,584.00 316.91,584.00 319.41,584.00 321.95,584.00 324.70,584.00 327.07,584.00 329.52,584.00 331.96,584.00 334.51,584.00 337.13,584.00 339.66,584.00 342.13,584.00 344.66,584.00 347.22,584.00 349.74,584.00 352.13,584.00 354.78,584.00 357.48,584.00 359.85,584.00 362.21,584.00 364.87,584.00 367.29,580.04 369.85,578.78 372.37,584.00 374.95,584.00 377.48,584.00 380.12,584.00 382.40,584.00 384.94,584.00 387.44,584.00 389.92,566.00 392.59,566.72 395.01,566.72 397.52,584.00 400.30,584.00 402.71,584.00 405.14,584.00 407.75,584.00 410.09,584.00 412.72,566.00 415.17,566.54 417.64,584.00 420.30,584.00 422.68,584.00 425.25,584.00 427.74,584.00 430.38,584.00 432.92,584.00 435.35,566.00 438.12,566.72 440.55,566.72 442.81,584.00 445.42,584.00 448.06,584.00 450.47,584.00 452.91,584.00 455.53,584.00 458.22,566.00 460.54,566.00 463.03,566.72 465.48,584.00 468.18,584.00 470.67,584.00 473.16,584.00 475.64,584.00 478.32,584.00 480.78,584.00 483.46,566.00 485.79,566.72 488.29,575.90 490.74,584.00 493.39,584.00 496.04,584.00 498.33,584.00 500.80,584.00 503.33,584.00 505.92,566.00 508.38,566.72 510.99,566.54 513.41,584.00 516.25,584.00 518.50,584.00 521.02,584.00 523.54,584.00 526.05,584.00 528.58,566.00 531.27,566.00 533.75,566.72 536.23,584.00 538.72,584.00 541.14,584.00 543.65,584.00 546.29,584.00 548.74,584.00 551.30,584.00 553.93,566.00 556.36,566.72 558.80,584.00 561.48,584.00 563.91,584.00 566.44,584.00 569.05,584.00 571.69,584.00 573.97,584.00 576.63,574.10 578.95,566.00 581.60,566.72 584.15,584.00 586.49,584.00 589.09,584.00 591.71,584.00 594.23,584.00 596.60,584.00 599.24,584.00 601.65,566.00 604.41,566.72 606.77,566.72 609.26,584.00 611.79,584.00 614.26,584.00 616.74,584.00 619.31,584.00 621.78,584.00 624.34,584.00 626.88,566.00 629.58,566.54 631.88,566.72 634.46,584.00 636.95,584.00 639.46,584.00 641.94,584.00 644.58,584.00 647.20,584.00 649.54,584.00 652.13,566.00 654.56,566.54 657.11,577.52 659.70,584.00 662.23,584.00 664.67,584.00 667.33,584.00 669.69,584.00 672.23,584.00 674.93,566.00 677.27,566.72 679.97,566.54 682.27,584.00 685.10,584.00 687.33,584.00 689.96,584.00 692.33,584.00 695.02,584.00 697.48,584.00 700.15,566.00 702.63,566.72 705.06,573.02 707.43,584.00 710.01,584.00 712.71,584.00 715.19,584.00 717.59,584.00 720.26,584.00 722.80,584.00 725.27,566.00 727.80,566.72 730.15,581.84 732.90,584.00 735.25,584.00 737.90,584.00 740.51,584.00 742.88,584.00 745.37,584.00 747.83,566.00 750.43,566.00 752.85,566.54 755.44,584.00 758.12,584.00 760.49,584.00 763.21,584.00 765.50,584.00 767.94,584.00 770.63,584.00 772.99,566.00 775.61,566.54 778.28,584.00 780.85,584.00 783.09,584.00 785.62,584.00 788.18,584.00 790.69,584.00 793.25,584.00 795.88,566.00 798.31,566.00 800.70,566.54 803.41,584.00 805.75,584.00 808.51,584.00 810.97,584.00 813.39,584.00 815.92,584.00 818.42,584.00 820.92,566.00 823.43,566.72 826.12,580.94 828.47,584.00 830.98,584.00 833.77,584.00 836.08,584.00 838.73,584.00 841.16,584.00 843.56,577.52 846.16,566.00 848.63,566.54 851.20,584.00 853.76,584.00 856.46,584.00 858.83,584.00 861.32,584.00 863.79,584.00 866.36,584.00 868.89,566.00 871.61,566.72 874.07,566.72 876.54,584.00 878.86,584.00 881.36,584.00 883.98,584.00 886.50,584.00 889.02,584.00 891.79,566.18 894.02,566.00 896.60,566.54 899.05,584.00 901.70,584.00 904.04,584.00 906.67,584.00 909.22,584.00 911.71,584.00 914.21,584.00 916.77,566.00 919.18,566.36 921.74,566.54 924.42,584.00 926.81,584.00 929.40,584.00 931.96,584.00 934.37,584.00 936.84,584.00 939.36,584.00 941.87,566.00 944.58,566.72 946.96,584.00 949.56,584.00 952.05,584.00 954.55,584.00 956.93,584.00 959.63,584.00 962.14,584.00 964.78,566.00 967.09,566.00 969.66,566.72 972.12,584.00 974.64,584.00 977.21,584.00 979.83,584.00 982.43,584.00 984.71,584.00 987.33,584.00 989.85,566.00 992.29,566.00 994.76,566.72 997.33,584.00 999.94,584.00 1002.41,584.00 1004.89,584.00 1007.62,584.00 1009.88,584.00 1012.40,584.00 1015.07,566.00 1017.51,566.72 1020.03,566.54 1022.54,584.00 1025.06,584.00 1027.62,584.00 1030.15,584.00 1032.55,584.00 1035.19,584.00 1038.01,566.00 1040.22,566.72 1042.74,566.72 1045.36,584.00 1047.72,584.00 1050.35,584.00 1052.83,584.00 1055.29,584.00 1057.84,584.00 1060.35,566.00 1062.91,566.72 1065.33,566.54 1067.99,584.00 1070.39,584.00 1072.98,584.00 1075.69,584.00 1077.98,584.00 1080.74,584.00 1083.07,566.00 1085.52,566.00 1088.03,566.72 1090.58,584.00 1093.25,584.00 1095.68,584.00 1098.12,584.00 1100.76,584.00 1103.30,584.00 1105.75,584.00 1108.18,566.00 1110.87,566.54 1113.51,566.72 1115.91,584.00 1118.38,584.00 1120.98,584.00 1123.47,584.00 1125.86,584.00 1128.43,584.00 1131.12,566.00 1133.43,566.54 1136.08,566.72 1138.62,584.00 1140.98,584.00 1143.58,584.00 1145.96,584.00 1148.50,584.00 1151.05,584.00 1153.79,584.00 1156.10,566.00 1158.63,566.54 1161.30,566.72 1163.68,584.00 1166.47,584.00 1168.75,584.00 1171.39,584.00 1173.76,584.00 1176.41,584.00 1178.76,584.00 1181.42,584.00 1183.77,584.00 1186.41,584.00 1188.95,584.00 1191.49,584.00 1194.00,584.00 1196.41,584.00 1198.92,584.00 1201.55,584.00 1204.06,584.00 1206.52,584.00 1208.98,584.00 1211.54,584.00 1214.29,584.00 1216.59,584.00 1219.29,584.00 1221.53,584.00 1224.35,584.00 1226.78,584.00 1229.23,584.00 1231.69,584.00 1234.27,584.00 1236.76,584.00 1239.28,584.00 1241.83,584.00 1244.35,584.00 1246.87,584.00 1249.55,584.00 1251.90,584.00 1254.60,584.00 1257.13,584.00 1259.43,584.00 1262.01,584.00 1264.42,584.00 1267.07,584.00 1269.53,584.00 1271.96,584.00 1274.75,584.00 1277.59,584.00 1279.60,584.00 1282.18,584.00 1284.75,584.00 1287.34,584.00 1289.63,584.00 1292.30,584.00 1294.73,584.00 1297.19,584.00 1299.75,584.00 1302.27,584.00 1304.80,584.00 1307.37,584.00 1309.91,584.00 1312.35,584.00 1314.86,584.00 1317.48,584.00 1319.97,584.00 1322.54,584.00 1324.97,584.00 1327.63,584.00 1329.98,584.00 1332.59,584.00 1335.01,584.00 1337.86,584.00 1340.07,584.00 1342.55,584.00 1345.37,584.00 1347.65,584.00 1350.11,584.00 1352.76,584.00 1355.37,584.00 1357.87,584.00" fill="none" stroke="#218866" stroke-width="1"/>
+<text x="30" y="645" font-size="17" fill="#21314b" text-anchor="start">RUN-B</text>
+<text x="30" y="666" font-size="12" fill="#60718a" text-anchor="start">端到端 442.09 s</text>
+<path d="M224.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="224.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">0s</text>
+<path d="M350.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="350.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">50s</text>
+<path d="M476.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="476.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">100s</text>
+<path d="M602.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="602.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">150s</text>
+<path d="M728.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="728.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">200s</text>
+<path d="M854.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="854.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">250s</text>
+<path d="M980.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="980.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">300s</text>
+<path d="M1106.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="1106.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">350s</text>
+<path d="M1232.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="1232.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">400s</text>
+<path d="M1358.0 669V1126" stroke="#dfe5ef" stroke-width="1"/>
+<text x="1358.0" y="662" font-size="11" fill="#60718a" text-anchor="middle">450s</text>
+<text x="212" y="697" font-size="12" fill="#60718a" text-anchor="end">文件上传</text>
+<rect x="224" y="684" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="224.123" y="686" width="40.480" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>browser.upload_transfer · 16.063343s</title></rect>
+<text x="212" y="723" font-size="12" fill="#60718a" text-anchor="end">API 接收 / 解析</text>
+<rect x="224" y="710" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="224.132" y="712" width="41.503" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.multipart_parse_and_spool · 16.469516s</title></rect>
+<text x="212" y="749" font-size="12" fill="#60718a" text-anchor="end">API 复制 / 校验 / 入队</text>
+<rect x="224" y="736" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="265.737" y="738" width="1.414" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.copy_spool_and_sha256 · 0.561086s</title></rect>
+<rect x="267.155" y="738" width="1.100" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.validate_media · 0.091422s</title></rect>
+<rect x="267.485" y="738" width="1.100" height="14" rx="2" fill="#7958a5" opacity="0.86"><title>api.commit_video_and_task · 0.013867s</title></rect>
+<text x="212" y="775" font-size="12" fill="#60718a" text-anchor="end">调度 / 取得原片</text>
+<rect x="224" y="762" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="269.850" y="764" width="2.604" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>worker.download_and_sha256 · 1.033330s</title></rect>
+<rect x="267.520" y="764" width="2.321" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>derived.queue_handoff · 0.921131s</title></rect>
+<text x="212" y="801" font-size="12" fill="#60718a" text-anchor="end">TAD 初始化</text>
+<rect x="224" y="788" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="272.928" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.argparse · 0.006008s</title></rect>
+<rect x="272.947" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.csv · 0.001431s</title></rect>
+<rect x="272.954" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.json · 0.000003s</title></rect>
+<rect x="272.957" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.os · 0.000008s</title></rect>
+<rect x="272.960" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.subprocess · 0.009660s</title></rect>
+<rect x="272.987" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sys · 0.000005s</title></rect>
+<rect x="272.990" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.time · 0.000003s</title></rect>
+<rect x="272.993" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.collections · 0.000009s</title></rect>
+<rect x="272.996" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.fractions · 0.005789s</title></rect>
+<rect x="273.014" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.pathlib · 0.011985s</title></rect>
+<rect x="273.051" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.numpy · 0.245371s</title></rect>
+<rect x="273.673" y="790" width="6.129" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.torch · 2.432106s</title></rect>
+<rect x="279.806" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.mmengine · 0.393606s</title></rect>
+<rect x="280.802" y="790" width="3.224" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.opentad.datasets · 1.279388s</title></rect>
+<rect x="284.029" y="790" width="4.899" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sports_dual_adapter_model · 1.943902s</title></rect>
+<rect x="288.932" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sports_e2e_pair_data · 0.002728s</title></rect>
+<rect x="288.942" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.import.sports_e2e_validation · 0.037705s</title></rect>
+<rect x="290.527" y="790" width="69.914" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.construct_model_and_backbones · 27.743587s</title></rect>
+<rect x="360.444" y="790" width="4.964" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.model_to_gpu · 1.969741s</title></rect>
+<rect x="365.413" y="790" width="1.135" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.load_adapter_checkpoint · 0.450557s</title></rect>
+<rect x="366.563" y="790" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.apply_adapter_state · 0.083019s</title></rect>
+<text x="212" y="827" font-size="12" fill="#60718a" text-anchor="end">TAD 逐窗解码</text>
+<rect x="224" y="814" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="366.805" y="816" width="14.326" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 5.685038s</title></rect>
+<rect x="391.066" y="816" width="15.845" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.287589s</title></rect>
+<rect x="413.917" y="816" width="16.218" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.435776s</title></rect>
+<rect x="437.170" y="816" width="16.549" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.567240s</title></rect>
+<rect x="460.749" y="816" width="16.936" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.720650s</title></rect>
+<rect x="484.712" y="816" width="16.945" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.724397s</title></rect>
+<rect x="508.672" y="816" width="16.098" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.388040s</title></rect>
+<rect x="531.789" y="816" width="16.819" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.674277s</title></rect>
+<rect x="555.763" y="816" width="18.187" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.216890s</title></rect>
+<rect x="581.012" y="816" width="17.310" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.868986s</title></rect>
+<rect x="605.377" y="816" width="18.423" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.310525s</title></rect>
+<rect x="630.933" y="816" width="17.317" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.871873s</title></rect>
+<rect x="655.294" y="816" width="16.988" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.741161s</title></rect>
+<rect x="679.329" y="816" width="17.235" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.839445s</title></rect>
+<rect x="703.596" y="816" width="18.303" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.263041s</title></rect>
+<rect x="728.925" y="816" width="18.261" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.246440s</title></rect>
+<rect x="754.229" y="816" width="16.575" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.577416s</title></rect>
+<rect x="777.831" y="816" width="17.380" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.896879s</title></rect>
+<rect x="802.246" y="816" width="15.886" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.303967s</title></rect>
+<rect x="825.620" y="816" width="16.864" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.692207s</title></rect>
+<rect x="849.547" y="816" width="16.762" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.651500s</title></rect>
+<rect x="873.361" y="816" width="17.174" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.815058s</title></rect>
+<rect x="897.661" y="816" width="17.540" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.960293s</title></rect>
+<rect x="922.375" y="816" width="16.917" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.713253s</title></rect>
+<rect x="946.342" y="816" width="18.146" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.200852s</title></rect>
+<rect x="971.536" y="816" width="18.406" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.303981s</title></rect>
+<rect x="996.983" y="816" width="17.032" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.758606s</title></rect>
+<rect x="1021.057" y="816" width="16.145" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.406884s</title></rect>
+<rect x="1044.271" y="816" width="15.840" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.285699s</title></rect>
+<rect x="1067.159" y="816" width="16.077" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.379665s</title></rect>
+<rect x="1090.288" y="816" width="16.918" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.713581s</title></rect>
+<rect x="1114.254" y="816" width="15.451" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 6.131506s</title></rect>
+<rect x="1136.760" y="816" width="17.798" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode · 7.062890s</title></rect>
+<text x="212" y="853" font-size="12" fill="#60718a" text-anchor="end">TAD 主机调用 / 等待</text>
+<rect x="224" y="840" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="381.165" y="842" width="9.841" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 3.905175s</title></rect>
+<rect x="406.940" y="842" width="6.963" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.763022s</title></rect>
+<rect x="430.172" y="842" width="6.977" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768553s</title></rect>
+<rect x="453.755" y="842" width="6.980" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.769756s</title></rect>
+<rect x="477.719" y="842" width="6.978" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768988s</title></rect>
+<rect x="501.691" y="842" width="6.965" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.763852s</title></rect>
+<rect x="524.798" y="842" width="6.976" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768095s</title></rect>
+<rect x="548.639" y="842" width="7.109" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.820862s</title></rect>
+<rect x="573.987" y="842" width="7.010" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.781719s</title></rect>
+<rect x="598.355" y="842" width="6.997" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.776525s</title></rect>
+<rect x="623.838" y="842" width="7.078" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.808701s</title></rect>
+<rect x="648.291" y="842" width="6.986" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.772214s</title></rect>
+<rect x="672.326" y="842" width="6.988" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.772978s</title></rect>
+<rect x="696.597" y="842" width="6.982" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.770799s</title></rect>
+<rect x="721.933" y="842" width="6.972" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.766719s</title></rect>
+<rect x="747.222" y="842" width="6.991" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.774301s</title></rect>
+<rect x="770.836" y="842" width="6.978" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.768928s</title></rect>
+<rect x="795.248" y="842" width="6.983" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.771150s</title></rect>
+<rect x="818.604" y="842" width="6.992" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.774480s</title></rect>
+<rect x="842.522" y="842" width="6.986" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.772194s</title></rect>
+<rect x="866.348" y="842" width="6.996" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.776034s</title></rect>
+<rect x="890.573" y="842" width="7.072" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.806191s</title></rect>
+<rect x="915.240" y="842" width="7.119" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.825057s</title></rect>
+<rect x="939.332" y="842" width="6.994" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.775364s</title></rect>
+<rect x="964.526" y="842" width="6.995" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.775952s</title></rect>
+<rect x="989.980" y="842" width="6.988" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.772866s</title></rect>
+<rect x="1014.057" y="842" width="6.985" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.771704s</title></rect>
+<rect x="1037.253" y="842" width="7.000" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.777892s</title></rect>
+<rect x="1060.152" y="842" width="6.994" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.775232s</title></rect>
+<rect x="1083.276" y="842" width="6.991" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.774313s</title></rect>
+<rect x="1107.245" y="842" width="6.994" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.775410s</title></rect>
+<rect x="1129.743" y="842" width="7.001" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.778070s</title></rect>
+<rect x="1154.597" y="842" width="7.008" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.forward · 2.780983s</title></rect>
+<text x="212" y="879" font-size="12" fill="#60718a" text-anchor="end">CUDA · VideoMAEv2</text>
+<rect x="224" y="866" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="381.166" y="868" width="5.857" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 2.324299s</title></rect>
+<rect x="406.940" y="868" width="3.051" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.210559s</title></rect>
+<rect x="430.174" y="868" width="3.063" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.215672s</title></rect>
+<rect x="453.756" y="868" width="3.065" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216098s</title></rect>
+<rect x="477.721" y="868" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216672s</title></rect>
+<rect x="501.693" y="868" width="3.057" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.213059s</title></rect>
+<rect x="524.801" y="868" width="3.062" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.215008s</title></rect>
+<rect x="548.641" y="868" width="3.053" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.211578s</title></rect>
+<rect x="573.990" y="868" width="3.068" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.217633s</title></rect>
+<rect x="598.358" y="868" width="3.061" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.214641s</title></rect>
+<rect x="623.841" y="868" width="3.077" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.221023s</title></rect>
+<rect x="648.294" y="868" width="3.065" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216094s</title></rect>
+<rect x="672.329" y="868" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216687s</title></rect>
+<rect x="696.601" y="868" width="3.063" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.215500s</title></rect>
+<rect x="721.936" y="868" width="3.059" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.213812s</title></rect>
+<rect x="747.226" y="868" width="3.070" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218266s</title></rect>
+<rect x="770.840" y="868" width="3.061" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.214844s</title></rect>
+<rect x="795.252" y="868" width="3.069" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.217922s</title></rect>
+<rect x="818.607" y="868" width="3.065" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216312s</title></rect>
+<rect x="842.526" y="868" width="3.071" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218641s</title></rect>
+<rect x="866.353" y="868" width="3.075" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.220406s</title></rect>
+<rect x="890.577" y="868" width="3.070" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218312s</title></rect>
+<rect x="915.244" y="868" width="3.067" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.217172s</title></rect>
+<rect x="939.336" y="868" width="3.072" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218891s</title></rect>
+<rect x="964.530" y="868" width="3.076" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.220750s</title></rect>
+<rect x="989.984" y="868" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216562s</title></rect>
+<rect x="1014.061" y="868" width="3.066" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.216734s</title></rect>
+<rect x="1037.258" y="868" width="3.074" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219719s</title></rect>
+<rect x="1060.156" y="868" width="3.076" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.220594s</title></rect>
+<rect x="1083.281" y="868" width="3.072" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219188s</title></rect>
+<rect x="1107.249" y="868" width="3.070" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.218375s</title></rect>
+<rect x="1129.747" y="868" width="3.073" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.219531s</title></rect>
+<rect x="1154.602" y="868" width="3.079" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.videomae · 1.221812s</title></rect>
+<text x="212" y="905" font-size="12" fill="#60718a" text-anchor="end">CUDA · V-JEPA2.1</text>
+<rect x="224" y="892" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="387.023" y="894" width="3.824" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.517377s</title></rect>
+<rect x="409.991" y="894" width="3.812" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.512635s</title></rect>
+<rect x="433.237" y="894" width="3.812" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.512764s</title></rect>
+<rect x="456.821" y="894" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514660s</title></rect>
+<rect x="480.787" y="894" width="3.812" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.512758s</title></rect>
+<rect x="504.750" y="894" width="3.809" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.511652s</title></rect>
+<rect x="527.862" y="894" width="3.813" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.513172s</title></rect>
+<rect x="551.695" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515016s</title></rect>
+<rect x="577.058" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515070s</title></rect>
+<rect x="601.419" y="894" width="3.821" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516398s</title></rect>
+<rect x="626.918" y="894" width="3.819" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515289s</title></rect>
+<rect x="651.358" y="894" width="3.819" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515586s</title></rect>
+<rect x="675.395" y="894" width="3.822" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516648s</title></rect>
+<rect x="699.664" y="894" width="3.815" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514031s</title></rect>
+<rect x="724.995" y="894" width="3.813" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.513172s</title></rect>
+<rect x="750.296" y="894" width="3.822" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516563s</title></rect>
+<rect x="773.901" y="894" width="3.816" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514250s</title></rect>
+<rect x="798.321" y="894" width="3.815" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514031s</title></rect>
+<rect x="821.672" y="894" width="3.827" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.518766s</title></rect>
+<rect x="845.597" y="894" width="3.814" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.513422s</title></rect>
+<rect x="869.428" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515266s</title></rect>
+<rect x="893.648" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515125s</title></rect>
+<rect x="918.311" y="894" width="3.819" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515297s</title></rect>
+<rect x="942.408" y="894" width="3.820" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515703s</title></rect>
+<rect x="967.607" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514938s</title></rect>
+<rect x="993.050" y="894" width="3.822" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.516641s</title></rect>
+<rect x="1017.128" y="894" width="3.819" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515375s</title></rect>
+<rect x="1040.332" y="894" width="3.817" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.514875s</title></rect>
+<rect x="1063.232" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515219s</title></rect>
+<rect x="1086.353" y="894" width="3.818" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.515125s</title></rect>
+<rect x="1110.320" y="894" width="3.823" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.517125s</title></rect>
+<rect x="1132.820" y="894" width="3.826" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.518438s</title></rect>
+<rect x="1157.681" y="894" width="3.828" height="14" rx="2" fill="#218866" opacity="0.86"><title>tad.backbone.vjepa · 1.519000s</title></rect>
+<text x="212" y="931" font-size="12" fill="#60718a" text-anchor="end">TAD 输出 / NMS</text>
+<rect x="224" y="918" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="391.011" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000917s</title></rect>
+<rect x="391.045" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001190s</title></rect>
+<rect x="413.907" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000843s</title></rect>
+<rect x="413.912" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000913s</title></rect>
+<rect x="437.153" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000888s</title></rect>
+<rect x="437.159" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.003101s</title></rect>
+<rect x="460.739" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000885s</title></rect>
+<rect x="460.744" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000966s</title></rect>
+<rect x="484.701" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000849s</title></rect>
+<rect x="484.706" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000929s</title></rect>
+<rect x="508.661" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000825s</title></rect>
+<rect x="508.666" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000975s</title></rect>
+<rect x="531.778" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000880s</title></rect>
+<rect x="531.784" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000971s</title></rect>
+<rect x="555.752" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000871s</title></rect>
+<rect x="555.758" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000923s</title></rect>
+<rect x="581.002" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000859s</title></rect>
+<rect x="581.007" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000969s</title></rect>
+<rect x="605.361" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.001095s</title></rect>
+<rect x="605.368" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001270s</title></rect>
+<rect x="630.922" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000909s</title></rect>
+<rect x="630.927" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001033s</title></rect>
+<rect x="655.282" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000867s</title></rect>
+<rect x="655.288" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001105s</title></rect>
+<rect x="679.319" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000768s</title></rect>
+<rect x="679.324" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000928s</title></rect>
+<rect x="703.585" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000947s</title></rect>
+<rect x="703.590" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001022s</title></rect>
+<rect x="728.912" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000738s</title></rect>
+<rect x="728.919" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000955s</title></rect>
+<rect x="754.218" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000876s</title></rect>
+<rect x="754.223" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000923s</title></rect>
+<rect x="777.819" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000892s</title></rect>
+<rect x="777.825" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001030s</title></rect>
+<rect x="802.236" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000846s</title></rect>
+<rect x="802.241" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000965s</title></rect>
+<rect x="825.609" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000844s</title></rect>
+<rect x="825.614" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000996s</title></rect>
+<rect x="849.513" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000792s</title></rect>
+<rect x="849.525" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000939s</title></rect>
+<rect x="873.349" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000856s</title></rect>
+<rect x="873.354" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001203s</title></rect>
+<rect x="897.650" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000814s</title></rect>
+<rect x="897.655" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000961s</title></rect>
+<rect x="922.364" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000781s</title></rect>
+<rect x="922.369" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000912s</title></rect>
+<rect x="946.331" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000885s</title></rect>
+<rect x="946.337" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000985s</title></rect>
+<rect x="971.526" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000909s</title></rect>
+<rect x="971.531" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000974s</title></rect>
+<rect x="996.972" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000839s</title></rect>
+<rect x="996.978" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000937s</title></rect>
+<rect x="1021.047" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000849s</title></rect>
+<rect x="1021.052" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000977s</title></rect>
+<rect x="1044.259" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000839s</title></rect>
+<rect x="1044.265" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000925s</title></rect>
+<rect x="1067.149" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000788s</title></rect>
+<rect x="1067.154" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000949s</title></rect>
+<rect x="1090.273" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000810s</title></rect>
+<rect x="1090.280" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001112s</title></rect>
+<rect x="1114.244" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000875s</title></rect>
+<rect x="1114.249" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000943s</title></rect>
+<rect x="1136.749" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000909s</title></rect>
+<rect x="1136.754" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.001051s</title></rect>
+<rect x="1161.610" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_coarse_and_d2h · 0.000921s</title></rect>
+<rect x="1161.615" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.window.decode_fine_and_d2h · 0.000988s</title></rect>
+<rect x="1162.785" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.soft_nms · 0.135799s</title></rect>
+<rect x="1163.132" y="920" width="1.100" height="14" rx="2" fill="#376cb1" opacity="0.86"><title>tad.soft_nms · 0.059444s</title></rect>
+<text x="212" y="957" font-size="12" fill="#60718a" text-anchor="end">OCR 校准 / 抽帧</text>
+<rect x="224" y="944" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1167.166" y="946" width="2.923" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.layout_calibration · 1.159858s</title></rect>
+<rect x="1170.104" y="946" width="19.543" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.extract_frames · 7.755196s</title></rect>
+<text x="212" y="983" font-size="12" fill="#60718a" text-anchor="end">OCR 模型加载</text>
+<rect x="224" y="970" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1192.221" y="972" width="1.100" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.load_onnx_models · 0.346178s</title></rect>
+<text x="212" y="1009" font-size="12" fill="#60718a" text-anchor="end">OCR 逐帧处理</text>
+<rect x="224" y="996" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1193.097" y="998" width="138.638" height="14" rx="2" fill="#b47628" opacity="0.86"><title>ocr.frame_loop · 55.014949s</title></rect>
+<text x="212" y="1035" font-size="12" fill="#60718a" text-anchor="end">后处理 / 持久化</text>
+<rect x="224" y="1022" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1332.559" y="1024" width="1.100" height="14" rx="2" fill="#298272" opacity="0.86"><title>worker.postprocess · 0.185891s</title></rect>
+<rect x="1333.057" y="1024" width="1.100" height="14" rx="2" fill="#298272" opacity="0.86"><title>worker.atomic_result_publish · 0.001263s</title></rect>
+<rect x="1333.064" y="1024" width="1.100" height="14" rx="2" fill="#298272" opacity="0.86"><title>worker.commit_result · 0.004431s</title></rect>
+<text x="212" y="1061" font-size="12" fill="#60718a" text-anchor="end">结果提交→前端可见</text>
+<rect x="224" y="1048" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="1333.075" y="1050" width="4.962" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>derived.result_delivery · 1.969137s</title></rect>
+<text x="212" y="1087" font-size="12" fill="#60718a" text-anchor="end">前端状态请求</text>
+<rect x="224" y="1074" width="1134" height="18" fill="#eef2f7" rx="4"/>
+<rect x="267.618" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.023400s</title></rect>
+<rect x="272.721" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014300s</title></rect>
+<rect x="277.803" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014200s</title></rect>
+<rect x="282.883" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013699s</title></rect>
+<rect x="287.964" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017800s</title></rect>
+<rect x="293.056" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015700s</title></rect>
+<rect x="298.140" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012000s</title></rect>
+<rect x="303.215" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015300s</title></rect>
+<rect x="308.298" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012500s</title></rect>
+<rect x="313.373" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012200s</title></rect>
+<rect x="318.449" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015000s</title></rect>
+<rect x="323.532" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016200s</title></rect>
+<rect x="328.619" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013200s</title></rect>
+<rect x="333.699" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013600s</title></rect>
+<rect x="338.776" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014600s</title></rect>
+<rect x="343.858" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="348.944" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014600s</title></rect>
+<rect x="354.026" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017300s</title></rect>
+<rect x="359.114" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016200s</title></rect>
+<rect x="364.199" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017400s</title></rect>
+<rect x="369.288" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017600s</title></rect>
+<rect x="374.376" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.010700s</title></rect>
+<rect x="379.449" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013900s</title></rect>
+<rect x="384.528" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="389.615" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018000s</title></rect>
+<rect x="394.707" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014899s</title></rect>
+<rect x="399.791" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014300s</title></rect>
+<rect x="404.872" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012800s</title></rect>
+<rect x="409.950" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020699s</title></rect>
+<rect x="415.045" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.055099s</title></rect>
+<rect x="420.227" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012200s</title></rect>
+<rect x="425.303" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014100s</title></rect>
+<rect x="430.384" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014000s</title></rect>
+<rect x="435.460" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014000s</title></rect>
+<rect x="440.540" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.023500s</title></rect>
+<rect x="445.646" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.025000s</title></rect>
+<rect x="450.752" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.019899s</title></rect>
+<rect x="455.845" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020800s</title></rect>
+<rect x="460.944" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015100s</title></rect>
+<rect x="466.027" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012400s</title></rect>
+<rect x="471.104" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.021500s</title></rect>
+<rect x="476.203" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014000s</title></rect>
+<rect x="481.284" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020300s</title></rect>
+<rect x="486.384" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016000s</title></rect>
+<rect x="491.470" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="496.558" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015300s</title></rect>
+<rect x="501.645" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017100s</title></rect>
+<rect x="506.734" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="511.819" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020000s</title></rect>
+<rect x="516.915" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018100s</title></rect>
+<rect x="522.005" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015900s</title></rect>
+<rect x="527.090" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016300s</title></rect>
+<rect x="532.174" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015100s</title></rect>
+<rect x="537.259" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015600s</title></rect>
+<rect x="542.340" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014700s</title></rect>
+<rect x="547.422" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016600s</title></rect>
+<rect x="552.511" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="557.600" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016800s</title></rect>
+<rect x="562.691" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013800s</title></rect>
+<rect x="567.771" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016000s</title></rect>
+<rect x="572.853" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013700s</title></rect>
+<rect x="577.932" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016000s</title></rect>
+<rect x="583.019" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014199s</title></rect>
+<rect x="588.101" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015100s</title></rect>
+<rect x="593.183" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016000s</title></rect>
+<rect x="598.268" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017600s</title></rect>
+<rect x="603.359" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015200s</title></rect>
+<rect x="608.444" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.010800s</title></rect>
+<rect x="613.517" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.011100s</title></rect>
+<rect x="618.591" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012900s</title></rect>
+<rect x="623.667" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.023000s</title></rect>
+<rect x="628.771" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015100s</title></rect>
+<rect x="633.857" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015400s</title></rect>
+<rect x="638.942" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018400s</title></rect>
+<rect x="644.039" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016900s</title></rect>
+<rect x="649.132" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.041099s</title></rect>
+<rect x="654.280" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014400s</title></rect>
+<rect x="659.362" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014699s</title></rect>
+<rect x="664.446" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014400s</title></rect>
+<rect x="669.529" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014700s</title></rect>
+<rect x="674.612" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.070099s</title></rect>
+<rect x="679.835" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.093099s</title></rect>
+<rect x="685.116" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.098699s</title></rect>
+<rect x="690.410" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.036300s</title></rect>
+<rect x="695.558" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.019800s</title></rect>
+<rect x="700.653" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.027699s</title></rect>
+<rect x="705.770" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.024299s</title></rect>
+<rect x="710.877" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015600s</title></rect>
+<rect x="715.961" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.026999s</title></rect>
+<rect x="721.074" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013800s</title></rect>
+<rect x="726.156" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015900s</title></rect>
+<rect x="731.243" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020899s</title></rect>
+<rect x="736.343" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020500s</title></rect>
+<rect x="741.442" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="746.529" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017600s</title></rect>
+<rect x="751.619" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012500s</title></rect>
+<rect x="756.696" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016900s</title></rect>
+<rect x="761.781" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013600s</title></rect>
+<rect x="766.859" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="771.944" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="777.030" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016200s</title></rect>
+<rect x="782.115" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017600s</title></rect>
+<rect x="787.205" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016200s</title></rect>
+<rect x="792.289" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014900s</title></rect>
+<rect x="797.372" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014000s</title></rect>
+<rect x="802.452" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014700s</title></rect>
+<rect x="807.532" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.022900s</title></rect>
+<rect x="812.635" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014900s</title></rect>
+<rect x="817.717" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017300s</title></rect>
+<rect x="822.804" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015300s</title></rect>
+<rect x="827.888" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.061799s</title></rect>
+<rect x="833.090" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.155798s</title></rect>
+<rect x="838.529" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014200s</title></rect>
+<rect x="843.609" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015000s</title></rect>
+<rect x="848.693" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014100s</title></rect>
+<rect x="853.770" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016100s</title></rect>
+<rect x="858.856" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="863.944" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014999s</title></rect>
+<rect x="869.028" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015600s</title></rect>
+<rect x="874.109" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015200s</title></rect>
+<rect x="879.193" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.023799s</title></rect>
+<rect x="884.300" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="889.387" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018800s</title></rect>
+<rect x="894.483" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015400s</title></rect>
+<rect x="899.565" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015299s</title></rect>
+<rect x="904.647" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015299s</title></rect>
+<rect x="909.732" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015600s</title></rect>
+<rect x="914.818" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015500s</title></rect>
+<rect x="919.903" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="924.989" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014799s</title></rect>
+<rect x="930.073" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016200s</title></rect>
+<rect x="935.159" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020900s</title></rect>
+<rect x="940.260" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016300s</title></rect>
+<rect x="945.347" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017700s</title></rect>
+<rect x="950.437" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014700s</title></rect>
+<rect x="955.520" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.029000s</title></rect>
+<rect x="960.647" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015200s</title></rect>
+<rect x="965.728" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013800s</title></rect>
+<rect x="970.810" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013000s</title></rect>
+<rect x="975.889" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016300s</title></rect>
+<rect x="980.978" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014300s</title></rect>
+<rect x="986.061" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015299s</title></rect>
+<rect x="991.145" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015300s</title></rect>
+<rect x="996.229" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016900s</title></rect>
+<rect x="1001.318" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.026400s</title></rect>
+<rect x="1006.431" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016800s</title></rect>
+<rect x="1011.519" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014900s</title></rect>
+<rect x="1016.602" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014300s</title></rect>
+<rect x="1021.685" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="1026.770" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014200s</title></rect>
+<rect x="1031.851" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.012300s</title></rect>
+<rect x="1036.926" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016100s</title></rect>
+<rect x="1042.012" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013900s</title></rect>
+<rect x="1047.091" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015500s</title></rect>
+<rect x="1052.175" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015799s</title></rect>
+<rect x="1057.257" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="1062.343" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015100s</title></rect>
+<rect x="1067.429" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014900s</title></rect>
+<rect x="1072.511" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015000s</title></rect>
+<rect x="1077.594" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017800s</title></rect>
+<rect x="1082.685" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018599s</title></rect>
+<rect x="1087.776" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.013300s</title></rect>
+<rect x="1092.852" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015100s</title></rect>
+<rect x="1097.937" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015900s</title></rect>
+<rect x="1103.022" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020900s</title></rect>
+<rect x="1108.120" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.021800s</title></rect>
+<rect x="1113.221" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016000s</title></rect>
+<rect x="1118.309" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015300s</title></rect>
+<rect x="1123.392" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.021500s</title></rect>
+<rect x="1128.492" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015500s</title></rect>
+<rect x="1133.577" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.025300s</title></rect>
+<rect x="1138.686" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015000s</title></rect>
+<rect x="1143.770" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017200s</title></rect>
+<rect x="1148.860" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014900s</title></rect>
+<rect x="1153.943" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015800s</title></rect>
+<rect x="1159.027" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.019800s</title></rect>
+<rect x="1164.124" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017600s</title></rect>
+<rect x="1169.212" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014699s</title></rect>
+<rect x="1174.296" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014600s</title></rect>
+<rect x="1179.378" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.010600s</title></rect>
+<rect x="1184.448" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.010700s</title></rect>
+<rect x="1189.519" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014800s</title></rect>
+<rect x="1194.600" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016300s</title></rect>
+<rect x="1199.685" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018000s</title></rect>
+<rect x="1204.777" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017600s</title></rect>
+<rect x="1209.869" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016900s</title></rect>
+<rect x="1214.958" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017100s</title></rect>
+<rect x="1220.047" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.089298s</title></rect>
+<rect x="1225.356" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.024000s</title></rect>
+<rect x="1230.461" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016000s</title></rect>
+<rect x="1235.545" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.025700s</title></rect>
+<rect x="1240.656" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015900s</title></rect>
+<rect x="1245.740" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018700s</title></rect>
+<rect x="1250.832" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020000s</title></rect>
+<rect x="1255.930" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016799s</title></rect>
+<rect x="1261.017" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.020200s</title></rect>
+<rect x="1266.114" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.034100s</title></rect>
+<rect x="1271.246" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.019900s</title></rect>
+<rect x="1276.342" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016100s</title></rect>
+<rect x="1281.428" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.014800s</title></rect>
+<rect x="1286.511" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.015400s</title></rect>
+<rect x="1291.594" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.017300s</title></rect>
+<rect x="1296.683" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016400s</title></rect>
+<rect x="1301.773" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.059799s</title></rect>
+<rect x="1306.970" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.018000s</title></rect>
+<rect x="1312.060" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.036599s</title></rect>
+<rect x="1317.201" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.026600s</title></rect>
+<rect x="1322.323" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.016600s</title></rect>
+<rect x="1327.412" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.022000s</title></rect>
+<rect x="1332.514" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.019899s</title></rect>
+<rect x="1337.611" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb · 0.028700s</title></rect>
+<rect x="1337.768" y="1076" width="1.100" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb/media · 0.159397s</title></rect>
+<rect x="1337.726" y="1076" width="1.901" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb/poster · 0.754288s</title></rect>
+<rect x="1337.764" y="1076" width="1.914" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb/rallies/1/thumbnail · 0.759388s</title></rect>
+<rect x="1337.764" y="1076" width="1.915" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb/rallies/2/thumbnail · 0.760088s</title></rect>
+<rect x="1337.764" y="1076" width="1.916" height="14" rx="2" fill="#7b8698" opacity="0.86"><title>resource /api/v1/videos/e28f1cbc-d37d-4853-90bc-975558279cbb/rallies/3/thumbnail · 0.760388s</title></rect>
+<text x="212" y="1113" font-size="12" fill="#60718a" text-anchor="end">GPU 利用率 · 1 Hz</text>
+<polyline points="225.61,1118.00 228.22,1118.00 230.72,1118.00 233.08,1118.00 235.60,1118.00 238.19,1118.00 240.60,1118.00 243.25,1118.00 245.65,1118.00 248.43,1118.00 250.86,1118.00 253.40,1118.00 255.81,1118.00 258.47,1118.00 260.85,1118.00 263.29,1118.00 265.95,1118.00 268.64,1118.00 271.01,1118.00 273.44,1118.00 275.98,1118.00 278.45,1118.00 280.98,1118.00 283.45,1118.00 286.21,1118.00 288.58,1118.00 291.00,1118.00 293.57,1118.00 296.20,1118.00 298.66,1118.00 301.08,1118.00 303.61,1118.00 306.32,1118.00 308.87,1118.00 311.25,1118.00 313.72,1118.00 316.38,1118.00 318.78,1118.00 321.27,1118.00 323.89,1118.00 326.51,1118.00 328.98,1118.00 331.39,1118.00 334.12,1118.00 336.37,1118.00 338.94,1118.00 341.63,1118.00 344.14,1118.00 346.51,1118.00 349.02,1118.00 351.71,1118.00 354.06,1118.00 356.54,1118.00 359.07,1118.00 361.85,1115.30 364.18,1113.32 366.78,1115.12 369.24,1118.00 371.84,1118.00 374.25,1118.00 376.86,1118.00 379.24,1118.00 382.07,1118.00 384.34,1108.10 386.93,1100.00 389.42,1100.72 391.91,1118.00 394.48,1118.00 396.85,1118.00 399.78,1118.00 401.99,1118.00 404.65,1118.00 407.03,1118.00 409.80,1100.00 412.04,1100.54 414.72,1118.00 417.11,1118.00 419.67,1118.00 422.10,1118.00 424.75,1118.00 427.30,1118.00 429.72,1118.00 432.28,1100.00 434.67,1100.54 437.28,1100.72 439.97,1118.00 442.34,1118.00 445.00,1118.00 447.41,1118.00 449.87,1118.00 452.37,1118.00 454.89,1100.00 457.38,1100.72 459.95,1100.54 462.60,1118.00 465.05,1118.00 467.53,1118.00 470.13,1118.00 472.47,1118.00 475.11,1118.00 477.77,1118.00 480.13,1100.00 482.63,1100.72 485.24,1118.00 487.77,1118.00 490.10,1118.00 492.70,1118.00 495.14,1118.00 497.97,1118.00 500.23,1118.00 503.09,1100.00 505.31,1100.72 507.89,1100.54 510.26,1118.00 512.80,1118.00 515.54,1118.00 517.85,1118.00 520.46,1118.00 522.94,1118.00 525.43,1100.00 527.90,1100.00 530.53,1100.72 533.11,1118.00 535.68,1118.00 538.03,1118.00 540.65,1118.00 543.16,1118.00 545.69,1118.00 548.05,1118.00 550.88,1100.00 553.21,1100.54 555.90,1110.26 558.29,1118.00 560.89,1118.00 563.20,1118.00 565.79,1118.00 568.32,1118.00 570.92,1118.00 573.47,1118.00 575.85,1100.00 578.36,1100.72 580.88,1100.72 583.35,1118.00 585.84,1118.00 588.68,1118.00 591.00,1118.00 593.53,1118.00 596.14,1118.00 598.68,1103.96 601.01,1100.00 603.58,1100.54 606.22,1118.00 608.62,1118.00 611.15,1118.00 613.79,1118.00 616.25,1118.00 618.74,1118.00 621.25,1118.00 623.68,1118.00 626.38,1100.00 629.00,1100.54 631.33,1118.00 633.89,1118.00 636.45,1118.00 638.84,1118.00 641.32,1118.00 644.07,1118.00 646.58,1118.00 649.18,1100.00 651.54,1100.36 653.98,1100.72 656.69,1118.00 659.04,1118.00 661.49,1118.00 664.07,1118.00 666.63,1118.00 669.21,1118.00 671.68,1118.00 674.15,1100.00 676.82,1100.72 679.19,1100.54 681.94,1118.00 684.30,1118.00 686.79,1118.00 689.29,1118.00 691.77,1118.00 694.29,1118.00 696.96,1103.96 699.29,1100.00 701.86,1100.54 704.51,1118.00 706.84,1118.00 709.36,1118.00 712.27,1118.00 714.39,1118.00 716.91,1118.00 719.54,1118.00 722.15,1114.40 724.62,1100.00 727.20,1100.72 729.67,1118.00 732.19,1118.00 734.76,1118.00 737.09,1118.00 739.88,1118.00 742.18,1118.00 744.71,1118.00 747.22,1118.00 749.79,1100.00 752.24,1100.72 754.77,1118.00 757.29,1118.00 759.99,1118.00 762.42,1118.00 765.10,1118.00 767.39,1118.00 769.85,1118.00 772.59,1100.00 774.90,1100.72 777.43,1100.72 779.95,1118.00 782.59,1118.00 785.26,1118.00 787.63,1118.00 789.97,1118.00 792.67,1118.00 795.13,1118.00 797.69,1100.00 800.14,1100.54 802.70,1118.00 805.17,1118.00 807.84,1118.00 810.22,1118.00 812.69,1118.00 815.21,1118.00 817.93,1118.00 820.29,1100.00 822.92,1100.72 825.61,1100.72 828.04,1118.00 830.33,1118.00 832.92,1118.00 835.47,1118.00 838.03,1118.00 840.45,1118.00 843.07,1100.00 845.54,1100.00 848.01,1100.54 850.50,1118.00 853.15,1118.00 855.69,1118.00 858.12,1118.00 860.62,1118.00 863.34,1118.00 865.69,1118.00 868.33,1100.00 870.70,1100.54 873.33,1100.72 875.77,1118.00 878.61,1118.00 880.87,1118.00 883.33,1118.00 885.90,1118.00 888.30,1118.00 890.92,1105.22 893.64,1100.00 896.03,1100.54 898.57,1118.00 900.96,1118.00 903.51,1118.00 906.09,1118.00 908.58,1118.00 911.06,1118.00 913.49,1118.00 916.15,1100.00 918.59,1100.36 921.05,1100.72 923.84,1118.00 926.09,1118.00 928.67,1118.00 931.38,1118.00 933.86,1118.00 936.21,1118.00 938.98,1118.00 941.30,1100.00 943.73,1100.72 946.23,1100.72 949.07,1118.00 951.35,1118.00 953.85,1118.00 956.43,1118.00 959.16,1118.00 961.58,1118.00 963.87,1118.00 966.46,1100.00 969.16,1100.72 971.68,1106.84 974.42,1118.00 976.61,1118.00 979.25,1118.00 981.57,1118.00 984.15,1118.00 986.62,1118.00 989.24,1118.00 991.70,1100.00 994.19,1100.54 996.71,1100.72 999.43,1118.00 1001.71,1118.00 1004.45,1118.00 1006.87,1118.00 1009.28,1118.00 1011.80,1118.00 1014.49,1100.00 1016.94,1100.00 1019.36,1100.72 1021.94,1118.00 1024.40,1118.00 1027.19,1118.00 1029.45,1118.00 1032.09,1118.00 1034.58,1118.00 1037.07,1118.00 1039.74,1100.00 1042.40,1100.72 1044.74,1118.00 1047.27,1118.00 1049.62,1118.00 1052.24,1118.00 1055.07,1118.00 1057.11,1118.00 1059.84,1118.00 1062.35,1100.00 1064.78,1100.72 1067.50,1114.04 1069.95,1118.00 1072.38,1118.00 1074.82,1118.00 1077.30,1118.00 1080.03,1118.00 1082.77,1118.00 1084.93,1100.00 1087.60,1100.72 1090.15,1100.54 1092.50,1118.00 1095.05,1118.00 1097.60,1118.00 1100.14,1118.00 1102.59,1118.00 1105.11,1118.00 1107.79,1100.00 1110.45,1100.36 1112.66,1100.54 1115.12,1118.00 1117.76,1118.00 1120.24,1118.00 1122.77,1118.00 1125.24,1118.00 1127.83,1118.00 1130.20,1100.00 1132.79,1100.00 1135.49,1100.72 1138.15,1118.00 1140.35,1118.00 1142.87,1118.00 1145.40,1118.00 1148.22,1118.00 1150.52,1118.00 1152.90,1118.00 1155.56,1100.00 1158.08,1100.72 1160.57,1100.90 1163.18,1118.00 1165.76,1118.00 1168.00,1118.00 1170.65,1118.00 1173.15,1118.00 1175.63,1118.00 1178.14,1118.00 1180.61,1118.00 1183.23,1118.00 1185.72,1118.00 1188.27,1118.00 1190.72,1118.00 1193.42,1118.00 1195.85,1118.00 1198.51,1118.00 1201.06,1118.00 1203.60,1118.00 1206.00,1118.00 1208.46,1118.00 1210.93,1118.00 1213.57,1118.00 1216.04,1118.00 1218.49,1118.00 1221.14,1118.00 1223.57,1118.00 1226.10,1118.00 1228.53,1118.00 1231.11,1118.00 1233.63,1118.00 1236.40,1118.00 1238.74,1118.00 1241.16,1118.00 1243.66,1118.00 1246.18,1118.00 1248.88,1118.00 1251.31,1118.00 1253.84,1118.00 1256.33,1118.00 1258.85,1118.00 1261.46,1118.00 1264.12,1118.00 1266.32,1118.00 1268.98,1118.00 1271.42,1118.00 1273.91,1118.00 1276.54,1118.00 1279.18,1118.00 1281.47,1118.00 1283.95,1118.00 1286.69,1118.00 1289.15,1118.00 1291.63,1118.00 1294.08,1118.00 1296.87,1118.00 1299.11,1118.00 1301.69,1118.00 1304.14,1118.00 1306.86,1118.00 1309.28,1118.00 1311.96,1118.00 1314.25,1118.00 1316.89,1118.00 1319.32,1118.00 1321.80,1118.00 1324.31,1118.00 1326.89,1118.00 1329.51,1118.00 1331.95,1118.00 1334.46,1118.00 1336.97,1118.00 1339.54,1118.00 1341.92,1118.00 1344.62,1118.00 1347.11,1118.00 1349.58,1118.00 1352.14,1118.00 1354.72,1118.00 1357.18,1118.00" fill="none" stroke="#218866" stroke-width="1"/>
+<text x="30" y="1180" font-size="12" fill="#60718a" text-anchor="start">紫：上传与 I/O    蓝：TAD 主机区间    绿：CUDA / 后处理    橙：OCR    灰：轮询；窄条最小显示 1.1px，精确值见原始数据。</text>
+</g></svg>

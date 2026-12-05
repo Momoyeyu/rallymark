@@ -1,0 +1,274 @@
+{
+  "metadata": {
+    "method": "broadcast scoreboard visibility + RapidOCR digits + fixed timing",
+    "rapidocr_version": "1.4.4",
+    "frames": 924,
+    "onnx_intra_threads": 4,
+    "onnx_inter_threads": 1,
+    "sample_fps": 2.0,
+    "crop_xywh": [
+      85,
+      915,
+      540,
+      120
+    ],
+    "visibility_fraction": 0.5,
+    "ocr_confidence": 0.5,
+    "stable_samples": 3,
+    "stable_horizon_samples": 6,
+    "normal_score_lag_s": 0.75,
+    "first_appearance_lag_s": 2.0,
+    "assumed_rally_duration_s": 4.5,
+    "terminal_game_point_rule": "single high-confidence score 11 update followed by >=4 absent overlay samples in 5 s",
+    "cpu_wall_seconds": 126.935,
+    "models": {
+      "ch_PP-OCRv4_det_infer.onnx": {
+        "bytes": 4745517,
+        "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+        "onnx_constant_elements": 1171841
+      },
+      "ch_PP-OCRv4_rec_infer.onnx": {
+        "bytes": 10857958,
+        "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+        "onnx_constant_elements": 2690407
+      },
+      "ch_ppocr_mobile_v2.0_cls_infer.onnx": {
+        "bytes": 585532,
+        "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+        "onnx_constant_elements": 133777
+      }
+    },
+    "vlm_tokens": 0,
+    "gt_used_for_inference": false
+  },
+  "rallies": [
+    {
+      "start_s": 20.5,
+      "end_s": 25.0,
+      "score": 0.8145,
+      "pre_score_kuai_nina": "0:0",
+      "score_change_s": 27.0,
+      "post_score_top_bottom": [
+        0,
+        1
+      ],
+      "first_appearance": true
+    },
+    {
+      "start_s": 27.75,
+      "end_s": 32.25,
+      "score": 0.8291,
+      "pre_score_kuai_nina": "1:0",
+      "score_change_s": 33.0,
+      "post_score_top_bottom": [
+        0,
+        2
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 45.75,
+      "end_s": 50.25,
+      "score": 0.8332,
+      "pre_score_kuai_nina": "2:0",
+      "score_change_s": 51.0,
+      "post_score_top_bottom": [
+        0,
+        3
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 65.75,
+      "end_s": 70.25,
+      "score": 0.8573,
+      "pre_score_kuai_nina": "3:0",
+      "score_change_s": 71.0,
+      "post_score_top_bottom": [
+        0,
+        4
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 83.75,
+      "end_s": 88.25,
+      "score": 0.9947,
+      "pre_score_kuai_nina": "4:0",
+      "score_change_s": 89.0,
+      "post_score_top_bottom": [
+        1,
+        4
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 104.25,
+      "end_s": 108.75,
+      "score": 0.9995,
+      "pre_score_kuai_nina": "4:1",
+      "score_change_s": 109.5,
+      "post_score_top_bottom": [
+        2,
+        4
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 134.25,
+      "end_s": 138.75,
+      "score": 0.9994,
+      "pre_score_kuai_nina": "4:2",
+      "score_change_s": 139.5,
+      "post_score_top_bottom": [
+        2,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 152.25,
+      "end_s": 156.75,
+      "score": 0.9992,
+      "pre_score_kuai_nina": "5:2",
+      "score_change_s": 157.5,
+      "post_score_top_bottom": [
+        3,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 172.25,
+      "end_s": 176.75,
+      "score": 0.9996,
+      "pre_score_kuai_nina": "5:3",
+      "score_change_s": 177.5,
+      "post_score_top_bottom": [
+        4,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 196.25,
+      "end_s": 200.75,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "5:4",
+      "score_change_s": 201.5,
+      "post_score_top_bottom": [
+        5,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 225.25,
+      "end_s": 229.75,
+      "score": 0.9943,
+      "pre_score_kuai_nina": "5:5",
+      "score_change_s": 230.5,
+      "post_score_top_bottom": [
+        6,
+        5
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 249.75,
+      "end_s": 254.25,
+      "score": 0.9949,
+      "pre_score_kuai_nina": "5:6",
+      "score_change_s": 255.0,
+      "post_score_top_bottom": [
+        6,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 286.25,
+      "end_s": 290.75,
+      "score": 0.9981,
+      "pre_score_kuai_nina": "6:6",
+      "score_change_s": 291.5,
+      "post_score_top_bottom": [
+        7,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 307.75,
+      "end_s": 312.25,
+      "score": 0.9983,
+      "pre_score_kuai_nina": "6:7",
+      "score_change_s": 313.0,
+      "post_score_top_bottom": [
+        8,
+        6
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 326.75,
+      "end_s": 331.25,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "6:8",
+      "score_change_s": 332.0,
+      "post_score_top_bottom": [
+        8,
+        7
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 348.25,
+      "end_s": 352.75,
+      "score": 0.9973,
+      "pre_score_kuai_nina": "7:8",
+      "score_change_s": 353.5,
+      "post_score_top_bottom": [
+        9,
+        7
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 367.25,
+      "end_s": 371.75,
+      "score": 0.9994,
+      "pre_score_kuai_nina": "7:9",
+      "score_change_s": 372.5,
+      "post_score_top_bottom": [
+        10,
+        7
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 385.25,
+      "end_s": 389.75,
+      "score": 0.9993,
+      "pre_score_kuai_nina": "7:10",
+      "score_change_s": 390.5,
+      "post_score_top_bottom": [
+        10,
+        8
+      ],
+      "first_appearance": false
+    },
+    {
+      "start_s": 413.25,
+      "end_s": 417.75,
+      "score": 0.9969,
+      "pre_score_kuai_nina": "8:10",
+      "score_change_s": 418.5,
+      "post_score_top_bottom": [
+        10,
+        9
+      ],
+      "first_appearance": false
+    }
+  ]
+}

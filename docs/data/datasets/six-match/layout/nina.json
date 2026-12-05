@@ -1,0 +1,112 @@
+{
+  "crop_xywh": [
+    85,
+    915,
+    540,
+    120
+  ],
+  "detected_x": 85,
+  "accepted": true,
+  "warning": null,
+  "confidence": 0.9159880834160874,
+  "all_sample_median_occupancy": 0.9135054617676266,
+  "stability": {
+    "valid_samples": 7,
+    "consistent_samples": 7,
+    "total_samples": 12,
+    "x_min": 85,
+    "x_max": 86,
+    "x_mad_px": 0.0,
+    "search_boundary_hit": false
+  },
+  "samples": [
+    {
+      "time_s": 2.5,
+      "x": 142,
+      "occupancy": 0.2109235352532274
+    },
+    {
+      "time_s": 7.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 12.5,
+      "x": 85,
+      "occupancy": 0.9134061569016882
+    },
+    {
+      "time_s": 17.5,
+      "x": 86,
+      "occupancy": 0.9147964250248262
+    },
+    {
+      "time_s": 22.5,
+      "x": 85,
+      "occupancy": 0.913604766633565
+    },
+    {
+      "time_s": 27.5,
+      "x": -52,
+      "occupancy": 0.020456802383316784
+    },
+    {
+      "time_s": 32.5,
+      "x": 85,
+      "occupancy": 0.9207547169811321
+    },
+    {
+      "time_s": 37.5,
+      "x": 85,
+      "occupancy": 0.9159880834160874
+    },
+    {
+      "time_s": 42.5,
+      "x": 85,
+      "occupancy": 0.917974180734856
+    },
+    {
+      "time_s": 47.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 52.5,
+      "x": 85,
+      "occupancy": 0.0
+    },
+    {
+      "time_s": 57.5,
+      "x": 86,
+      "occupancy": 0.9243296921549154
+    }
+  ],
+  "schema_version": 1,
+  "video": "nina.mp4",
+  "method": "magenta_occupancy_horizontal_translation",
+  "parameters": {
+    "sample_count": 12,
+    "sample_horizon_s": 60.0,
+    "actual_sample_horizon_s": 60.0,
+    "magenta_relative_xyxy": [
+      415,
+      15,
+      468,
+      110
+    ],
+    "crop_x_search_inclusive": [
+      -85,
+      150
+    ],
+    "minimum_occupancy": 0.5,
+    "minimum_visible_samples": 3,
+    "minimum_consistent_samples": 4,
+    "consistency_radius_px": 26.5,
+    "baseline_crop_xywh": [
+      85,
+      915,
+      540,
+      120
+    ]
+  }
+}

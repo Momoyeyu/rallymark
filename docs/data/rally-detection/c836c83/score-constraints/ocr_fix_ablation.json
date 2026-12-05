@@ -1,0 +1,14 @@
+[
+  {
+    "video": "hayata",
+    "same_pixels_old_cap_count": 22,
+    "fixed_count": 24,
+    "above_eleven_observations": 45
+  },
+  {
+    "video": "chen",
+    "same_pixels_old_cap_count": 22,
+    "fixed_count": 24,
+    "above_eleven_observations": 19
+  }
+]
