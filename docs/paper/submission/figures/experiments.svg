@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="247pt" viewBox="0 0 504 247" role="img" aria-labelledby="title description">
+<title id="title">From development observations to held-out tests</title><desc id="description">Previously archived development metrics are shown alongside questions for independent experiments. Counts use one-to-one temporal IoU matching at 0.5.</desc>
+<rect width="504" height="247" fill="#FFFFFF"/>
+<g font-family="Times New Roman, Times, serif" fill="#202C32">
+<text x="9" y="20" text-anchor="start" font-size="16" fill="#202C32" font-weight="bold">From development observations to held-out tests</text>
+<line x1="9" y1="27" x2="495" y2="27" stroke="#202C32" stroke-width="0.7" opacity="0.65"/>
+<text x="9" y="45" text-anchor="start" font-size="11" fill="#202C32" font-weight="bold">Measured on six development clips</text>
+<text x="495" y="45" text-anchor="end" font-size="9" fill="#202C32" font-style="italic">121 references · one-to-one matches at tIoU ≥ 0.5</text>
+<text x="9" y="63" text-anchor="start" font-size="9" fill="#202C32" font-weight="bold">Condition</text>
+<text x="160" y="63" text-anchor="start" font-size="9" fill="#202C32" font-weight="bold">Unmatched predictions (FP)</text>
+<text x="333" y="63" text-anchor="start" font-size="9" fill="#202C32" font-weight="bold">Unmatched references (FN)</text>
+<text x="9" y="81" text-anchor="start" font-size="10" fill="#202C32">Protected proposals</text>
+<rect x="160" y="74" width="136" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="300" y="81" text-anchor="start" font-size="9" fill="#235A87">32</text>
+<rect x="333" y="74" width="42.5" height="7" fill="#9D4527" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="379.5" y="81" text-anchor="start" font-size="9" fill="#9D4527">10</text>
+<text x="9" y="99" text-anchor="start" font-size="10" fill="#202C32">Corrected OCR</text>
+<rect x="160" y="92" width="136" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="300" y="99" text-anchor="start" font-size="9" fill="#235A87">32</text>
+<rect x="333" y="92" width="42.5" height="7" fill="#9D4527" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="379.5" y="99" text-anchor="start" font-size="9" fill="#9D4527">10</text>
+<text x="9" y="117" text-anchor="start" font-size="10" fill="#202C32">Score rules + tuning</text>
+<rect x="160" y="110" width="34" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="198" y="117" text-anchor="start" font-size="9" fill="#235A87">8</text>
+<rect x="333" y="110" width="34" height="7" fill="#9D4527" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="371" y="117" text-anchor="start" font-size="9" fill="#9D4527">8</text>
+<text x="9" y="134" text-anchor="start" font-size="9.6" fill="#202C32" font-style="italic">The last row changes the scoring rule and its operating parameters together.</text>
+<line x1="9" y1="145" x2="495" y2="145" stroke="#202C32" stroke-width="0.65" opacity="0.35"/>
+<text x="9" y="161" text-anchor="start" font-size="11" fill="#202C32" font-weight="bold">Proposed tests on held-out broadcasts</text>
+<text x="495" y="161" text-anchor="end" font-size="9" fill="#202C32" font-style="italic">Protocol draft</text>
+<rect x="9" y="178" width="2" height="27" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="16" y="187" text-anchor="start" font-size="10" fill="#006A5D" font-weight="bold">Feasibility</text>
+<text x="16" y="201" text-anchor="start" font-size="9" fill="#202C32">Can an indexed rally be reached and played?</text>
+<rect x="257" y="178" width="2" height="27" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="264" y="187" text-anchor="start" font-size="10" fill="#006A5D" font-weight="bold">Overall performance</text>
+<text x="264" y="201" text-anchor="start" font-size="9" fill="#202C32">Measure interval F1, coverage and extra markers.</text>
+<rect x="9" y="215" width="2" height="27" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="16" y="224" text-anchor="start" font-size="10" fill="#006A5D" font-weight="bold">Ablation</text>
+<text x="16" y="238" text-anchor="start" font-size="9" fill="#202C32">Toggle one rule with the same input proposals.</text>
+<rect x="257" y="215" width="2" height="27" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="264" y="224" text-anchor="start" font-size="10" fill="#006A5D" font-weight="bold">Robustness</text>
+<text x="264" y="238" text-anchor="start" font-size="9" fill="#202C32">Stratify by layout, OCR gaps and game changes.</text>
+</g>
+</svg>

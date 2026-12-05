@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="224pt" viewBox="0 0 504 224" role="img" aria-labelledby="title description">
+<title id="title">Neighborhood suppression and candidate protection</title><desc id="description">On six development clips with identical OCR and the top 200 motion proposals, increasing suppression from two to seven seconds reduces unmatched predictions but removes all overlap with three annotated rallies. Protecting the highest-ranked candidates restores overlap.</desc>
+<rect width="504" height="224" fill="#FFFFFF"/>
+<g font-family="Times New Roman, Times, serif" fill="#202C32">
+<text x="9" y="20" text-anchor="start" font-size="16" fill="#202C32" font-weight="bold">Neighborhood suppression and candidate protection</text>
+<line x1="9" y1="27" x2="495" y2="27" stroke="#202C32" stroke-width="0.7" opacity="0.65"/>
+<text x="9" y="44" text-anchor="start" font-size="9.7" fill="#202C32">Six development clips · 121 annotated rallies · same top 200 TAD proposals and calibrated OCR</text>
+<line x1="9" y1="53" x2="495" y2="53" stroke="#202C32" stroke-width="0.55" opacity="0.3"/>
+<text x="9" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Setting</text>
+<text x="109" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Radius</text>
+<text x="151" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Protect</text>
+<text x="195" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Min. length</text>
+<text x="255" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">FP at tIoU 0.3</text>
+<text x="391" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Zero-overlap rallies</text>
+<text x="9" y="89" text-anchor="start" font-size="10" fill="#202C32">Baseline</text>
+<text x="119" y="89" text-anchor="middle" font-size="9.7" fill="#202C32">2 s</text>
+<text x="162" y="89" text-anchor="middle" font-size="9.7" fill="#202C32">0</text>
+<text x="214" y="89" text-anchor="middle" font-size="9.7" fill="#202C32">0 s</text>
+<rect x="255" y="82" width="101.75" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="360.75" y="89" text-anchor="start" font-size="9.6" fill="#235A87">37</text>
+<text x="396" y="89" text-anchor="start" font-size="9.6" fill="#9D4527">0</text>
+<text x="9" y="109" text-anchor="start" font-size="10" fill="#202C32">Widen radius</text>
+<text x="119" y="109" text-anchor="middle" font-size="9.7" fill="#202C32">7 s</text>
+<text x="162" y="109" text-anchor="middle" font-size="9.7" fill="#202C32">0</text>
+<text x="214" y="109" text-anchor="middle" font-size="9.7" fill="#202C32">0 s</text>
+<rect x="255" y="102" width="22" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="281" y="109" text-anchor="start" font-size="9.6" fill="#235A87">8</text>
+<circle cx="397" cy="106" r="2.7" fill="#9D4527"/>
+<circle cx="406" cy="106" r="2.7" fill="#9D4527"/>
+<circle cx="415" cy="106" r="2.7" fill="#9D4527"/>
+<text x="425" y="109" text-anchor="start" font-size="9.6" fill="#9D4527">3</text>
+<text x="9" y="129" text-anchor="start" font-size="10" fill="#202C32">Protect top 100</text>
+<text x="119" y="129" text-anchor="middle" font-size="9.7" fill="#202C32">7 s</text>
+<text x="162" y="129" text-anchor="middle" font-size="9.7" fill="#202C32">100</text>
+<text x="214" y="129" text-anchor="middle" font-size="9.7" fill="#202C32">0 s</text>
+<rect x="255" y="122" width="85.25" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="344.25" y="129" text-anchor="start" font-size="9.6" fill="#235A87">31</text>
+<text x="396" y="129" text-anchor="start" font-size="9.6" fill="#9D4527">0</text>
+<text x="9" y="149" text-anchor="start" font-size="10" fill="#202C32">Filter short TAD</text>
+<text x="119" y="149" text-anchor="middle" font-size="9.7" fill="#202C32">7 s</text>
+<text x="162" y="149" text-anchor="middle" font-size="9.7" fill="#202C32">100</text>
+<text x="214" y="149" text-anchor="middle" font-size="9.7" fill="#202C32">0.5 s</text>
+<rect x="255" y="142" width="63.25" height="7" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
+<text x="322.25" y="149" text-anchor="start" font-size="9.6" fill="#235A87">23</text>
+<text x="396" y="149" text-anchor="start" font-size="9.6" fill="#9D4527">0</text>
+<line x1="9" y1="159" x2="495" y2="159" stroke="#202C32" stroke-width="0.6" opacity="0.4"/>
+<text x="9" y="176" text-anchor="start" font-size="10" fill="#235A87" font-weight="bold">FP</text>
+<text x="96" y="176" text-anchor="start" font-size="9.8" fill="#202C32">Predictions left unmatched by one-to-one pairing at tIoU ≥ 0.3.</text>
+<text x="9" y="191" text-anchor="start" font-size="10" fill="#9D4527" font-weight="bold">Zero-overlap</text>
+<text x="96" y="191" text-anchor="start" font-size="9.8" fill="#202C32">Reference rallies sharing no positive-duration overlap with any output.</text>
+<text x="9" y="213" text-anchor="start" font-size="9" fill="#202C32" font-style="italic">Each row changes one setting from the row above. Radius and minimum duration apply to isolated TAD groups.</text>
+</g>
+</svg>

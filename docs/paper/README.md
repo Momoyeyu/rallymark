@@ -1,5 +1,7 @@
 # RallyMark technical report
 
+The [conference submission outline (中文)](submission/README.md) covers target venues, related work, draft figures and the proposed evaluation.
+
 [Read the paper](RallyMark.pdf) · [LaTeX source](RallyMark.tex) · [References](references.bib) · [Experimental evidence](../data/README.md)
 
 The manuscript uses Elsevier’s `elsarticle` class with the `final,5p,twocolumn` options and numerical references. The project byline identifies this repository edition. A submission will need the named authors, affiliations and declarations required by the selected venue. [Elsevier class distribution](https://ctan.org/pkg/elsarticle)
