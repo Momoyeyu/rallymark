@@ -1,61 +1,56 @@
-# RallyMark
+<h1 align="center">RallyMark</h1>
+<p align="center"><strong>Rally-by-rally navigation for table tennis broadcasts</strong></p>
+<p align="center">
+  <a href="#run-the-demo">Run the demo</a> &nbsp;·&nbsp;
+  <a href="docs/how-it-works.md">Illustrated method · 算法图解</a> &nbsp;·&nbsp;
+  <a href="docs/paper/RallyMark.pdf">Technical report (PDF)</a> &nbsp;·&nbsp;
+  <a href="docs/data/README.md">Evaluation data</a> &nbsp;·&nbsp;
+  <a href="https://www.modelscope.ai/models/momoyeyu/rallymark">Model weights</a>
+</p>
 
-RallyMark identifies rallies in table-tennis match videos and lets viewers jump between them while playing the original video. The mobile-first interface supports guests and optional accounts.
+RallyMark is a research demo that turns a table tennis broadcast into a rally index on the original video clock. Its player seeks to the previous or next rally in one tap, can skip the gaps automatically, and lets the viewer scrub back to a missed exchange.
 
-The [RallyMark ModelScope release](https://www.modelscope.ai/models/momoyeyu/rallymark) provides the weights used by GPU deployments. The inference pipeline builds on [yubodata's FTT dual-adapter TAD and scoreboard OCR release](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw). The [Apache License 2.0](LICENSE), [third-party notices](THIRD_PARTY_NOTICES.md), and [algorithm provenance](services/algorithm/vendor/PROVENANCE.md) describe attribution, modifications and component licenses.
+![RallyMark playing rally 3 of 15 at 00:37, with a 2–0 pre-rally score and a timeline of detected intervals](docs/assets/demo/rally-player.webp)
 
-## First release
+*Kuai Man vs Nina Mittelham. The selected rally begins at 35.50 s and ends at 40.75 s. The frame shows the exchange at 37.18 s. The source is the WTT Champions Frankfurt 2026 broadcast.*
 
-Upload an MP4/MOV video using H.264 or HEVC, up to 2 GB and 60 minutes using the default configuration. Local format and size checks run before transfer. The business service handles any required media preparation before analysis. Previous and next buttons seek and play in one action. Automatic skipping is enabled by default, pauses after the final rally, and turns off when the viewer manually scrubs. Guests can keep up to five videos while their session is active. Signing in saves the current guest session's accessible videos to the account for cross-device review.
+## From broadcast to rally index
 
-TAD is the primary detector. Scoreboard OCR assists boundaries where the supported broadcast layout is recognized; other layouts receive a TAD-only result with a warning. Algorithm parameters live in deployment YAML, not user-facing controls. Experimental tuning continues in the independent FTT demo repository.
+![RallyMark pipeline showing temporal action windows and scoreboard readings on a shared video clock](docs/assets/how-it-works/pipeline.svg)
 
-See [media ingestion](handbook/media-ingestion.md) for supported formats, conversion and recovery.
+The FTT detector proposes where play takes place. A scoreboard update helps locate its end. When the games-won counter advances and the point score restarts, RallyMark looks for a break between action proposals to place the game boundary. Inside each game, the points between two reliable scoreboard readings constrain how many separate rallies could have occurred. Isolated action proposals can still recover play while the scoreboard is hidden. [Illustrated walkthrough](docs/how-it-works.md) · [Released detector and training provenance](services/algorithm/vendor/PROVENANCE.md#released-detector)
 
-Production analyzes compatible original video bytes without experimental frame-rate,
-resolution or bitrate compression. The deployed original-input preset uses Top-195,
-a nine-second neighborhood, protected Top-100 and a 5.25-second OCR lookback.
-Necessary MOV/HEVC compatibility preparation follows the media-ingestion policy.
+## Experimental results
 
-## Development
+| Question | Evaluation material | Observed result |
+| --- | --- | --- |
+| Do score constraints improve rally localization? | Six development clips, 121 manually marked rallies, one-to-one interval matching at IoU ≥ 0.5 | The protected-candidate baseline gave 111 TP / 32 FP / 10 FN. With score constraints and parameter selection, this became **113 / 8 / 8**, or **0.9339 micro-F1**. |
+| Can the method separate consecutive games? | Three full broadcasts, 15 games, 12 manually checked changeover windows | **12/12** boundaries fell within their windows. All **15/15** terminal scores agreed with the reference, including seven recovered by scoring rules. |
 
-~~~sh
+The clips and full broadcasts above informed method development. The separate 38-match catalog documents material available for further evaluation, including which matches have point-level annotations. [Interval evaluation](docs/001-rally-detection.md) · [Full-match evaluation](docs/002-multi-game.md) · [Broadcast catalog](docs/data/datasets/wtt-full-matches/README.md)
+
+## Run the demo
+
+From the repository root, with Python 3, Make, Docker and Compose 2.24.4 or later:
+
+```sh
 make setup
 make dev
-make check
-make test
-~~~
+```
 
-The development Compose stack uses a fake algorithm runner. It requires Docker Compose 2.24.4 or newer. Run `make help` for commands. Choose the SSH deployment target in `.runtime/target.env` and the target's GPU and paths in its `.runtime/deploy.env`. Use `make deploy VERSION=<commit-sha>` to build and deploy on that host. A GPU deployment verifies local weights and fetches missing files from the pinned ModelScope release. Run `make weights` to prepare them ahead of time. Follow [operations](handbook/operations.md) for setup, migration, cleanup, backup and rollback.
+Open the application at [localhost:8080/app](http://localhost:8080/app). The development stack uses a simulated worker to exercise upload, job tracking and playback. For model predictions, use the GPU deployment with the published weights. The default upload limits are 2 GB and 60 minutes. [GPU setup and deployment](handbook/operations.md#bootstrap) · [Supported media](handbook/media-ingestion.md)
 
-For playback with existing original videos and analysis JSON, use [local review](apps/web/LOCAL_REVIEW.md). Only the web application runs; no API or GPU is required. [Offline evaluation](scripts/experiments/README.md) documents reproducible parameter searches.
+To review existing predictions on a laptop, pair a source video with its analysis JSON in the web-only player. The deployed `/preview` route serves six example matches when the preview media have been exported. [Local playback](apps/web/LOCAL_REVIEW.md) · [Preview export](handbook/operations.md#gpu-maintenance-and-static-preview)
 
-The [technical reports and experimental data](docs/README.md) document rally detection, full-match segmentation, throughput, media handling and playback.
+## Research artifacts
 
-## Structure
-
-| Directory | Responsibility |
+| Resource | Contents |
 | --- | --- |
-| apps/web | React, TypeScript and mobile playback |
-| services/api | FastAPI sessions, uploads, tasks and media |
-| services/algorithm | Internal FastAPI job API, GPU worker and algorithm adapter |
-| contracts | API schema and generated client types |
-| deploy | Docker images, Compose and configuration |
-| scripts | Shared development and operator commands |
+| [Technical report](docs/paper/RallyMark.pdf) · [LaTeX source](docs/paper/) | Method, evaluation protocols, results and limitations |
+| [Experiments](docs/README.md) · [Evidence index](docs/data/README.md) | Detection and score ablations, inference latency, input encoding and playback measurements |
+| [Evaluation tools](scripts/experiments/README.md) | Replay frozen predictions, search postprocessing parameters and export review metadata |
+| [Architecture](handbook/architecture.md) · [Operations](handbook/operations.md) | React player, FastAPI business service and independently deployable GPU inference worker |
 
-See [architecture](handbook/architecture.md) for service and persistence boundaries. [AGENTS.md](AGENTS.md) summarizes repository conventions. GitHub is the public source repository. Internal development and CI use GitLab.
+## Attribution
 
-## Product routes
-
-- `/` — product homepage
-- `/app` — upload, analysis, video history and optional account settings
-- `/preview` — six read-only matches, independent of algorithm availability
-- `/admin` — authenticated video, storage and user management; no public navigation entry
-
-All routes use the same web service and port. Export preview pairs with
-`make preview-export`, then deploy the application normally. The initial management
-account is `admin` / `admin`; user changes and session revocation are available in
-the panel. See [administration](handbook/administration.md) and
-[storage operations](handbook/operations.md#video-storage-on-a-data-disk).
-
-Deployment GPU selection: `make gpu-config GPU_DEVICE=<list> GPU_COUNT=<count>`, then `make config-apply` or deploy. See [GPU startup configuration](handbook/operations.md#selecting-gpus-at-deployment).
+RallyMark builds on yubodata’s FTT dual-adapter detector and scoreboard OCR release. The application adds scoreboard-based game segmentation, score-constrained rally fusion and an interactive review system. Source revisions, checkpoint fingerprints and third-party terms are documented alongside the code. [FTT release](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw) · [Provenance](services/algorithm/vendor/PROVENANCE.md) · [Apache 2.0](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

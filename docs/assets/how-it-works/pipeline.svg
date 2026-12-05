@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Rally indexing from broadcast video</title>
+<desc id="desc">A motion detector on overlapping video windows and a scoreboard reader run on the original video. The fusion stage separates games when supported and returns scored rally intervals for playback.</desc>
+<rect x="0.00" y="0.00" width="900.00" height="420.00" fill="#fffefa"/>
+<text x="30.00" y="44.00" fill="#102e3a" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start">Rally indexing from broadcast video</text>
+<text x="31.00" y="73.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Motion proposes an interval. A scoring event supplies a second estimate of its end.</text>
+<line x1="30.00" y1="91.00" x2="870.00" y2="91.00" stroke="#adb9b8" stroke-width="1"/>
+<text x="30.00" y="123.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">Video input</text>
+<text x="282.00" y="123.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">Action localization</text>
+<text x="650.00" y="123.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">Game-aware fusion</text>
+<rect x="30.00" y="154.00" width="166.00" height="102.00" fill="#183f48"/>
+<path d="M54 227 L112 167 L174 178 L123 243Z" fill="#4c8991" stroke="#e2ede8" stroke-width="1.6"/>
+<line x1="84.00" y1="196.00" x2="148.00" y2="210.00" stroke="#f0f8f4" stroke-width="2"/>
+<line x1="84.00" y1="190.00" x2="148.00" y2="204.00" stroke="#d1e2db" stroke-width="1.5"/>
+<line x1="84.00" y1="190.00" x2="84.00" y2="196.00" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="92.00" y1="191.75" x2="92.00" y2="197.75" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="100.00" y1="193.50" x2="100.00" y2="199.50" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="108.00" y1="195.25" x2="108.00" y2="201.25" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="116.00" y1="197.00" x2="116.00" y2="203.00" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="124.00" y1="198.75" x2="124.00" y2="204.75" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="132.00" y1="200.50" x2="132.00" y2="206.50" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="140.00" y1="202.25" x2="140.00" y2="208.25" stroke="#d1e2db" stroke-width="0.9"/>
+<line x1="148.00" y1="204.00" x2="148.00" y2="210.00" stroke="#d1e2db" stroke-width="0.9"/>
+<path d="M68 209 Q96 175 131 194 T165 178" fill="none" stroke="#ffe5a4" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="132.00" cy="194.00" r="3.20" fill="#ffe5a4"/>
+<rect x="37.00" y="234.00" width="41.00" height="14.00" fill="#e2ede8"/>
+<rect x="63.00" y="234.00" width="6.00" height="14.00" fill="#9c6592"/>
+<line x1="37.00" y1="241.00" x2="78.00" y2="241.00" stroke="#416268" stroke-width="1.2"/>
+<text x="30.00" y="289.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Original video clock</text>
+<rect x="283.00" y="148.00" width="57.00" height="6.00" fill="#1e5d87"/>
+<rect x="311.00" y="159.00" width="57.00" height="6.00" fill="#1e5d87"/>
+<rect x="339.00" y="170.00" width="57.00" height="6.00" fill="#1e5d87"/>
+<rect x="367.00" y="181.00" width="57.00" height="6.00" fill="#1e5d87"/>
+<text x="444.00" y="156.00" fill="#1e5d87" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">768 frames</text>
+<text x="444.00" y="181.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">384-frame stride</text>
+<text x="282.00" y="217.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Global NMS → ranked rally proposals</text>
+<line x1="279.00" y1="241.00" x2="575.00" y2="241.00" stroke="#d1d9d5" stroke-width="1"/>
+<text x="282.00" y="272.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">Scoreboard OCR</text>
+<rect x="282.00" y="289.00" width="44.00" height="15.00" fill="#294653"/>
+<rect x="327.00" y="289.00" width="11.00" height="15.00" fill="#986a91"/>
+<rect x="339.00" y="289.00" width="15.00" height="15.00" fill="#294653"/>
+<line x1="288.00" y1="296.00" x2="315.00" y2="296.00" stroke="#e7eeeb" stroke-width="1"/>
+<rect x="282.00" y="306.00" width="44.00" height="15.00" fill="#294653"/>
+<rect x="327.00" y="306.00" width="11.00" height="15.00" fill="#986a91"/>
+<rect x="339.00" y="306.00" width="15.00" height="15.00" fill="#294653"/>
+<line x1="288.00" y1="313.00" x2="315.00" y2="313.00" stroke="#e7eeeb" stroke-width="1"/>
+<text x="370.00" y="303.00" fill="#984923" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start">2 samples / second</text>
+<text x="282.00" y="351.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Digit cells → point and game counts</text>
+<path d="M199 202 H227 V172 H265" fill="none" stroke="#1e5d87" stroke-width="1.8"/>
+<path d="M259 168 L265 172 L259 176" fill="none" stroke="#1e5d87" stroke-width="1.8"/>
+<path d="M227 202 V304 H265" fill="none" stroke="#984923" stroke-width="1.8"/>
+<path d="M259 300 L265 304 L259 308" fill="none" stroke="#984923" stroke-width="1.8"/>
+<path d="M579 170 H603 V210 H636" fill="none" stroke="#1e5d87" stroke-width="1.8"/>
+<path d="M630 206 L636 210 L630 214" fill="none" stroke="#1e5d87" stroke-width="1.8"/>
+<path d="M579 305 H603 V227 H636" fill="none" stroke="#984923" stroke-width="1.8"/>
+<path d="M630 223 L636 227 L630 231" fill="none" stroke="#984923" stroke-width="1.8"/>
+<text x="650.00" y="164.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Games</text>
+<rect x="651.00" y="180.00" width="71.00" height="7.00" fill="#146c65"/>
+<rect x="727.00" y="180.00" width="132.00" height="7.00" fill="#9abdb3"/>
+<line x1="724.00" y1="175.00" x2="724.00" y2="198.00" stroke="#102e3a" stroke-width="1.6"/>
+<text x="650.00" y="225.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Rally intervals</text>
+<line x1="650.00" y1="249.00" x2="859.00" y2="249.00" stroke="#b6c8c2" stroke-width="1"/>
+<rect x="654.00" y="240.00" width="13.00" height="14.00" fill="#146c65"/>
+<rect x="678.00" y="240.00" width="8.00" height="14.00" fill="#146c65"/>
+<rect x="698.00" y="240.00" width="11.00" height="14.00" fill="#146c65"/>
+<rect x="736.00" y="240.00" width="14.00" height="14.00" fill="#146c65"/>
+<rect x="771.00" y="240.00" width="8.00" height="14.00" fill="#146c65"/>
+<rect x="791.00" y="240.00" width="14.00" height="14.00" fill="#146c65"/>
+<rect x="825.00" y="240.00" width="9.00" height="14.00" fill="#146c65"/>
+<rect x="846.00" y="240.00" width="10.00" height="14.00" fill="#146c65"/>
+<text x="650.00" y="289.00" fill="#146c65" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="start">Seek to a rally</text>
+<text x="650.00" y="316.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Retain the source timeline</text>
+<line x1="30.00" y1="380.00" x2="870.00" y2="380.00" stroke="#adb9b8" stroke-width="1"/>
+<text x="31.00" y="405.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">When game transitions cannot be confirmed, the same interval fusion runs on the whole timeline.</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="448" viewBox="0 0 900 448" role="img" aria-labelledby="title desc">
+<title id="title">From action spans to adjacent rally markers</title>
+<desc id="desc">Aligned excerpt 200–234 seconds. Raw action proposals merge with OCR windows. The game cut at 220.50 s separates the last point of game 1 from the first point of game 2.</desc>
+<rect x="0.00" y="0.00" width="900.00" height="448.00" fill="#fffefa"/>
+<text x="30.00" y="44.00" fill="#102e3a" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" text-anchor="start">Locating rallies on either side of a game change</text>
+<text x="31.00" y="73.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Game 1 → Game 2  ·  34-second excerpt  ·  all rows share the original video clock</text>
+<line x1="169.00" y1="138.00" x2="169.00" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="169.00" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">200</text>
+<line x1="210.12" y1="138.00" x2="210.12" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="251.24" y1="138.00" x2="251.24" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="251.24" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">204</text>
+<line x1="292.35" y1="138.00" x2="292.35" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="333.47" y1="138.00" x2="333.47" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="333.47" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">208</text>
+<line x1="374.59" y1="138.00" x2="374.59" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="415.71" y1="138.00" x2="415.71" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="415.71" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">212</text>
+<line x1="456.82" y1="138.00" x2="456.82" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="497.94" y1="138.00" x2="497.94" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="497.94" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">216</text>
+<line x1="539.06" y1="138.00" x2="539.06" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="580.18" y1="138.00" x2="580.18" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="580.18" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">220</text>
+<line x1="621.29" y1="138.00" x2="621.29" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="662.41" y1="138.00" x2="662.41" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="662.41" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">224</text>
+<line x1="703.53" y1="138.00" x2="703.53" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="744.65" y1="138.00" x2="744.65" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="744.65" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">228</text>
+<line x1="785.76" y1="138.00" x2="785.76" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<line x1="826.88" y1="138.00" x2="826.88" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<text x="826.88" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle">232</text>
+<line x1="868.00" y1="138.00" x2="868.00" y2="347.00" stroke="#e1e5e1" stroke-width="1"/>
+<rect x="169.00" y="98.00" width="421.46" height="27.00" fill="#e0efea"/>
+<text x="379.73" y="117.00" fill="#146c65" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Game 1</text>
+<rect x="590.46" y="98.00" width="277.54" height="27.00" fill="#f0f2ee"/>
+<text x="729.23" y="117.00" fill="#146c65" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">Game 2</text>
+<text x="31.00" y="172.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Action spans</text>
+<text x="31.00" y="194.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">TAD proposals</text>
+<text x="31.00" y="231.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Score updates</text>
+<text x="31.00" y="253.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">OCR reads</text>
+<text x="31.00" y="281.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">OCR windows</text>
+<text x="31.00" y="303.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Point timing</text>
+<text x="31.00" y="333.00" fill="#102e3a" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">Rally markers</text>
+<text x="31.00" y="355.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" text-anchor="start">Fused output</text>
+<rect x="243.63" y="149.00" width="67.23" height="5.00" fill="#1e5d87"/>
+<rect x="243.63" y="157.00" width="69.69" height="5.00" fill="#1e5d87"/>
+<rect x="282.38" y="165.00" width="28.89" height="5.00" fill="#1e5d87"/>
+<rect x="453.99" y="149.00" width="24.22" height="5.00" fill="#1e5d87"/>
+<rect x="458.06" y="157.00" width="61.27" height="5.00" fill="#1e5d87"/>
+<rect x="478.20" y="149.00" width="15.15" height="5.00" fill="#1e5d87"/>
+<rect x="478.20" y="165.00" width="43.17" height="5.00" fill="#1e5d87"/>
+<rect x="634.14" y="149.00" width="30.32" height="5.00" fill="#1e5d87"/>
+<rect x="636.51" y="157.00" width="91.69" height="5.00" fill="#1e5d87"/>
+<rect x="675.67" y="149.00" width="53.14" height="5.00" fill="#1e5d87"/>
+<rect x="698.23" y="165.00" width="29.77" height="5.00" fill="#1e5d87"/>
+<circle cx="374.59" cy="227.00" r="4.50" fill="#984923"/>
+<text x="366.59" y="232.00" fill="#984923" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end">10–3</text>
+<circle cx="569.90" cy="227.00" r="4.50" fill="#984923"/>
+<text x="561.90" y="232.00" fill="#984923" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end">11–3</text>
+<circle cx="775.49" cy="227.00" r="4.50" fill="#984923"/>
+<text x="767.49" y="232.00" fill="#984923" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="end">0–1</text>
+<rect x="251.24" y="267.00" width="107.93" height="10.00" fill="#f6e7d9" stroke="#984923"/>
+<rect x="446.54" y="267.00" width="107.93" height="10.00" fill="#f6e7d9" stroke="#984923"/>
+<rect x="626.43" y="267.00" width="107.93" height="10.00" fill="#f6e7d9" stroke="#984923"/>
+<rect x="243.63" y="318.00" width="115.54" height="16.00" fill="#146c65"/>
+<rect x="446.54" y="318.00" width="107.93" height="16.00" fill="#146c65"/>
+<rect x="626.43" y="318.00" width="107.93" height="16.00" fill="#146c65"/>
+<line x1="590.46" y1="126.00" x2="590.46" y2="348.00" stroke="#146c65" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="597.46" y="145.00" fill="#146c65" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="start">Cut 220.50 s</text>
+<line x1="169.00" y1="347.00" x2="868.00" y2="347.00" stroke="#adb9b8" stroke-width="1"/>
+<text x="869.00" y="371.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="end">s</text>
+<line x1="31.00" y1="395.00" x2="869.00" y2="395.00" stroke="#adb9b8" stroke-width="1"/>
+<text x="32.00" y="425.00" fill="#465965" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">Game 1 ends at 219.5 s on the scoreboard. The next point first appears at 229.5 s.</text>
+</svg>

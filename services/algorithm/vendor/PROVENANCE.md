@@ -1,5 +1,22 @@
 # FTT source snapshot
 
+## Released detector
+
+RallyMark loads yubodata’s FTT dual-adapter checkpoint from ModelScope revision
+`6dec70ce6e949b0762b22385e62ddc491a02d3f2`. Its SHA-256 is
+`19f8fe270cd3cf3da7127db415298316b38338dfae55aa9bdf23f82d5b7d2f40`.
+The inference entry point checks the checkpoint format, dataset identifier,
+seed 42 and zero-based epoch index 34. [Published asset hashes](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw/resolve/6dec70ce6e949b0762b22385e62ddc491a02d3f2/SHA256_MANIFEST.json) · [Checkpoint loader](ftt/code/scripts/infer_ftt_single_video_20261110.py)
+
+The release describes a 343-segment FTT split with 224 training segments,
+56 validation segments and 63 reserved for testing. The authors report
+freezing the VideoMAEv2-G and V-JEPA2.1 backbones and training internal
+adapters, fusion and hierarchical detection and relation layers. They report
+35 epochs on four A100 GPUs and approximately 1,484 seconds per epoch.
+RallyMark uses the released weights for inference. [Upstream model card](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw/resolve/6dec70ce6e949b0762b22385e62ddc491a02d3f2/README.md) · [Upstream training report](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw/resolve/6dec70ce6e949b0762b22385e62ddc491a02d3f2/FTT_training_report.md)
+
+## RallyMark integration
+
 Source repository https://github.com/Momoyeyu/ftt-demo at commit c836c83bbbfa0327a25f6cb6077cafa83bb69f10 (score-constrained postprocessing, OCR, layout calibration and configuration); unchanged backbone/inference snapshot 540cc9fb903698d57658dbd7bd98a758ede577e0.
 
 Includes inference modules, matching configs/class maps, scoreboard OCR and postprocessing,
