@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="262pt" viewBox="0 0 504 262" role="img" aria-labelledby="title desc">
+<title id="title">Deletion budget and ranking losses under a persistent one-point lag</title>
+<desc id="desc">The full logistic model removes 149 intervals, losing six matches, the minimum possible for its chosen budgets. A TAD ranker given the same budgets loses eight. The original rule removes 203 intervals, losing 55.</desc>
+<rect width="504" height="262" fill="#FFFFFF"/>
+<g font-family="Times New Roman, Times, serif">
+<text x="8" y="19" fill="#212F36" text-anchor="start" font-size="14" font-weight="bold">How much can re-ranking recover at a fixed deletion budget?</text>
+<text x="8" y="34" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">One-point lag through clip end. Counts sum over 76 paired interventions on six development clips.</text>
+<rect x="8" y="41" width="488.00" height="0.8" fill="#212F36" fill-opacity="0.5"/>
+<text x="8" y="58" fill="#212F36" text-anchor="start" font-size="10.8" font-weight="bold">Selector</text>
+<text x="138" y="58" fill="#212F36" text-anchor="start" font-size="10.8" font-weight="bold">Removed</text>
+<text x="200" y="58" fill="#212F36" text-anchor="start" font-size="10.8" font-weight="bold">Lost matches</text>
+<text x="345" y="58" fill="#212F36" text-anchor="start" font-size="10.8" font-weight="bold">Reduction in FP@0.3</text>
+<text x="8" y="74" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">Original rule</text>
+<text x="166" y="74" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">203</text>
+<rect x="200" y="68" width="95.50" height="6" fill="#9D462B" fill-opacity="1"/>
+<rect x="295.5" y="68" width="9.55" height="6" fill="#255B88" fill-opacity="1"/>
+<text x="309.05" y="74" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">55</text>
+<rect x="345" y="68" width="119.19" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="468.19" y="74" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">137</text>
+<text x="8" y="92" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">Four-link check</text>
+<text x="166" y="92" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">156</text>
+<rect x="200" y="86" width="40.11" height="6" fill="#9D462B" fill-opacity="1"/>
+<rect x="240.11" y="86" width="24.83" height="6" fill="#255B88" fill-opacity="1"/>
+<text x="268.94" y="92" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">34</text>
+<rect x="345" y="86" width="97.44" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="446.44" y="92" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">112</text>
+<text x="8" y="110" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">Full LR, four-link budget</text>
+<text x="166" y="110" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">156</text>
+<rect x="200" y="104" width="40.11" height="6" fill="#9D462B" fill-opacity="1"/>
+<rect x="240.11" y="104" width="1.91" height="6" fill="#255B88" fill-opacity="1"/>
+<text x="246.01999999999998" y="110" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">22</text>
+<rect x="345" y="104" width="108.75" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="457.75" y="110" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">125</text>
+<rect x="8" y="117" width="488.00" height="0.6" fill="#212F36" fill-opacity="0.3"/>
+<text x="8" y="128" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">TAD below 0.10</text>
+<text x="166" y="128" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">164</text>
+<rect x="200" y="122" width="26.74" height="6" fill="#9D462B" fill-opacity="1"/>
+<text x="230.74" y="128" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">14</text>
+<rect x="345" y="122" width="124.41" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="473.40999999999997" y="128" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">143</text>
+<text x="8" y="146" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">Full LR below 0.50</text>
+<text x="166" y="146" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">175</text>
+<rect x="200" y="140" width="43.93" height="6" fill="#9D462B" fill-opacity="1"/>
+<text x="247.93" y="146" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">23</text>
+<rect x="345" y="140" width="125.28" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="474.28" y="146" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">144</text>
+<rect x="8" y="153" width="488.00" height="0.6" fill="#212F36" fill-opacity="0.3"/>
+<text x="8" y="164" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">Motion LR, adaptive</text>
+<text x="166" y="164" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">136</text>
+<rect x="200" y="158" width="3.82" height="6" fill="#9D462B" fill-opacity="1"/>
+<text x="207.82" y="164" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">2</text>
+<rect x="345" y="158" width="112.23" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="461.23" y="164" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">129</text>
+<rect x="8" y="171" width="488.00" height="0.6" fill="#212F36" fill-opacity="0.3"/>
+<text x="8" y="182" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="normal">TAD, full LR budget</text>
+<text x="166" y="182" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">149</text>
+<rect x="200" y="176" width="11.46" height="6" fill="#9D462B" fill-opacity="1"/>
+<rect x="211.46" y="176" width="3.82" height="6" fill="#255B88" fill-opacity="1"/>
+<text x="219.28" y="182" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">8</text>
+<rect x="345" y="176" width="119.19" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="468.19" y="182" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">137</text>
+<text x="8" y="200" fill="#212F36" text-anchor="start" font-size="9.6" font-weight="bold">Full LR, adaptive</text>
+<text x="166" y="200" fill="#212F36" text-anchor="end" font-size="9.4" font-weight="normal">149</text>
+<rect x="200" y="194" width="11.46" height="6" fill="#9D462B" fill-opacity="1"/>
+<text x="215.46" y="200" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">6</text>
+<rect x="345" y="194" width="119.19" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="468.19" y="200" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">137</text>
+<rect x="8" y="209" width="488.00" height="0.8" fill="#212F36" fill-opacity="0.5"/>
+<rect x="8" y="218" width="11.00" height="6" fill="#9D462B" fill-opacity="1"/>
+<text x="23" y="224" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">Minimum loss for this budget</text>
+<rect x="169" y="218" width="11.00" height="6" fill="#255B88" fill-opacity="1"/>
+<text x="184" y="224" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">Additional loss from ranking</text>
+<rect x="333" y="218" width="11.00" height="6" fill="#00675C" fill-opacity="1"/>
+<text x="349" y="224" fill="#212F36" text-anchor="start" font-size="9.4" font-weight="normal">Unmatched predictions removed</text>
+<text x="8" y="245" fill="#212F36" text-anchor="start" font-size="9.7" font-weight="normal">Loss uses one-to-one matching at 50% reference coverage. The two panels use different scales.</text>
+</g></svg>

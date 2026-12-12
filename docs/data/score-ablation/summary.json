@@ -1,0 +1,929 @@
+{
+  "settings": {
+    "original_off": {
+      "top_k": 200,
+      "nearby_seconds": 9,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 1,
+      "score_confidence": 0.8,
+      "edge_window_s": 60,
+      "score_filter": false,
+      "lookback_s": 4.5
+    },
+    "original_on": {
+      "top_k": 200,
+      "nearby_seconds": 9,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 1,
+      "score_confidence": 0.8,
+      "edge_window_s": 60,
+      "score_filter": true,
+      "lookback_s": 4.5
+    },
+    "no_edges": {
+      "top_k": 200,
+      "nearby_seconds": 9,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 1,
+      "score_confidence": 0.8,
+      "edge_window_s": 0,
+      "score_filter": true,
+      "lookback_s": 4.5
+    },
+    "no_absorption": {
+      "top_k": 200,
+      "nearby_seconds": 9,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 0,
+      "score_confidence": 0.8,
+      "edge_window_s": 60,
+      "score_filter": true,
+      "lookback_s": 4.5
+    },
+    "no_edges_or_absorption": {
+      "top_k": 200,
+      "nearby_seconds": 9,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 0,
+      "score_confidence": 0.8,
+      "edge_window_s": 0,
+      "score_filter": true,
+      "lookback_s": 4.5
+    },
+    "sensitivity_off": {
+      "nearby_seconds": 9.0,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 1.0,
+      "score_confidence": 0.9,
+      "edge_window_s": 60.0,
+      "score_filter": false,
+      "top_k": 195,
+      "lookback_s": 5.25
+    },
+    "sensitivity_on": {
+      "nearby_seconds": 9.0,
+      "protect_top_m": 100,
+      "min_duration_s": 0.5,
+      "fragment_gap_s": 1.0,
+      "score_confidence": 0.9,
+      "edge_window_s": 60.0,
+      "score_filter": true,
+      "top_k": 195,
+      "lookback_s": 5.25
+    }
+  },
+  "file_sha256": {
+    "docs/data/artifacts.json": "cb876ba23cc6fea3cd6f39c9798dce553fbf8f51fc6e6b01b7c7ad2212ec1808",
+    "services/algorithm/vendor/ftt/code/postprocess_rallies.py": "8417058372cb79fbe4e9993185e25b367aaadd5f1df371576692b775fc479ad3",
+    "services/algorithm/vendor/ftt/code/ftt_score_rules.py": "38eb54de4861ec564e5a42bb640aa6497ba3979881b8889fb7a9f617bb8752da",
+    "scripts/experiments/evaluate_grid.py": "0b9c287a0065a995d8c916ce33f91b7f9338eb1c2a37f30d7a77f13ee653ea69"
+  },
+  "pooled": [
+    {
+      "ocr": "ocr_before",
+      "condition": "original_off",
+      "duration": {
+        "tp": 513.706,
+        "fp": 151.313,
+        "fn": 78.294,
+        "precision": 0.772468155,
+        "recall": 0.867746622,
+        "f1": 0.817340072,
+        "f2": 0.846855888
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 22,
+        "fn": 0,
+        "precision": 0.846153846,
+        "recall": 1.0,
+        "f1": 0.916666667,
+        "f2": 0.964912281
+      },
+      "event_05": {
+        "tp": 111,
+        "fp": 32,
+        "fn": 10,
+        "precision": 0.776223776,
+        "recall": 0.917355372,
+        "f1": 0.840909091,
+        "f2": 0.885167464
+      },
+      "coverage_05": {
+        "count": 120,
+        "missed_rounds": 1,
+        "recall": 0.991735537
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 70,
+        "recall": 0.578512397
+      }
+    },
+    {
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "duration": {
+        "tp": 517.709,
+        "fp": 128.382,
+        "fn": 74.291,
+        "precision": 0.801294245,
+        "recall": 0.874508446,
+        "f1": 0.836302017,
+        "f2": 0.858814482
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.991803279,
+        "recall": 1.0,
+        "f1": 0.995884774,
+        "f2": 0.998349835
+      },
+      "event_05": {
+        "tp": 113,
+        "fp": 9,
+        "fn": 8,
+        "precision": 0.926229508,
+        "recall": 0.933884298,
+        "f1": 0.930041152,
+        "f2": 0.932343234
+      },
+      "coverage_05": {
+        "count": 120,
+        "missed_rounds": 1,
+        "recall": 0.991735537
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 73,
+        "recall": 0.603305785
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "original_off",
+      "duration": {
+        "tp": 516.21,
+        "fp": 153.738,
+        "fn": 75.79,
+        "precision": 0.770522488,
+        "recall": 0.871976351,
+        "f1": 0.818116119,
+        "f2": 0.849603087
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 22,
+        "fn": 0,
+        "precision": 0.846153846,
+        "recall": 1.0,
+        "f1": 0.916666667,
+        "f2": 0.964912281
+      },
+      "event_05": {
+        "tp": 111,
+        "fp": 32,
+        "fn": 10,
+        "precision": 0.776223776,
+        "recall": 0.917355372,
+        "f1": 0.840909091,
+        "f2": 0.885167464
+      },
+      "coverage_05": {
+        "count": 121,
+        "missed_rounds": 0,
+        "recall": 1.0
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 70,
+        "recall": 0.578512397
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "original_on",
+      "duration": {
+        "tp": 520.153,
+        "fp": 129.975,
+        "fn": 71.847,
+        "precision": 0.800077831,
+        "recall": 0.878636824,
+        "f1": 0.837519161,
+        "f2": 0.861714613
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f2": 1.0
+      },
+      "event_05": {
+        "tp": 113,
+        "fp": 8,
+        "fn": 8,
+        "precision": 0.933884298,
+        "recall": 0.933884298,
+        "f1": 0.933884298,
+        "f2": 0.933884298
+      },
+      "coverage_05": {
+        "count": 121,
+        "missed_rounds": 0,
+        "recall": 1.0
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 74,
+        "recall": 0.611570248
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "duration": {
+        "tp": 520.153,
+        "fp": 146.487,
+        "fn": 71.847,
+        "precision": 0.78026071,
+        "recall": 0.878636824,
+        "f1": 0.826531812,
+        "f2": 0.857025875
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.952755906,
+        "recall": 1.0,
+        "f1": 0.975806452,
+        "f2": 0.990180033
+      },
+      "event_05": {
+        "tp": 113,
+        "fp": 14,
+        "fn": 8,
+        "precision": 0.88976378,
+        "recall": 0.933884298,
+        "f1": 0.911290323,
+        "f2": 0.924713584
+      },
+      "coverage_05": {
+        "count": 121,
+        "missed_rounds": 0,
+        "recall": 1.0
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 74,
+        "recall": 0.611570248
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "duration": {
+        "tp": 507.309,
+        "fp": 123.336,
+        "fn": 84.691,
+        "precision": 0.804428799,
+        "recall": 0.856940878,
+        "f1": 0.829854946,
+        "f2": 0.845897064
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f2": 1.0
+      },
+      "event_05": {
+        "tp": 111,
+        "fp": 10,
+        "fn": 10,
+        "precision": 0.917355372,
+        "recall": 0.917355372,
+        "f1": 0.917355372,
+        "f2": 0.917355372
+      },
+      "coverage_05": {
+        "count": 119,
+        "missed_rounds": 2,
+        "recall": 0.983471074
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 69,
+        "recall": 0.570247934
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "duration": {
+        "tp": 507.309,
+        "fp": 140.578,
+        "fn": 84.691,
+        "precision": 0.783020805,
+        "recall": 0.856940878,
+        "f1": 0.818314895,
+        "f2": 0.841061021
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.9453125,
+        "recall": 1.0,
+        "f1": 0.97188755,
+        "f2": 0.988562092
+      },
+      "event_05": {
+        "tp": 111,
+        "fp": 17,
+        "fn": 10,
+        "precision": 0.8671875,
+        "recall": 0.917355372,
+        "f1": 0.891566265,
+        "f2": 0.906862745
+      },
+      "coverage_05": {
+        "count": 119,
+        "missed_rounds": 2,
+        "recall": 0.983471074
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 69,
+        "recall": 0.570247934
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "sensitivity_off",
+      "duration": {
+        "tp": 539.258,
+        "fp": 182.875,
+        "fn": 52.742,
+        "precision": 0.746757176,
+        "recall": 0.910908784,
+        "f1": 0.820705362,
+        "f2": 0.872548204
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 17,
+        "fn": 0,
+        "precision": 0.876811594,
+        "recall": 1.0,
+        "f1": 0.934362934,
+        "f2": 0.97266881
+      },
+      "event_05": {
+        "tp": 113,
+        "fp": 25,
+        "fn": 8,
+        "precision": 0.81884058,
+        "recall": 0.933884298,
+        "f1": 0.872586873,
+        "f2": 0.908360129
+      },
+      "coverage_05": {
+        "count": 121,
+        "missed_rounds": 0,
+        "recall": 1.0
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 86,
+        "recall": 0.710743802
+      }
+    },
+    {
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "duration": {
+        "tp": 540.191,
+        "fp": 155.671,
+        "fn": 51.809,
+        "precision": 0.776290414,
+        "recall": 0.912484797,
+        "f1": 0.838895782,
+        "f2": 0.881552433
+      },
+      "event_03": {
+        "tp": 121,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "f2": 1.0
+      },
+      "event_05": {
+        "tp": 113,
+        "fp": 8,
+        "fn": 8,
+        "precision": 0.933884298,
+        "recall": 0.933884298,
+        "f1": 0.933884298,
+        "f2": 0.933884298
+      },
+      "coverage_05": {
+        "count": 121,
+        "missed_rounds": 0,
+        "recall": 1.0
+      },
+      "coverage_zero_missed_rounds": 0,
+      "coverage_90": {
+        "count": 87,
+        "recall": 0.719008264
+      }
+    }
+  ],
+  "paired_against_filter_off": [
+    {
+      "video_id": "chen",
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "prefix_score_budget": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "chen",
+      "ocr": "ocr",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "chen",
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "closed_score_gap": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "chen",
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 2
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "chen",
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 2
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "chen",
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "baseline": "sensitivity_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "harimoto",
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "prefix_score_budget": 1
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.9,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "harimoto",
+      "ocr": "ocr",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "prefix_score_budget": 1
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.9,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "harimoto",
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "baseline": "original_off",
+      "merged_count": 2,
+      "drop_counts": {},
+      "lost_s": 0.0,
+      "gained_s": 0.9,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "harimoto",
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "prefix_score_budget": 2,
+        "closed_score_gap": 1
+      },
+      "lost_s": 3.898,
+      "gained_s": 0.0,
+      "discarded_gt_intersection_s": 3.898
+    },
+    {
+      "video_id": "harimoto",
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 1
+      },
+      "lost_s": 3.898,
+      "gained_s": 0.0,
+      "discarded_gt_intersection_s": 3.898
+    },
+    {
+      "video_id": "harimoto",
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "baseline": "sensitivity_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "prefix_score_budget": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.15,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "hayata",
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 5,
+      "drop_counts": {
+        "prefix_score_budget": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 2.302,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "hayata",
+      "ocr": "ocr",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 5,
+      "drop_counts": {
+        "prefix_score_budget": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 2.242,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "hayata",
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "baseline": "original_off",
+      "merged_count": 5,
+      "drop_counts": {},
+      "lost_s": 0.0,
+      "gained_s": 2.242,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "hayata",
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "prefix_score_budget": 2,
+        "closed_score_gap": 5
+      },
+      "lost_s": 4.103,
+      "gained_s": 0.0,
+      "discarded_gt_intersection_s": 4.103
+    },
+    {
+      "video_id": "hayata",
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 5
+      },
+      "lost_s": 4.103,
+      "gained_s": 0.0,
+      "discarded_gt_intersection_s": 4.103
+    },
+    {
+      "video_id": "hayata",
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "baseline": "sensitivity_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "prefix_score_budget": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.122,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "nina",
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 1,
+        "confirmed_game_end": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "nina",
+      "ocr": "ocr",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 1,
+        "confirmed_game_end": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "nina",
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {
+        "closed_score_gap": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "nina",
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 2,
+        "confirmed_game_end": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "nina",
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 2
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "nina",
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "baseline": "sensitivity_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "prefix_score_budget": 1,
+        "closed_score_gap": 1,
+        "confirmed_game_end": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "sun",
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {},
+      "lost_s": 0.0,
+      "gained_s": 0.051,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "sun",
+      "ocr": "ocr",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {},
+      "lost_s": 0.0,
+      "gained_s": 0.051,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "sun",
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "baseline": "original_off",
+      "merged_count": 1,
+      "drop_counts": {},
+      "lost_s": 0.0,
+      "gained_s": 0.051,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "sun",
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "sun",
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 1
+      },
+      "lost_s": 0,
+      "gained_s": 0,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "sun",
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "baseline": "sensitivity_off",
+      "merged_count": 1,
+      "drop_counts": {},
+      "lost_s": 0.0,
+      "gained_s": 0.051,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "wang",
+      "ocr": "ocr_before",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "closed_score_gap": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.75,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "wang",
+      "ocr": "ocr",
+      "condition": "original_on",
+      "baseline": "original_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "closed_score_gap": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.75,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "wang",
+      "ocr": "ocr",
+      "condition": "no_edges",
+      "baseline": "original_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "closed_score_gap": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.75,
+      "discarded_gt_intersection_s": 0.0
+    },
+    {
+      "video_id": "wang",
+      "ocr": "ocr",
+      "condition": "no_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 4
+      },
+      "lost_s": 0.9,
+      "gained_s": 0.0,
+      "discarded_gt_intersection_s": 0.9
+    },
+    {
+      "video_id": "wang",
+      "ocr": "ocr",
+      "condition": "no_edges_or_absorption",
+      "baseline": "original_off",
+      "merged_count": 0,
+      "drop_counts": {
+        "closed_score_gap": 4
+      },
+      "lost_s": 0.9,
+      "gained_s": 0.0,
+      "discarded_gt_intersection_s": 0.9
+    },
+    {
+      "video_id": "wang",
+      "ocr": "ocr",
+      "condition": "sensitivity_on",
+      "baseline": "sensitivity_off",
+      "merged_count": 2,
+      "drop_counts": {
+        "closed_score_gap": 2
+      },
+      "lost_s": 0.0,
+      "gained_s": 0.61,
+      "discarded_gt_intersection_s": 0.0
+    }
+  ]
+}

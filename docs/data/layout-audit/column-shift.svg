@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="226pt" viewBox="0 0 504 226" role="img" aria-labelledby="title desc">
+  <title id="title">A high-confidence read from the wrong column</title>
+  <desc id="desc">In the 2025 Doha women's final at 2222.92 seconds, the production score region from 489 to 559 pixels contains the games-won column centered at 537. The points column centered at 596 is outside that region.</desc>
+  <rect width="504" height="226" fill="#ffffff"/>
+  <g font-family="Times New Roman, Times, serif" fill="#202C32">
+    <text x="12" y="19" font-size="15" font-weight="bold">A high-confidence read from the wrong column</text>
+    <text x="12" y="35" font-size="10">Doha 2025 · women's final · 2,222.92 s · horizontal projection of the scoreboard</text>
+    <path d="M12 43H492" stroke="#202C32" opacity=".4"/>
+    <g font-size="10">
+      <text x="12" y="61">Located regions</text>
+      <rect x="114.4" y="50" width="84.8" height="20" fill="#9D4527" opacity=".12"/>
+      <rect x="194.4" y="50" width="112" height="20" fill="#235A87" opacity=".14"/>
+      <text x="156.8" y="63" text-anchor="middle" fill="#9D4527">Color gate</text>
+      <text x="250.4" y="63" text-anchor="middle" fill="#235A87">Point OCR</text>
+      <text x="319" y="63" fill="#235A87">[489, 559) px</text>
+      <path d="M194.4 70V148 M306.4 70V148" stroke="#235A87" stroke-dasharray="3 2"/>
+      <text x="12" y="92">Observed centers</text>
+      <text x="271.2" y="88" text-anchor="middle">Games</text>
+      <text x="365.6" y="88" text-anchor="middle">Points</text>
+      <text x="12" y="108">Sun Yingsha</text>
+      <text x="12" y="126">Wang Manyu</text>
+      <rect x="250" y="94" width="42.4" height="36" fill="#235A87" opacity=".14"/>
+      <rect x="344.4" y="94" width="42.4" height="36" fill="#006A5D" opacity=".14"/>
+      <g text-anchor="middle" font-weight="bold" font-size="12">
+        <text x="271.2" y="108" fill="#235A87">2</text>
+        <text x="271.2" y="126" fill="#235A87">2</text>
+        <text x="365.6" y="108" fill="#006A5D">1</text>
+        <text x="365.6" y="126" fill="#006A5D">0</text>
+      </g>
+      <path d="M52 148H452 M52 145V151 M132 145V151 M212 145V151 M292 145V151 M372 145V151 M452 145V151" stroke="#202C32" stroke-width=".7"/>
+      <path d="M271.2 130V149" stroke="#235A87" stroke-width="1.5"/>
+      <path d="M365.6 130V149" stroke="#006A5D" stroke-width="1.5"/>
+      <g text-anchor="middle" font-size="9">
+        <text x="52" y="162">400</text><text x="132" y="162">450</text>
+        <text x="212" y="162">500</text><text x="292" y="162">550</text>
+        <text x="372" y="162">600</text><text x="452" y="162">650</text>
+        <text x="252" y="175">Original horizontal coordinate (px)</text>
+      </g>
+    </g>
+    <path d="M12 182H492" stroke="#202C32" opacity=".4"/>
+    <text x="12" y="199" font-size="11" fill="#235A87" font-weight="bold">Read as points: 2–2</text>
+    <text x="176" y="199" font-size="11">OCR confidence: 0.9995</text>
+    <text x="487" y="199" font-size="11" text-anchor="end" fill="#006A5D" font-weight="bold">Actual points: 1–0</text>
+    <text x="12" y="217" font-size="9.5">Digit centers are manually marked. Cell widths are schematic. The gate and OCR extents are drawn to scale.</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+clip,condition,shift_earlier_s,targets,predictions,hit_1s,hit_2s,hit_4s,hit_2s_same_game,hit_2s_game_and_score,half_coverage_matched,tp_iou03,tp_iou05,time_tp_s,time_fp_s,gt_seconds,cut_hits,cuts,cut_windows
+budapest,original,0.0,70,68,1,16,55,16,15,52,46,17,144.44,209.058,238.4,3,3,3
+budapest,constant_1s,1.0,70,68,16,54,57,54,53,54,47,32,170.149,183.349,238.4,3,3,3
+budapest,other_match_first_five,0.89,70,68,14,53,57,53,52,54,48,32,167.809,185.689,238.4,3,3,3
+budapest,own_first_five,2.29,70,68,55,55,58,55,55,57,49,31,179.039,174.459,238.4,3,3,3
+macao,original,0.0,71,68,42,62,65,62,62,64,62,42,194.6,161.65,225.92,2,3,3
+macao,constant_1s,1.0,71,68,60,64,65,64,64,65,60,30,188.43,166.82,225.92,2,3,3
+macao,other_match_first_five,2.29,71,68,13,62,66,62,62,39,25,9,120.99,232.39,225.92,2,3,3
+macao,own_first_five,0.89,71,68,61,64,65,64,64,65,61,33,191.73,163.63,225.92,2,3,3

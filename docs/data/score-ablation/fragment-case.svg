@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="207pt" viewBox="0 0 504 207" role="img" aria-labelledby="title desc">
+  <title id="title">How merging changes coverage at the same marker count</title>
+  <desc id="desc">One annotated ten-second rally. Before applying score constraints the action interval covers 3.898 s and the OCR interval covers 4.5 s. Suppression without merging keeps only 4.5 s. A one-second merge threshold bridges a 0.9 s gap and preserves 9.298 s.</desc>
+  <rect width="504" height="207" fill="#ffffff"/>
+  <g font-family="Times New Roman, Times, serif" fill="#202C32">
+    <text x="10" y="19" font-size="14" font-weight="bold">One marker can retain either 45% or 93% of the same rally</text>
+    <text x="10" y="36" font-size="10">Harimoto clip · rally 11 · original video time (s)</text>
+    <g stroke="#202C32" stroke-opacity=".25" stroke-width=".5">
+      <path d="M123 58V167 M179 58V167 M235 58V167 M291 58V167 M347 58V167 M403 58V167"/>
+    </g>
+    <g font-size="9" text-anchor="middle">
+      <text x="123" y="54">220</text><text x="179" y="54">222</text><text x="235" y="54">224</text>
+      <text x="291" y="54">226</text><text x="347" y="54">228</text><text x="403" y="54">230</text>
+    </g>
+    <g font-size="10" font-weight="bold">
+      <text x="10" y="73">Reference</text><text x="10" y="99">Score filter off</text>
+      <text x="10" y="135">Filter on · gap 0 s</text><text x="10" y="161">Filter on · gap 1 s</text>
+      <text x="492" y="54" text-anchor="end">GT covered</text>
+    </g>
+    <rect x="123" y="66" width="280" height="6" fill="#202C32"/>
+    <rect x="135.656" y="91" width="109.144" height="9" fill="#235A87"/>
+    <rect x="270" y="91" width="126" height="9" fill="#9D4527"/>
+    <path d="M244.8 103v5h25.2v-5" stroke="#202C32" fill="none" stroke-width=".65"/>
+    <text x="257.4" y="118" text-anchor="middle" font-size="9">0.9 s</text>
+    <rect x="270" y="127" width="126" height="9" fill="#9D4527"/>
+    <rect x="135.656" y="153" width="260.344" height="9" fill="#006A5D"/>
+    <g text-anchor="end" font-size="10">
+      <text x="492" y="73">10.000 s</text><text x="492" y="99">8.398 s</text>
+      <text x="492" y="135">4.500 s</text><text x="492" y="161">9.298 s</text>
+    </g>
+    <path d="M10 176H494" stroke="#202C32" stroke-opacity=".5" stroke-width=".5"/>
+    <g font-size="9.5">
+      <path d="M10 191H26" stroke="#235A87" stroke-width="5"/><text x="32" y="194">TAD only</text>
+      <path d="M110 191H126" stroke="#9D4527" stroke-width="5"/><text x="132" y="194">OCR only</text>
+      <path d="M209 191H225" stroke="#006A5D" stroke-width="5"/><text x="231" y="194">Merged</text>
+      <text x="493" y="194" text-anchor="end" font-style="italic">Both filtered outputs match at tIoU 0.3.</text>
+    </g>
+  </g>
+</svg>

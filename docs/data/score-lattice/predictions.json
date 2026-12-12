@@ -1,0 +1,2353 @@
+{
+  "frames": {
+    "0HGrR5SzrhM": {
+      "predictions": {
+        "combined": {
+          "games": "1:2",
+          "geometry": [
+            461,
+            519,
+            952,
+            1002
+          ],
+          "points": "4:7",
+          "quality": 0.99232
+        },
+        "extrema": {
+          "games": "1:2",
+          "geometry": [
+            462,
+            519,
+            953,
+            1001
+          ],
+          "points": "4:7",
+          "quality": 0.982
+        },
+        "luma": {
+          "games": "1:2",
+          "geometry": [
+            461,
+            519,
+            952,
+            1002
+          ],
+          "points": "4:7",
+          "quality": 0.99232
+        }
+      },
+      "sha256_bgr": "da48484ae9058243644dad6cebfcd8b9548aaac6c350e568948e78af89a04425"
+    },
+    "0HGrR5SzrhM-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "2ac4e6058f0d077508d4d4ed362492331afd1da78dd84dc151a36194a4ea5d6c"
+    },
+    "0HGrR5SzrhM-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "b4104e98b061c6a1642ab41c8701ac1e46962daa14b6ed517da01f8b67682027"
+    },
+    "37tr9lUgn6Q": {
+      "predictions": {
+        "combined": {
+          "games": "2:0",
+          "geometry": [
+            515,
+            572,
+            952,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.84582
+        },
+        "extrema": {
+          "games": "2:0",
+          "geometry": [
+            515,
+            572,
+            952,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.84582
+        },
+        "luma": null
+      },
+      "sha256_bgr": "060604a3a8853d52d64a1658c55d624aba6268f4328777accf4c1735d44895c7"
+    },
+    "37tr9lUgn6Q-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            515,
+            572,
+            952,
+            1002
+          ],
+          "points": "9:6",
+          "quality": 0.87368
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            515,
+            572,
+            952,
+            1002
+          ],
+          "points": "9:6",
+          "quality": 0.87368
+        },
+        "luma": null
+      },
+      "sha256_bgr": "be2595085fe8ef860daaf6dc3624fb3b466583ee3d138c61b96ab9b1fed590a2"
+    },
+    "37tr9lUgn6Q-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "13db7682baa8a8c99ab28b1abdc65135249a5d92bddc76a2e8a574c8c8acfb0a"
+    },
+    "4K-FzG11g3s": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            444,
+            502,
+            952,
+            1002
+          ],
+          "points": "9:8",
+          "quality": 0.86195
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            445,
+            502,
+            952,
+            1002
+          ],
+          "points": "9:8",
+          "quality": 0.74872
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            444,
+            502,
+            952,
+            1002
+          ],
+          "points": "9:8",
+          "quality": 0.86195
+        }
+      },
+      "sha256_bgr": "8f33e53c479d2800ecad99f6fef362a51cf867ad1bb20583baaa8ec3b145482b"
+    },
+    "4K-FzG11g3s-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            445,
+            508,
+            953,
+            1002
+          ],
+          "points": "10:10",
+          "quality": 0.84587
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            445,
+            508,
+            953,
+            1002
+          ],
+          "points": "10:10",
+          "quality": 0.77328
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            445,
+            508,
+            953,
+            1002
+          ],
+          "points": "10:10",
+          "quality": 0.84587
+        }
+      },
+      "sha256_bgr": "a10fd2586ca4ae29428b249f5527253eac8a744e668151d26c973d196e4c50ea"
+    },
+    "4K-FzG11g3s-1": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            444,
+            502,
+            952,
+            1002
+          ],
+          "points": "2:8",
+          "quality": 0.97795
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            444,
+            502,
+            952,
+            1002
+          ],
+          "points": "2:8",
+          "quality": 0.94835
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            444,
+            502,
+            952,
+            1002
+          ],
+          "points": "2:8",
+          "quality": 0.97795
+        }
+      },
+      "sha256_bgr": "e5cda104accba9b5309f1f92ce293065093b66eb8cb61bdf2f861e865150beb0"
+    },
+    "4jrrJFO2wu0": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            429,
+            486,
+            952,
+            1002
+          ],
+          "points": "4:9",
+          "quality": 0.99763
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            429,
+            486,
+            952,
+            1002
+          ],
+          "points": "4:9",
+          "quality": 0.99763
+        },
+        "luma": null
+      },
+      "sha256_bgr": "22c21efc0a4bde69c0ee2a1c2b2be795faa3a2b9b33add1f91749ea2e1173dd4"
+    },
+    "4jrrJFO2wu0-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:1",
+          "geometry": [
+            430,
+            486,
+            953,
+            1002
+          ],
+          "points": "2:3",
+          "quality": 0.54727
+        },
+        "extrema": {
+          "games": "0:1",
+          "geometry": [
+            430,
+            486,
+            953,
+            1002
+          ],
+          "points": "2:3",
+          "quality": 0.54727
+        },
+        "luma": null
+      },
+      "sha256_bgr": "1beaa06ae77b512ae83d394652cbe4ee874dd1ea9f59246d340d0f18bf989d7d"
+    },
+    "4jrrJFO2wu0-1": {
+      "predictions": {
+        "combined": {
+          "games": "1:2",
+          "geometry": [
+            429,
+            487,
+            953,
+            1002
+          ],
+          "points": "6:7",
+          "quality": 0.98862
+        },
+        "extrema": {
+          "games": "1:2",
+          "geometry": [
+            429,
+            487,
+            953,
+            1002
+          ],
+          "points": "6:7",
+          "quality": 0.98862
+        },
+        "luma": null
+      },
+      "sha256_bgr": "9e1714578f9ec3fc30d78de45fa1b083e887ba74883b3afacbc448cb3243fb63"
+    },
+    "EHwUA8Xs5zk": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            476,
+            533,
+            953,
+            1002
+          ],
+          "points": "5:7",
+          "quality": 0.88476
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            475,
+            533,
+            953,
+            1002
+          ],
+          "points": "5:7",
+          "quality": 0.84084
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            476,
+            533,
+            953,
+            1002
+          ],
+          "points": "5:7",
+          "quality": 0.88476
+        }
+      },
+      "sha256_bgr": "7a7e0654c6fa6bc6e78ed46c7d74d2c2888a98b3c223c83f5e432a704759760e"
+    },
+    "EHwUA8Xs5zk-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "90fc5de9888295b0ff636323c0cd9eea426a460d8ac41ec74113e69891ea0d38"
+    },
+    "EHwUA8Xs5zk-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "8e864b578fd02b29fb76fab4f5b5526f8b2ace0109875e524af28eeadcf554f3"
+    },
+    "F5H-Eq_Kcxw": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            543,
+            593,
+            77,
+            129
+          ],
+          "points": "3:3",
+          "quality": 0.97779
+        },
+        "extrema": null,
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            543,
+            593,
+            77,
+            129
+          ],
+          "points": "3:3",
+          "quality": 0.97779
+        }
+      },
+      "sha256_bgr": "6b896f6a3efd1062e6a56f097c9e38775af6ca71eb9c702dad0f63d683fdfae7"
+    },
+    "F5H-Eq_Kcxw-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "6d126ffa14cb9f05997c14537f45aa35d97d7d64658051d21d485a77ab71cf68"
+    },
+    "F5H-Eq_Kcxw-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "35ff6d2d7669795e1650be4c99ef618a23ebb3b26ec94ed1b224737af74f1f34"
+    },
+    "GfaSz4TKlpc": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "d0c3d6ba642f9bc2628a0bb7f7acae9c253bc98d11f92313659e1528b2cf3acc"
+    },
+    "GfaSz4TKlpc-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "228a3bed9fcefed37cf1281e02d435349809d4661de1bb2a0d0f7b8770a4b0a0"
+    },
+    "GfaSz4TKlpc-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "89020cc5e4045724cbca0b739c5d464dafad8828dac13f7a510604259fc0274f"
+    },
+    "I5h-9DZjfM0": {
+      "predictions": {
+        "combined": {
+          "games": "0:3",
+          "geometry": [
+            549,
+            613,
+            901,
+            948
+          ],
+          "points": "5:3",
+          "quality": 0.94635
+        },
+        "extrema": {
+          "games": "0:3",
+          "geometry": [
+            549,
+            613,
+            901,
+            948
+          ],
+          "points": "5:3",
+          "quality": 0.94635
+        },
+        "luma": {
+          "games": "0:3",
+          "geometry": [
+            549,
+            613,
+            900,
+            948
+          ],
+          "points": "5:3",
+          "quality": 0.86655
+        }
+      },
+      "sha256_bgr": "ce6d1902c28cd00eab687c726ba29f2e3078b9f98fa9ed91250cd1e38dcaa802"
+    },
+    "I5h-9DZjfM0-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:2",
+          "geometry": [
+            548,
+            612,
+            901,
+            948
+          ],
+          "points": "1:6",
+          "quality": 0.91246
+        },
+        "extrema": {
+          "games": "0:2",
+          "geometry": [
+            548,
+            612,
+            901,
+            948
+          ],
+          "points": "1:6",
+          "quality": 0.91246
+        },
+        "luma": {
+          "games": "0:2",
+          "geometry": [
+            549,
+            612,
+            900,
+            948
+          ],
+          "points": "1:6",
+          "quality": 0.81357
+        }
+      },
+      "sha256_bgr": "ec0d9093b31620b4c7f86f452f2b80043d8a89d811b165a8c431c198f5835996"
+    },
+    "I5h-9DZjfM0-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "807f6968aac53435f4b41a47f9e0bf1e7a2558845ba7334049dfff1680c326ee"
+    },
+    "IonHgwnbPus": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "d360f5ea0af937b3c6e90925fdf4341472e44c9dad5d8ec4fa9884dd17b1157e"
+    },
+    "IonHgwnbPus-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            567,
+            625,
+            954,
+            1003
+          ],
+          "points": "8:5",
+          "quality": 0.57735
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            567,
+            625,
+            954,
+            1003
+          ],
+          "points": "8:5",
+          "quality": 0.57735
+        },
+        "luma": null
+      },
+      "sha256_bgr": "ae615fb2c93f9daf97d43d6724a95674e82c56e94fcf7d63506c181b7b537d99"
+    },
+    "IonHgwnbPus-1": {
+      "predictions": {
+        "combined": {
+          "games": "3:2",
+          "geometry": [
+            568,
+            625,
+            954,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.99782
+        },
+        "extrema": {
+          "games": "3:2",
+          "geometry": [
+            568,
+            625,
+            954,
+            1003
+          ],
+          "points": "3:3",
+          "quality": 0.9901
+        },
+        "luma": {
+          "games": "3:2",
+          "geometry": [
+            568,
+            625,
+            954,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.99782
+        }
+      },
+      "sha256_bgr": "80efa4d17fdce02d7d44383233cdf44a2dcc816b0abb397893d4b82ab649e2c5"
+    },
+    "IvyvgK22iCY": {
+      "predictions": {
+        "combined": {
+          "games": "2:1",
+          "geometry": [
+            466,
+            524,
+            953,
+            1002
+          ],
+          "points": "3:7",
+          "quality": 0.99779
+        },
+        "extrema": {
+          "games": "2:1",
+          "geometry": [
+            466,
+            524,
+            953,
+            1002
+          ],
+          "points": "3:7",
+          "quality": 0.98586
+        },
+        "luma": {
+          "games": "2:1",
+          "geometry": [
+            466,
+            524,
+            953,
+            1002
+          ],
+          "points": "3:7",
+          "quality": 0.99779
+        }
+      },
+      "sha256_bgr": "ee45cd0cc960b3d0b4135c6c3b4208414d40225d4d161ae76c93243a69f99a2c"
+    },
+    "IvyvgK22iCY-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            466,
+            524,
+            953,
+            1002
+          ],
+          "points": "0:1",
+          "quality": 0.89446
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            466,
+            523,
+            953,
+            1002
+          ],
+          "points": "0:1",
+          "quality": 0.86618
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            466,
+            524,
+            953,
+            1002
+          ],
+          "points": "0:1",
+          "quality": 0.89446
+        }
+      },
+      "sha256_bgr": "290b565a8aa22361ce75e46fe2052f1abc8fafa5b65494d96a35faefca3b27a2"
+    },
+    "IvyvgK22iCY-1": {
+      "predictions": {
+        "combined": {
+          "games": "2:2",
+          "geometry": [
+            467,
+            524,
+            953,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.99866
+        },
+        "extrema": {
+          "games": "2:2",
+          "geometry": [
+            467,
+            524,
+            953,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.98523
+        },
+        "luma": {
+          "games": "2:2",
+          "geometry": [
+            467,
+            524,
+            953,
+            1002
+          ],
+          "points": "3:3",
+          "quality": 0.99866
+        }
+      },
+      "sha256_bgr": "08d2eeef46f30b1e5e20a729278e9ce435ac612dcffc43d084aabb1d76038c79"
+    },
+    "KCGdLksBH7s": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "32690cb0722f27f1e34efc2a35a61b978fa37b564e8e56ab80a77944a0a01d1d"
+    },
+    "KCGdLksBH7s-0": {
+      "predictions": {
+        "combined": {
+          "games": "2:1",
+          "geometry": [
+            537,
+            596,
+            952,
+            1002
+          ],
+          "points": "4:7",
+          "quality": 0.99728
+        },
+        "extrema": {
+          "games": "2:1",
+          "geometry": [
+            536,
+            595,
+            952,
+            1002
+          ],
+          "points": "4:7",
+          "quality": 0.98878
+        },
+        "luma": {
+          "games": "2:1",
+          "geometry": [
+            537,
+            596,
+            952,
+            1002
+          ],
+          "points": "4:7",
+          "quality": 0.99728
+        }
+      },
+      "sha256_bgr": "315e26233402264706dce4aa5e9b09b2aadeebbbe3fb8dcff5024b21909737da"
+    },
+    "KCGdLksBH7s-1": {
+      "predictions": {
+        "combined": {
+          "games": "2:2",
+          "geometry": [
+            537,
+            596,
+            952,
+            1002
+          ],
+          "points": "9:9",
+          "quality": 0.97374
+        },
+        "extrema": {
+          "games": "2:2",
+          "geometry": [
+            536,
+            596,
+            952,
+            1002
+          ],
+          "points": "9:9",
+          "quality": 0.96327
+        },
+        "luma": {
+          "games": "2:2",
+          "geometry": [
+            537,
+            596,
+            952,
+            1002
+          ],
+          "points": "9:9",
+          "quality": 0.97374
+        }
+      },
+      "sha256_bgr": "8dab43f754814e2298e76ecb135bc3dcf2acf0f5999a28ecbe46f447b798cf1e"
+    },
+    "NECm7JgWuIk": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            480,
+            537,
+            953,
+            1002
+          ],
+          "points": "5:7",
+          "quality": 0.72604
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            480,
+            537,
+            953,
+            1002
+          ],
+          "points": "5:7",
+          "quality": 0.72119
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            480,
+            537,
+            953,
+            1002
+          ],
+          "points": "5:7",
+          "quality": 0.72604
+        }
+      },
+      "sha256_bgr": "1eb19ba61c8cfde22fa437bdeb82ff0e27cd64ea20af20362461186e3c979dd0"
+    },
+    "NECm7JgWuIk-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "9b39e1a395f3aff6a6ba973a2b62e6ec5124670ec50803b3d8e19a9a12e4ad98"
+    },
+    "NECm7JgWuIk-1": {
+      "predictions": {
+        "combined": {
+          "games": "3:1",
+          "geometry": [
+            479,
+            544,
+            953,
+            1002
+          ],
+          "points": "11:11",
+          "quality": 0.98709
+        },
+        "extrema": {
+          "games": "3:1",
+          "geometry": [
+            479,
+            544,
+            953,
+            1002
+          ],
+          "points": "11:11",
+          "quality": 0.97953
+        },
+        "luma": {
+          "games": "3:1",
+          "geometry": [
+            479,
+            544,
+            953,
+            1002
+          ],
+          "points": "11:11",
+          "quality": 0.98709
+        }
+      },
+      "sha256_bgr": "426ff4d3d65a55b1e2cd448f0c81a47b0a8269fce3ff06406bc1d6c9ab3bd27c"
+    },
+    "SHv7kDrhobw": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            420,
+            478,
+            954,
+            1004
+          ],
+          "points": "10:11",
+          "quality": 0.99876
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            420,
+            478,
+            954,
+            1004
+          ],
+          "points": "10:11",
+          "quality": 0.98502
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            420,
+            478,
+            954,
+            1004
+          ],
+          "points": "10:11",
+          "quality": 0.99876
+        }
+      },
+      "sha256_bgr": "b679b1d66b0225421a095d96e185afbdd4eb178f8aeefb48ebd49fab9e12b753"
+    },
+    "SHv7kDrhobw-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            420,
+            478,
+            954,
+            1004
+          ],
+          "points": "4:2",
+          "quality": 0.98884
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            420,
+            478,
+            954,
+            1004
+          ],
+          "points": "4:2",
+          "quality": 0.98884
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            420,
+            478,
+            955,
+            1004
+          ],
+          "points": "4:2",
+          "quality": 0.98684
+        }
+      },
+      "sha256_bgr": "1461a8daa7de670b754240f703b6be5802ec4ce7d219220d56f91b63f77993b0"
+    },
+    "SHv7kDrhobw-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "29172ee11f0fc8d6ab9e17c1e5b3ed30c7c5adbac9c789e3cbca966b8bb4271d"
+    },
+    "Sl3DMQUgMfU": {
+      "predictions": {
+        "combined": {
+          "games": "2:0",
+          "geometry": [
+            448,
+            497,
+            936,
+            973
+          ],
+          "points": "0:2",
+          "quality": 0.83347
+        },
+        "extrema": {
+          "games": "2:0",
+          "geometry": [
+            448,
+            497,
+            936,
+            973
+          ],
+          "points": "0:2",
+          "quality": 0.83347
+        },
+        "luma": {
+          "games": "2:0",
+          "geometry": [
+            448,
+            497,
+            936,
+            973
+          ],
+          "points": "0:2",
+          "quality": 0.79101
+        }
+      },
+      "sha256_bgr": "b170746e296f0ab448949243c113b8aa2b6dae727b32901bc8678c53fc8acab2"
+    },
+    "Sl3DMQUgMfU-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "a08e79c1a63ec32ac88eb33c8ae56f5d567085e92998659fcc8f08fa55d873ac"
+    },
+    "Sl3DMQUgMfU-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "20a891903809cae0e189d83860c0ceaee9bf9422a04ae065f869419176b1ff26"
+    },
+    "TfzHkO7XtC0": {
+      "predictions": {
+        "combined": {
+          "games": "1:2",
+          "geometry": [
+            644,
+            700,
+            78,
+            126
+          ],
+          "points": "2:5",
+          "quality": 0.97805
+        },
+        "extrema": {
+          "games": "1:2",
+          "geometry": [
+            644,
+            700,
+            78,
+            126
+          ],
+          "points": "2:5",
+          "quality": 0.96855
+        },
+        "luma": {
+          "games": "1:2",
+          "geometry": [
+            644,
+            700,
+            78,
+            126
+          ],
+          "points": "2:5",
+          "quality": 0.97805
+        }
+      },
+      "sha256_bgr": "dfe719ccaf84e8e9030b0cff3aae4f89d2df6419006ad50bf9cb4aeebe998d65"
+    },
+    "TfzHkO7XtC0-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            644,
+            699,
+            78,
+            125
+          ],
+          "points": "1:1",
+          "quality": 0.97304
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            644,
+            700,
+            79,
+            125
+          ],
+          "points": "1:1",
+          "quality": 0.9632
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            644,
+            699,
+            78,
+            125
+          ],
+          "points": "1:1",
+          "quality": 0.97304
+        }
+      },
+      "sha256_bgr": "6c3c542f53b991edfbbb63e5dadf57f24d70ca6c87ead385e9313752ea90d8a7"
+    },
+    "TfzHkO7XtC0-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "4dd31494cae64711efddbe69b8a23bdf0a288b99621d3412c489cce552fefc0e"
+    },
+    "UXCBIC-J7Mk": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            527,
+            586,
+            955,
+            1004
+          ],
+          "points": "7:4",
+          "quality": 0.92192
+        },
+        "extrema": null,
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            527,
+            586,
+            955,
+            1004
+          ],
+          "points": "7:4",
+          "quality": 0.92192
+        }
+      },
+      "sha256_bgr": "9dab69f76c53095f8e0149cc2d6c2a3d773e39b3955fb07125d9070ee5a96c3a"
+    },
+    "UXCBIC-J7Mk-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            527,
+            585,
+            955,
+            1004
+          ],
+          "points": "1:2",
+          "quality": 0.94821
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            527,
+            586,
+            955,
+            1004
+          ],
+          "points": "1:2",
+          "quality": 0.93709
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            527,
+            585,
+            955,
+            1004
+          ],
+          "points": "1:2",
+          "quality": 0.94821
+        }
+      },
+      "sha256_bgr": "03855e7a2a58b77d914b4eb5f02a7237e51e1909b8a11e4e68fa4cc0700dc598"
+    },
+    "UXCBIC-J7Mk-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "70031389e5e35cec9c6a36aaa45a09bf580c2b884f59d877150a7d57afbb87d8"
+    },
+    "VjTICZY_D7Q": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            456,
+            514,
+            952,
+            1002
+          ],
+          "points": "7:4",
+          "quality": 0.86644
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            456,
+            514,
+            952,
+            1002
+          ],
+          "points": "7:4",
+          "quality": 0.86644
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            456,
+            514,
+            952,
+            1002
+          ],
+          "points": "7:4",
+          "quality": 0.80534
+        }
+      },
+      "sha256_bgr": "b60dd52c93839faa5257aa782aef70564fb968199d15eb0572d5105b1d5c0f9a"
+    },
+    "VjTICZY_D7Q-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            456,
+            514,
+            952,
+            1002
+          ],
+          "points": "7:4",
+          "quality": 0.82092
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            456,
+            514,
+            952,
+            1002
+          ],
+          "points": "7:4",
+          "quality": 0.82092
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            456,
+            514,
+            952,
+            1002
+          ],
+          "points": "7:4",
+          "quality": 0.80919
+        }
+      },
+      "sha256_bgr": "684877180ab8884edd5c34d16cbd5094c0da8fc29ff2e7e18c0abdc8fc0b6403"
+    },
+    "VjTICZY_D7Q-1": {
+      "predictions": {
+        "combined": {
+          "games": "3:0",
+          "geometry": [
+            457,
+            514,
+            952,
+            1002
+          ],
+          "points": "8:0",
+          "quality": 0.63319
+        },
+        "extrema": {
+          "games": "3:0",
+          "geometry": [
+            457,
+            514,
+            952,
+            1002
+          ],
+          "points": "8:0",
+          "quality": 0.62612
+        },
+        "luma": {
+          "games": "3:0",
+          "geometry": [
+            457,
+            514,
+            952,
+            1002
+          ],
+          "points": "8:0",
+          "quality": 0.63319
+        }
+      },
+      "sha256_bgr": "6bac55144ebd34963af1ce3cb36427795fef69645de24f4f48421d09d4cb3c63"
+    },
+    "W0aHdOKKg4s": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            537,
+            595,
+            952,
+            1002
+          ],
+          "points": "7:5",
+          "quality": 0.99002
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            537,
+            595,
+            953,
+            1002
+          ],
+          "points": "7:5",
+          "quality": 0.98131
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            537,
+            595,
+            952,
+            1002
+          ],
+          "points": "7:5",
+          "quality": 0.99002
+        }
+      },
+      "sha256_bgr": "3493483b8e264fdc2a7c5af8dbb991d36ff5ae72375b55d29f884c2118d124b8"
+    },
+    "W0aHdOKKg4s-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            537,
+            595,
+            953,
+            1002
+          ],
+          "points": "3:7",
+          "quality": 0.74563
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            537,
+            595,
+            953,
+            1002
+          ],
+          "points": "3:7",
+          "quality": 0.74563
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            538,
+            595,
+            952,
+            1001
+          ],
+          "points": "3:7",
+          "quality": 0.72301
+        }
+      },
+      "sha256_bgr": "c37a654dfc55d5323b0882d8591259324be58215d2fb33deac60de80fbf8f6ed"
+    },
+    "W0aHdOKKg4s-1": {
+      "predictions": {
+        "combined": {
+          "games": "2:1",
+          "geometry": [
+            538,
+            594,
+            952,
+            1002
+          ],
+          "points": "1:2",
+          "quality": 0.99154
+        },
+        "extrema": {
+          "games": "2:1",
+          "geometry": [
+            537,
+            594,
+            952,
+            1002
+          ],
+          "points": "1:2",
+          "quality": 0.98389
+        },
+        "luma": {
+          "games": "2:1",
+          "geometry": [
+            538,
+            594,
+            952,
+            1002
+          ],
+          "points": "1:2",
+          "quality": 0.99154
+        }
+      },
+      "sha256_bgr": "7a254a37c6e851e210e02c7925608a2743920738fd3d1911bdf573d29c2df9e0"
+    },
+    "YPkbxIDKIHI": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            474,
+            532,
+            953,
+            1002
+          ],
+          "points": "4:6",
+          "quality": 0.98592
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            474,
+            532,
+            952,
+            1002
+          ],
+          "points": "4:6",
+          "quality": 0.98385
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            474,
+            532,
+            953,
+            1002
+          ],
+          "points": "4:6",
+          "quality": 0.98592
+        }
+      },
+      "sha256_bgr": "a6e83c81f41fa80984f5ca262d46f2994a22a4ad85733ec496cf6d6a1f7d9c96"
+    },
+    "YPkbxIDKIHI-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            474,
+            532,
+            952,
+            1002
+          ],
+          "points": "1:0",
+          "quality": 0.85277
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            474,
+            532,
+            952,
+            1002
+          ],
+          "points": "1:0",
+          "quality": 0.84483
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            474,
+            532,
+            952,
+            1002
+          ],
+          "points": "1:0",
+          "quality": 0.85277
+        }
+      },
+      "sha256_bgr": "f368feaa9fadf400a057406017c9eb91eeb12073cc9329a8c9c42747a2fd39d9"
+    },
+    "YPkbxIDKIHI-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "624dad79c41513d23d082b9ecec7ff03769de9705f3e6f4aaad4c8aca334beae"
+    },
+    "iqyvRo-0tfI": {
+      "predictions": {
+        "combined": {
+          "games": "1:2",
+          "geometry": [
+            608,
+            666,
+            953,
+            1003
+          ],
+          "points": "9:7",
+          "quality": 0.9834
+        },
+        "extrema": {
+          "games": "1:2",
+          "geometry": [
+            608,
+            666,
+            953,
+            1003
+          ],
+          "points": "9:7",
+          "quality": 0.98188
+        },
+        "luma": {
+          "games": "1:2",
+          "geometry": [
+            608,
+            666,
+            953,
+            1003
+          ],
+          "points": "9:7",
+          "quality": 0.9834
+        }
+      },
+      "sha256_bgr": "c68bd29ab72075119f40fbb3e0109b1aaa79bef3043ce21738739a615a718097"
+    },
+    "iqyvRo-0tfI-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "a710afb7417eb6ae47dd0689aaa99f8c3ae6a9dde5d32d296a2a598ba6da6214"
+    },
+    "iqyvRo-0tfI-1": {
+      "predictions": {
+        "combined": {
+          "games": "2:3",
+          "geometry": [
+            609,
+            661,
+            954,
+            1003
+          ],
+          "points": "10:8",
+          "quality": 0.9913
+        },
+        "extrema": {
+          "games": "2:3",
+          "geometry": [
+            609,
+            661,
+            954,
+            1003
+          ],
+          "points": "10:8",
+          "quality": 0.9913
+        },
+        "luma": {
+          "games": "2:3",
+          "geometry": [
+            609,
+            661,
+            954,
+            1002
+          ],
+          "points": "10:8",
+          "quality": 0.98751
+        }
+      },
+      "sha256_bgr": "6e205c48c4b3cfa5cd28d0ac6665a12ce91ad3a0afec1fa35a3a4e0e39b84c3f"
+    },
+    "iyh1vhFtRE4": {
+      "predictions": {
+        "combined": {
+          "games": "1:2",
+          "geometry": [
+            1625,
+            1674,
+            910,
+            951
+          ],
+          "points": "3:3",
+          "quality": 0.97785
+        },
+        "extrema": {
+          "games": "1:2",
+          "geometry": [
+            1625,
+            1674,
+            910,
+            951
+          ],
+          "points": "3:3",
+          "quality": 0.97785
+        },
+        "luma": null
+      },
+      "sha256_bgr": "ff16754091dc0a9020d7d5e591c1f3203094205396d3399cb0f7a5b2c82cc8f8"
+    },
+    "iyh1vhFtRE4-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "f65a947968b0a5ca14540e8cf2b6e31f2a3b312b8aad580cc8b3551c6a9adbfb"
+    },
+    "iyh1vhFtRE4-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "692c6d95eecdc3a6a26ca03177475a7ab017942f7df6458faab6b858f9e93bfa"
+    },
+    "kBQ0tBEzdtk": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "e42bce3d50bd47f1b7549d3053eeb8456a2c1d643191daa30ff4e42ddfcb9621"
+    },
+    "kBQ0tBEzdtk-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "53735f02175537961edf2a4591cd0a8f3cfd90740375012d2e08172f603eea24"
+    },
+    "kBQ0tBEzdtk-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "c425898b7f63dd03c388d7ac8ae74b353106a7425249022681fe6b4922329c39"
+    },
+    "lN8uwGVbB1k": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "b7079f48190344a8de4d2ace5cdd9fec4ffdb0894cdcbda890e796dceb982d29"
+    },
+    "lN8uwGVbB1k-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            565,
+            622,
+            955,
+            1004
+          ],
+          "points": "7:9",
+          "quality": 0.89823
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            565,
+            622,
+            955,
+            1004
+          ],
+          "points": "7:9",
+          "quality": 0.89823
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            566,
+            622,
+            956,
+            1004
+          ],
+          "points": "7:9",
+          "quality": 0.89774
+        }
+      },
+      "sha256_bgr": "17d3a23cb124e29c6cba197ffc18694c5be897af4c9f263af315e45eeaec1354"
+    },
+    "lN8uwGVbB1k-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "5559dfd561a322cee3bc7f59f87227e6491a00d3fcf4a3a92a9e0051b67bd8ed"
+    },
+    "mt_0QdeBqsA": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            626,
+            683,
+            952,
+            1002
+          ],
+          "points": "8:6",
+          "quality": 0.74667
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            626,
+            683,
+            952,
+            1002
+          ],
+          "points": "8:6",
+          "quality": 0.74667
+        },
+        "luma": null
+      },
+      "sha256_bgr": "d330aaee685d90c6217e300b4fe1e71ff473c58efade712c7cf6d471d18dd707"
+    },
+    "mt_0QdeBqsA-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            626,
+            684,
+            952,
+            1002
+          ],
+          "points": "3:2",
+          "quality": 0.9313
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            626,
+            684,
+            952,
+            1002
+          ],
+          "points": "3:2",
+          "quality": 0.9313
+        },
+        "luma": null
+      },
+      "sha256_bgr": "46ffd9c07838b21e6c88937b1351f6a4836400f05da464603056d227364d42da"
+    },
+    "mt_0QdeBqsA-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "7c6fe633253a4bb684a322e2fdc380796f4fd3a89065580108b77e07d1ba82a1"
+    },
+    "owyxigS8Vco": {
+      "predictions": {
+        "combined": {
+          "games": "2:1",
+          "geometry": [
+            515,
+            568,
+            958,
+            1008
+          ],
+          "points": "3:8",
+          "quality": 0.98336
+        },
+        "extrema": {
+          "games": "2:1",
+          "geometry": [
+            515,
+            568,
+            958,
+            1008
+          ],
+          "points": "3:8",
+          "quality": 0.98336
+        },
+        "luma": {
+          "games": "2:1",
+          "geometry": [
+            515,
+            568,
+            958,
+            1008
+          ],
+          "points": "3:8",
+          "quality": 0.98063
+        }
+      },
+      "sha256_bgr": "69e675cf61c30d738562e32ba1ff751aae114dd6d92db8960efac707cd406e30"
+    },
+    "owyxigS8Vco-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            514,
+            574,
+            958,
+            1008
+          ],
+          "points": "9:10",
+          "quality": 0.96791
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            514,
+            574,
+            958,
+            1008
+          ],
+          "points": "9:10",
+          "quality": 0.95301
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            514,
+            574,
+            958,
+            1008
+          ],
+          "points": "9:10",
+          "quality": 0.96791
+        }
+      },
+      "sha256_bgr": "d46d9a1cb6f43175da149af804a5412e48e584db688c9c2bb2b8ed1e15277355"
+    },
+    "owyxigS8Vco-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "ddeffa37c47db747f13591e8b81a7cac9f730b3f6c3ff94b3ddc4de0c65d3060"
+    },
+    "tSINU_6au8s": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            360,
+            407,
+            938,
+            976
+          ],
+          "points": "8:7",
+          "quality": 0.98246
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            360,
+            407,
+            938,
+            976
+          ],
+          "points": "8:7",
+          "quality": 0.98246
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            360,
+            406,
+            938,
+            976
+          ],
+          "points": "8:7",
+          "quality": 0.98116
+        }
+      },
+      "sha256_bgr": "cc0897522c924ccc160b894cab70efeae9df0cb5c41b0e80a2cc749cdc140d2f"
+    },
+    "tSINU_6au8s-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:0",
+          "geometry": [
+            362,
+            407,
+            938,
+            976
+          ],
+          "points": "8:7",
+          "quality": 0.80153
+        },
+        "extrema": {
+          "games": "1:0",
+          "geometry": [
+            362,
+            407,
+            938,
+            976
+          ],
+          "points": "8:7",
+          "quality": 0.80153
+        },
+        "luma": {
+          "games": "1:0",
+          "geometry": [
+            360,
+            406,
+            938,
+            976
+          ],
+          "points": "8:7",
+          "quality": 0.7735
+        }
+      },
+      "sha256_bgr": "2548a6c2f19b58595fd68d3d778acedc9bd7f682395a108beaed6677163c1095"
+    },
+    "tSINU_6au8s-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "8ddafa40626396cf60fd2c3b2be1c61f109eede1e14d9fcfc2d8e35a5d7b1476"
+    },
+    "uNqHlkYpIc8": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            514,
+            565,
+            935,
+            974
+          ],
+          "points": "8:7",
+          "quality": 0.98266
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            514,
+            565,
+            935,
+            974
+          ],
+          "points": "8:7",
+          "quality": 0.98266
+        },
+        "luma": null
+      },
+      "sha256_bgr": "8fba117c4f3b56b22cc76d7388bc00e7b1844fd2e495f0ab90a78a6bb663a5c2"
+    },
+    "uNqHlkYpIc8-0": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            514,
+            564,
+            936,
+            974
+          ],
+          "points": "5:4",
+          "quality": 0.98853
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            514,
+            564,
+            936,
+            974
+          ],
+          "points": "5:4",
+          "quality": 0.98853
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            514,
+            564,
+            936,
+            974
+          ],
+          "points": "5:4",
+          "quality": 0.98778
+        }
+      },
+      "sha256_bgr": "cba34ba7bf1f00bb5cd0874f6a4a38f54dfd29a6fc40ae8d1586829b9cbe77f2"
+    },
+    "uNqHlkYpIc8-1": {
+      "predictions": {
+        "combined": {
+          "games": "1:3",
+          "geometry": [
+            515,
+            564,
+            936,
+            974
+          ],
+          "points": "4:6",
+          "quality": 0.99181
+        },
+        "extrema": {
+          "games": "1:3",
+          "geometry": [
+            515,
+            564,
+            936,
+            974
+          ],
+          "points": "4:6",
+          "quality": 0.99181
+        },
+        "luma": {
+          "games": "1:3",
+          "geometry": [
+            515,
+            564,
+            936,
+            974
+          ],
+          "points": "4:6",
+          "quality": 0.98218
+        }
+      },
+      "sha256_bgr": "84bd745de29a9af2fc9f9b3c64261f109368caf32e5e81240c20ed3d99f72f6a"
+    },
+    "wskM9gPxPaU": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            451,
+            508,
+            953,
+            1002
+          ],
+          "points": "3:4",
+          "quality": 0.98362
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            451,
+            508,
+            953,
+            1002
+          ],
+          "points": "3:4",
+          "quality": 0.98362
+        },
+        "luma": null
+      },
+      "sha256_bgr": "edd0a2a0f5e3555e4c318c776a8d4be109d4adef2cdd7df074f58e69ee3e3a5c"
+    },
+    "wskM9gPxPaU-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "754dca7e5fee10d78165ca6fff4e0ca7dcd60984eea0e66e56b575ac411e2571"
+    },
+    "wskM9gPxPaU-1": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            451,
+            508,
+            953,
+            1002
+          ],
+          "points": "8:5",
+          "quality": 0.97844
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            451,
+            508,
+            953,
+            1002
+          ],
+          "points": "8:5",
+          "quality": 0.97844
+        },
+        "luma": null
+      },
+      "sha256_bgr": "94dc923635ab282e741f32a7f7fec017c6f38a2dc9b3f99255d53eb13e553c86"
+    },
+    "yH5utxpY5s8": {
+      "predictions": {
+        "combined": {
+          "games": "0:1",
+          "geometry": [
+            548,
+            614,
+            900,
+            948
+          ],
+          "points": "7:7",
+          "quality": 0.91046
+        },
+        "extrema": {
+          "games": "0:1",
+          "geometry": [
+            548,
+            614,
+            900,
+            948
+          ],
+          "points": "7:7",
+          "quality": 0.91046
+        },
+        "luma": null
+      },
+      "sha256_bgr": "88f8e9852ba87c3e88da4ccb22ed64604964e3b06d9cd0854ac39b6005ad88ec"
+    },
+    "yH5utxpY5s8-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:1",
+          "geometry": [
+            548,
+            613,
+            900,
+            948
+          ],
+          "points": "8:8",
+          "quality": 0.90214
+        },
+        "extrema": {
+          "games": "0:1",
+          "geometry": [
+            548,
+            613,
+            900,
+            948
+          ],
+          "points": "8:8",
+          "quality": 0.90214
+        },
+        "luma": null
+      },
+      "sha256_bgr": "bae869af52a8288537c25477ea64b283a8055250ac0425899f7ed914aba6695a"
+    },
+    "yH5utxpY5s8-1": {
+      "predictions": {
+        "combined": {
+          "games": "2:2",
+          "geometry": [
+            548,
+            613,
+            900,
+            948
+          ],
+          "points": "3:3",
+          "quality": 0.98442
+        },
+        "extrema": {
+          "games": "2:2",
+          "geometry": [
+            548,
+            613,
+            900,
+            948
+          ],
+          "points": "3:3",
+          "quality": 0.98442
+        },
+        "luma": null
+      },
+      "sha256_bgr": "b1a8ca1844db8c5d27c1467f3a4d7e35372d52e6075f9f31196835753869418b"
+    },
+    "yiqFxDx2WW4": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            694,
+            742,
+            78,
+            126
+          ],
+          "points": "14:15",
+          "quality": 0.97002
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            694,
+            742,
+            78,
+            126
+          ],
+          "points": "14:15",
+          "quality": 0.97002
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            694,
+            742,
+            78,
+            125
+          ],
+          "points": "14:15",
+          "quality": 0.96528
+        }
+      },
+      "sha256_bgr": "667cfee2ec58d58e2140bfe9c4b51961d780989d4d7b8cbaa7f5560825f2a8be"
+    },
+    "yiqFxDx2WW4-0": {
+      "predictions": {
+        "combined": {
+          "games": "0:0",
+          "geometry": [
+            694,
+            750,
+            78,
+            126
+          ],
+          "points": "2:0",
+          "quality": 0.97407
+        },
+        "extrema": {
+          "games": "0:0",
+          "geometry": [
+            694,
+            750,
+            78,
+            126
+          ],
+          "points": "2:0",
+          "quality": 0.97407
+        },
+        "luma": {
+          "games": "0:0",
+          "geometry": [
+            694,
+            750,
+            78,
+            125
+          ],
+          "points": "2:0",
+          "quality": 0.97115
+        }
+      },
+      "sha256_bgr": "3766d7c41e76755d3f56c07550981154fc36882149b819eba93588223c3128a1"
+    },
+    "yiqFxDx2WW4-1": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "f99644151399d5635ebe3fed7b2c823488779ad5209dc15f2c92b8a360f10d7a"
+    },
+    "z68RC6WzroA": {
+      "predictions": {
+        "combined": {
+          "games": "1:1",
+          "geometry": [
+            446,
+            500,
+            954,
+            1002
+          ],
+          "points": "10:7",
+          "quality": 0.98871
+        },
+        "extrema": {
+          "games": "1:1",
+          "geometry": [
+            446,
+            500,
+            954,
+            1002
+          ],
+          "points": "10:7",
+          "quality": 0.98871
+        },
+        "luma": {
+          "games": "1:1",
+          "geometry": [
+            446,
+            500,
+            954,
+            1003
+          ],
+          "points": "10:7",
+          "quality": 0.98777
+        }
+      },
+      "sha256_bgr": "682890c8ceef1fda3c512564d80b9aa706051990c0c6bcb7b2e23cf3647250f5"
+    },
+    "z68RC6WzroA-0": {
+      "predictions": {
+        "combined": null,
+        "extrema": null,
+        "luma": null
+      },
+      "sha256_bgr": "b586fa2d7561aae289551dbce8d5f1b3bac3885bee9ee7ebb45379922fcafae5"
+    },
+    "z68RC6WzroA-1": {
+      "predictions": {
+        "combined": {
+          "games": "2:1",
+          "geometry": [
+            447,
+            504,
+            954,
+            1002
+          ],
+          "points": "4:3",
+          "quality": 0.99252
+        },
+        "extrema": {
+          "games": "2:1",
+          "geometry": [
+            447,
+            504,
+            954,
+            1002
+          ],
+          "points": "4:3",
+          "quality": 0.99252
+        },
+        "luma": {
+          "games": "2:1",
+          "geometry": [
+            447,
+            504,
+            954,
+            1003
+          ],
+          "points": "4:3",
+          "quality": 0.99064
+        }
+      },
+      "sha256_bgr": "07cfa94b7118a9ad1e3de063edfaea42f2852d389aebe046981bbb20c5a362be"
+    }
+  },
+  "models": {
+    "ch_PP-OCRv4_det_infer.onnx": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+    "ch_PP-OCRv4_rec_infer.onnx": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+    "ch_ppocr_mobile_v2.0_cls_infer.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+  }
+}

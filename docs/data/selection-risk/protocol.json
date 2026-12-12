@@ -1,0 +1,38 @@
+{
+  "settings": {
+    "top_k": 200,
+    "nearby_seconds": 9,
+    "protect_top_m": 100,
+    "min_duration_s": 0.5,
+    "fragment_gap_s": 1,
+    "score_confidence": 0.8,
+    "edge_window_s": 60,
+    "score_filter": true,
+    "lookback_s": 4.5
+  },
+  "missing_lengths": [
+    1,
+    2,
+    4
+  ],
+  "stale_lengths": [
+    1,
+    2,
+    4,
+    "tail"
+  ],
+  "context_depths": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "sha256": {
+    "docs/data/artifacts.json": "cb876ba23cc6fea3cd6f39c9798dce553fbf8f51fc6e6b01b7c7ad2212ec1808",
+    "services/algorithm/vendor/ftt/code/postprocess_rallies.py": "8417058372cb79fbe4e9993185e25b367aaadd5f1df371576692b775fc479ad3",
+    "services/algorithm/vendor/ftt/code/ftt_score_rules.py": "38eb54de4861ec564e5a42bb640aa6497ba3979881b8889fb7a9f617bb8752da",
+    "scripts/experiments/evaluate_grid.py": "0b9c287a0065a995d8c916ce33f91b7f9338eb1c2a37f30d7a77f13ee653ea69",
+    "scripts/experiments/score_ablation.py": "49d3a1055f1d57e19ab5dfb2ca8d39be2bd002871a69a64e4d78a090d55364bd",
+    "scripts/experiments/selection_risk.py": "908c8093aa610bb41602f99551672f8eb6468e4277eebce855a6a7af624e7dde"
+  }
+}

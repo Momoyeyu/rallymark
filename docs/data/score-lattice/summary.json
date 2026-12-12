@@ -1,0 +1,189 @@
+{
+  "natural": {
+    "auto": {
+      "abstained": 25,
+      "both_correct": 6,
+      "both_reported": 6,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 16,
+      "points_wrong": 4,
+      "readable": 45
+    },
+    "auto_ungated": {
+      "abstained": 17,
+      "both_correct": 12,
+      "both_reported": 12,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 22,
+      "points_wrong": 6,
+      "readable": 45
+    },
+    "centered": {
+      "abstained": 27,
+      "both_correct": 8,
+      "both_reported": 8,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 18,
+      "points_wrong": 0,
+      "readable": 45
+    },
+    "centered_ungated": {
+      "abstained": 1,
+      "both_correct": 21,
+      "both_reported": 23,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 40,
+      "points_wrong": 4,
+      "readable": 45
+    },
+    "combined": {
+      "abstained": 12,
+      "both_correct": 33,
+      "both_reported": 33,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 33,
+      "points_wrong": 0,
+      "readable": 45
+    },
+    "extrema": {
+      "abstained": 12,
+      "both_correct": 33,
+      "both_reported": 33,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 33,
+      "points_wrong": 0,
+      "readable": 45
+    },
+    "fixed": {
+      "abstained": 45,
+      "both_correct": 0,
+      "both_reported": 0,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 0,
+      "points_wrong": 0,
+      "readable": 45
+    },
+    "luma": {
+      "abstained": 20,
+      "both_correct": 25,
+      "both_reported": 25,
+      "false_read": 0,
+      "no_board": 17,
+      "points_correct": 25,
+      "points_wrong": 0,
+      "readable": 45
+    }
+  },
+  "paired_natural": {
+    "bootstrap_95": [
+      0.43478,
+      0.7619
+    ],
+    "joint_delta_by_match": {
+      "37tr9lUgn6Q": 1,
+      "4K-FzG11g3s": 0,
+      "4jrrJFO2wu0": 0,
+      "F5H-Eq_Kcxw": 0,
+      "GfaSz4TKlpc": 0,
+      "I5h-9DZjfM0": 1,
+      "IonHgwnbPus": 2,
+      "IvyvgK22iCY": 2,
+      "KCGdLksBH7s": 2,
+      "NECm7JgWuIk": 1,
+      "SHv7kDrhobw": 0,
+      "TfzHkO7XtC0": 1,
+      "UXCBIC-J7Mk": 1,
+      "VjTICZY_D7Q": 2,
+      "W0aHdOKKg4s": 2,
+      "YPkbxIDKIHI": 0,
+      "iqyvRo-0tfI": 1,
+      "iyh1vhFtRE4": 0,
+      "kBQ0tBEzdtk": 0,
+      "lN8uwGVbB1k": 1,
+      "mt_0QdeBqsA": 1,
+      "owyxigS8Vco": 1,
+      "tSINU_6au8s": 1,
+      "uNqHlkYpIc8": 2,
+      "wskM9gPxPaU": 1,
+      "yH5utxpY5s8": 2,
+      "yiqFxDx2WW4": 1,
+      "z68RC6WzroA": 1
+    },
+    "readable_matches": 28,
+    "resamples": 10000,
+    "seed": 20261212
+  },
+  "qa": {
+    "auto": {
+      "abstained": 19,
+      "both_correct": 5,
+      "both_reported": 5,
+      "points_correct": 10,
+      "points_wrong": 2,
+      "readable": 31
+    },
+    "auto_ungated": {
+      "abstained": 15,
+      "both_correct": 9,
+      "both_reported": 9,
+      "points_correct": 14,
+      "points_wrong": 2,
+      "readable": 31
+    },
+    "centered": {
+      "abstained": 19,
+      "both_correct": 6,
+      "both_reported": 6,
+      "points_correct": 12,
+      "points_wrong": 0,
+      "readable": 31
+    },
+    "centered_ungated": {
+      "abstained": 1,
+      "both_correct": 19,
+      "both_reported": 19,
+      "points_correct": 30,
+      "points_wrong": 0,
+      "readable": 31
+    },
+    "combined": {
+      "abstained": 5,
+      "both_correct": 26,
+      "both_reported": 26,
+      "points_correct": 26,
+      "points_wrong": 0,
+      "readable": 31
+    },
+    "extrema": {
+      "abstained": 7,
+      "both_correct": 24,
+      "both_reported": 24,
+      "points_correct": 24,
+      "points_wrong": 0,
+      "readable": 31
+    },
+    "fixed": {
+      "abstained": 31,
+      "both_correct": 0,
+      "both_reported": 0,
+      "points_correct": 0,
+      "points_wrong": 0,
+      "readable": 31
+    },
+    "luma": {
+      "abstained": 12,
+      "both_correct": 19,
+      "both_reported": 19,
+      "points_correct": 19,
+      "points_wrong": 0,
+      "readable": 31
+    }
+  }
+}

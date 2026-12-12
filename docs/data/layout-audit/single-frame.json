@@ -1,0 +1,5996 @@
+{
+  "environment": {
+    "reader": "36262bbada84355b18124a5aabd880c515897ace5b14caf91af1fe9a9443bccf",
+    "rules": "38eb54de4861ec564e5a42bb640aa6497ba3979881b8889fb7a9f617bb8752da",
+    "game_parser": "e2b33c5fd65a8f0bdf335d0946ffb86c3c74fdbb5db022ddefa1167298cceca9",
+    "models": {
+      "ch_PP-OCRv4_det_infer.onnx": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+      "ch_PP-OCRv4_rec_infer.onnx": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+      "ch_ppocr_mobile_v2.0_cls_infer.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+    },
+    "packages": {
+      "onnx": "1.17.0",
+      "onnxruntime": "1.20.1",
+      "rapidocr-onnxruntime": "1.4.4",
+      "numpy": "1.26.4"
+    },
+    "opencv": "4.11.0"
+  },
+  "observations": {
+    "yiqFxDx2WW4": {
+      "time_s": 1147.95,
+      "frame_sha256_bgr": "667cfee2ec58d58e2140bfe9c4b51961d780989d4d7b8cbaa7f5560825f2a8be",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            14,
+            15
+          ],
+          "ocr_confidence": 0.9973,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.9935,
+          "point_digits": [
+            14,
+            13
+          ],
+          "point_digits_confidence": 0.4241,
+          "points_read": "14:15",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "yiqFxDx2WW4-0": {
+      "time_s": 465.991,
+      "frame_sha256_bgr": "3766d7c41e76755d3f56c07550981154fc36882149b819eba93588223c3128a1",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            7,
+            0
+          ],
+          "ocr_confidence": 0.7648,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.9927,
+          "points_read": "7:0",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "yiqFxDx2WW4-1": {
+      "time_s": 3135.55,
+      "frame_sha256_bgr": "f99644151399d5635ebe3fed7b2c823488779ad5209dc15f2c92b8a360f10d7a",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "TfzHkO7XtC0": {
+      "time_s": 2487.85,
+      "frame_sha256_bgr": "dfe719ccaf84e8e9030b0cff3aae4f89d2df6419006ad50bf9cb4aeebe998d65",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            2,
+            5
+          ],
+          "ocr_confidence": 0.9945,
+          "points_read": "2:5",
+          "games_read": null
+        }
+      }
+    },
+    "TfzHkO7XtC0-0": {
+      "time_s": 206.314,
+      "frame_sha256_bgr": "6c3c542f53b991edfbbb63e5dadf57f24d70ca6c87ead385e9313752ea90d8a7",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            1,
+            1
+          ],
+          "ocr_confidence": 0.9912,
+          "point_digits": [
+            1,
+            1
+          ],
+          "point_digits_confidence": 0.8525,
+          "points_read": "1:1",
+          "games_read": null
+        }
+      }
+    },
+    "TfzHkO7XtC0-1": {
+      "time_s": 1849.363,
+      "frame_sha256_bgr": "4dd31494cae64711efddbe69b8a23bdf0a288b99621d3412c489cce552fefc0e",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "F5H-Eq_Kcxw": {
+      "time_s": 211.64,
+      "frame_sha256_bgr": "6b896f6a3efd1062e6a56f097c9e38775af6ca71eb9c702dad0f63d683fdfae7",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9887,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.9943,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9992,
+          "points_read": "3:3",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "F5H-Eq_Kcxw-0": {
+      "time_s": 940.337,
+      "frame_sha256_bgr": "6d126ffa14cb9f05997c14537f45aa35d97d7d64658051d21d485a77ab71cf68",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            5,
+            2
+          ],
+          "ocr_confidence": 0.9914,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.996,
+          "point_digits": [
+            5,
+            2
+          ],
+          "point_digits_confidence": 0.9995,
+          "points_read": "5:2",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "F5H-Eq_Kcxw-1": {
+      "time_s": 2172.828,
+      "frame_sha256_bgr": "35ff6d2d7669795e1650be4c99ef618a23ebb3b26ec94ed1b224737af74f1f34",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "kBQ0tBEzdtk": {
+      "time_s": 405.59,
+      "frame_sha256_bgr": "e42bce3d50bd47f1b7549d3053eeb8456a2c1d643191daa30ff4e42ddfcb9621",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            10,
+            8
+          ],
+          "ocr_confidence": 0.9976,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.9942,
+          "point_digits": [
+            10,
+            8
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:8",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "kBQ0tBEzdtk-0": {
+      "time_s": 1348.884,
+      "frame_sha256_bgr": "53735f02175537961edf2a4591cd0a8f3cfd90740375012d2e08172f603eea24",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            9,
+            8
+          ],
+          "ocr_confidence": 0.9918,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "point_digits": [
+            9,
+            8
+          ],
+          "point_digits_confidence": 0.9994,
+          "points_read": "9:8",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "kBQ0tBEzdtk-1": {
+      "time_s": 3740.96,
+      "frame_sha256_bgr": "c425898b7f63dd03c388d7ac8ae74b353106a7425249022681fe6b4922329c39",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            2
+          ],
+          "ocr_confidence": 0.9913,
+          "game_wins": [
+            3,
+            3
+          ],
+          "game_wins_confidence": 0.9989,
+          "point_digits": [
+            3,
+            2
+          ],
+          "point_digits_confidence": 0.9992,
+          "points_read": "3:2",
+          "games_read": "3:3"
+        }
+      }
+    },
+    "owyxigS8Vco": {
+      "time_s": 2532.57,
+      "frame_sha256_bgr": "69e675cf61c30d738562e32ba1ff751aae114dd6d92db8960efac707cd406e30",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.028004,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.028004,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.028004,
+          "score": [
+            3,
+            8
+          ],
+          "ocr_confidence": 0.9986,
+          "game_wins": [
+            2,
+            1
+          ],
+          "game_wins_confidence": 0.9999,
+          "point_digits": [
+            3,
+            8
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "3:8",
+          "games_read": "2:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.019067,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.019067,
+          "score": [
+            3,
+            8
+          ],
+          "ocr_confidence": 0.9987,
+          "game_wins": [
+            2,
+            1
+          ],
+          "game_wins_confidence": 0.9998,
+          "point_digits": [
+            3,
+            8
+          ],
+          "point_digits_confidence": 0.9994,
+          "points_read": "3:8",
+          "games_read": "2:1"
+        }
+      }
+    },
+    "owyxigS8Vco-0": {
+      "time_s": 916.142,
+      "frame_sha256_bgr": "d46d9a1cb6f43175da149af804a5412e48e584db688c9c2bb2b8ed1e15277355",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            9,
+            10
+          ],
+          "ocr_confidence": 0.9963,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.9937,
+          "point_digits": [
+            9,
+            10
+          ],
+          "point_digits_confidence": 0.9997,
+          "points_read": "9:10",
+          "games_read": "0:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            9,
+            10
+          ],
+          "ocr_confidence": 0.9966,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.9951,
+          "point_digits": [
+            9,
+            10
+          ],
+          "point_digits_confidence": 0.9998,
+          "points_read": "9:10",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "owyxigS8Vco-1": {
+      "time_s": 5007.218,
+      "frame_sha256_bgr": "ddeffa37c47db747f13591e8b81a7cac9f730b3f6c3ff94b3ddc4de0c65d3060",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "tSINU_6au8s": {
+      "time_s": 1811.35,
+      "frame_sha256_bgr": "cc0897522c924ccc160b894cab70efeae9df0cb5c41b0e80a2cc749cdc140d2f",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            8,
+            7
+          ],
+          "ocr_confidence": 0.9954,
+          "point_digits": [
+            8,
+            7
+          ],
+          "point_digits_confidence": 0.7705,
+          "points_read": "8:7",
+          "games_read": null
+        }
+      }
+    },
+    "tSINU_6au8s-0": {
+      "time_s": 1078.706,
+      "frame_sha256_bgr": "2548a6c2f19b58595fd68d3d778acedc9bd7f682395a108beaed6677163c1095",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.000596,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.000596,
+          "score": [
+            8,
+            7
+          ],
+          "ocr_confidence": 0.9946,
+          "point_digits": [
+            8,
+            7
+          ],
+          "point_digits_confidence": 0.6548,
+          "points_read": "8:7",
+          "games_read": null
+        }
+      }
+    },
+    "tSINU_6au8s-1": {
+      "time_s": 2261.085,
+      "frame_sha256_bgr": "8ddafa40626396cf60fd2c3b2be1c61f109eede1e14d9fcfc2d8e35a5d7b1476",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "SHv7kDrhobw": {
+      "time_s": 1419.26,
+      "frame_sha256_bgr": "b679b1d66b0225421a095d96e185afbdd4eb178f8aeefb48ebd49fab9e12b753",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.966832,
+          "score": [
+            10,
+            11
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9994,
+          "point_digits": [
+            10,
+            11
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:11",
+          "games_read": "1:1"
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.966832,
+          "score": [
+            10,
+            11
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9994,
+          "point_digits": [
+            10,
+            11
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:11",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.951142,
+          "score": [
+            10,
+            11
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9994,
+          "point_digits": [
+            10,
+            11
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:11",
+          "games_read": "1:1"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.951142,
+          "score": [
+            10,
+            11
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9994,
+          "point_digits": [
+            10,
+            11
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:11",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "SHv7kDrhobw-0": {
+      "time_s": 977.672,
+      "frame_sha256_bgr": "1461a8daa7de670b754240f703b6be5802ec4ce7d219220d56f91b63f77993b0",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.966832,
+          "score": [
+            4,
+            2
+          ],
+          "ocr_confidence": 0.999,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9959,
+          "point_digits": [
+            4,
+            2
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "4:2",
+          "games_read": "1:1"
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.966832,
+          "score": [
+            4,
+            2
+          ],
+          "ocr_confidence": 0.999,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9959,
+          "point_digits": [
+            4,
+            2
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "4:2",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.954518,
+          "score": [
+            4,
+            2
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9959,
+          "point_digits": [
+            4,
+            2
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "4:2",
+          "games_read": "1:1"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.954518,
+          "score": [
+            4,
+            2
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9959,
+          "point_digits": [
+            4,
+            2
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "4:2",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "SHv7kDrhobw-1": {
+      "time_s": 2833.89,
+      "frame_sha256_bgr": "29172ee11f0fc8d6ab9e17c1e5b3ed30c7c5adbac9c789e3cbca966b8bb4271d",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "VjTICZY_D7Q": {
+      "time_s": 815.68,
+      "frame_sha256_bgr": "b60dd52c93839faa5257aa782aef70564fb968199d15eb0572d5105b1d5c0f9a",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.939424,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.999,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8267,
+          "points_read": "7:4",
+          "games_read": "1:0"
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.939424,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.999,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8267,
+          "points_read": "7:4",
+          "games_read": "1:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.928302,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.999,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8267,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.9991,
+          "points_read": "7:4",
+          "games_read": "1:0"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.928302,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.999,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8267,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.9991,
+          "points_read": "7:4",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "VjTICZY_D7Q-0": {
+      "time_s": 812.528,
+      "frame_sha256_bgr": "684877180ab8884edd5c34d16cbd5094c0da8fc29ff2e7e18c0abdc8fc0b6403",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.942403,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.9992,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.6448,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.9993,
+          "points_read": "7:4",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.942403,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.9992,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.6448,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.9993,
+          "points_read": "7:4",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.942403,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.9992,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.6448,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.9993,
+          "points_read": "7:4",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.942403,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.9992,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.6448,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.9993,
+          "points_read": "7:4",
+          "games_read": null
+        }
+      }
+    },
+    "VjTICZY_D7Q-1": {
+      "time_s": 1485.314,
+      "frame_sha256_bgr": "6bac55144ebd34963af1ce3cb36427795fef69645de24f4f48421d09d4cb3c63",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.926713,
+          "score": [
+            8,
+            0
+          ],
+          "ocr_confidence": 0.5787,
+          "game_wins": [
+            3,
+            0
+          ],
+          "game_wins_confidence": 0.7294,
+          "point_digits": [
+            8,
+            0
+          ],
+          "point_digits_confidence": 0.8502,
+          "points_read": "8:0",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.926713,
+          "score": [
+            8,
+            0
+          ],
+          "ocr_confidence": 0.5787,
+          "game_wins": [
+            3,
+            0
+          ],
+          "game_wins_confidence": 0.7294,
+          "point_digits": [
+            8,
+            0
+          ],
+          "point_digits_confidence": 0.8502,
+          "points_read": "8:0",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.925919,
+          "score": [
+            8,
+            0
+          ],
+          "ocr_confidence": 0.5286,
+          "game_wins": [
+            3,
+            0
+          ],
+          "game_wins_confidence": 0.7294,
+          "point_digits": [
+            8,
+            0
+          ],
+          "point_digits_confidence": 0.8502,
+          "points_read": "8:0",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.925919,
+          "score": [
+            8,
+            0
+          ],
+          "ocr_confidence": 0.5286,
+          "game_wins": [
+            3,
+            0
+          ],
+          "game_wins_confidence": 0.7294,
+          "point_digits": [
+            8,
+            0
+          ],
+          "point_digits_confidence": 0.8502,
+          "points_read": "8:0",
+          "games_read": null
+        }
+      }
+    },
+    "YPkbxIDKIHI": {
+      "time_s": 643.56,
+      "frame_sha256_bgr": "a6e83c81f41fa80984f5ca262d46f2994a22a4ad85733ec496cf6d6a1f7d9c96",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.071897,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.965839,
+          "score": [
+            4,
+            6
+          ],
+          "ocr_confidence": 0.9832,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            4,
+            6
+          ],
+          "point_digits_confidence": 0.997,
+          "points_read": "4:6",
+          "games_read": "1:1"
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.965839,
+          "score": [
+            4,
+            6
+          ],
+          "ocr_confidence": 0.9832,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            4,
+            6
+          ],
+          "point_digits_confidence": 0.997,
+          "points_read": "4:6",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.954717,
+          "score": [
+            4,
+            6
+          ],
+          "ocr_confidence": 0.9821,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            4,
+            6
+          ],
+          "point_digits_confidence": 0.997,
+          "points_read": "4:6",
+          "games_read": "1:1"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.954717,
+          "score": [
+            4,
+            6
+          ],
+          "ocr_confidence": 0.9821,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            4,
+            6
+          ],
+          "point_digits_confidence": 0.997,
+          "points_read": "4:6",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "YPkbxIDKIHI-0": {
+      "time_s": 472.498,
+      "frame_sha256_bgr": "f368feaa9fadf400a057406017c9eb91eeb12073cc9329a8c9c42747a2fd39d9",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.06713,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.967428,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.6768,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.8791,
+          "points_read": "1:0",
+          "games_read": "1:1"
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.967428,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.6768,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.8791,
+          "points_read": "1:0",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.957299,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.7685,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.8791,
+          "points_read": "1:0",
+          "games_read": "1:1"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.957299,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.7685,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.8791,
+          "points_read": "1:0",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "YPkbxIDKIHI-1": {
+      "time_s": 817.635,
+      "frame_sha256_bgr": "624dad79c41513d23d082b9ecec7ff03769de9705f3e6f4aaad4c8aca334beae",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.115789,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.115988,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.115988,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.115789,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.115789,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "wskM9gPxPaU": {
+      "time_s": 1326.6,
+      "frame_sha256_bgr": "edd0a2a0f5e3555e4c318c776a8d4be109d4adef2cdd7df074f58e69ee3e3a5c",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "game_wins": [
+            3,
+            1
+          ],
+          "game_wins_confidence": 0.9416,
+          "points_read": null,
+          "games_read": "3:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            4
+          ],
+          "ocr_confidence": 0.9975,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9987,
+          "point_digits": [
+            3,
+            4
+          ],
+          "point_digits_confidence": 0.9988,
+          "points_read": "3:4",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "wskM9gPxPaU-0": {
+      "time_s": 746.49,
+      "frame_sha256_bgr": "754dca7e5fee10d78165ca6fff4e0ca7dcd60984eea0e66e56b575ac411e2571",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "wskM9gPxPaU-1": {
+      "time_s": 1511.834,
+      "frame_sha256_bgr": "94dc923635ab282e741f32a7f7fec017c6f38a2dc9b3f99255d53eb13e553c86",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "game_wins": [
+            3,
+            3
+          ],
+          "game_wins_confidence": 0.8416,
+          "points_read": null,
+          "games_read": "3:3"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            8,
+            5
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9997,
+          "point_digits": [
+            8,
+            5
+          ],
+          "point_digits_confidence": 0.8293,
+          "points_read": "8:5",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "4K-FzG11g3s": {
+      "time_s": 847.57,
+      "frame_sha256_bgr": "8f33e53c479d2800ecad99f6fef362a51cf867ad1bb20583baaa8ec3b145482b",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.940218,
+          "score": [
+            9,
+            8
+          ],
+          "ocr_confidence": 0.9973,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8144,
+          "point_digits": [
+            9,
+            8
+          ],
+          "point_digits_confidence": 0.9987,
+          "points_read": "9:8",
+          "games_read": "1:0"
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.940218,
+          "score": [
+            9,
+            8
+          ],
+          "ocr_confidence": 0.9973,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8144,
+          "point_digits": [
+            9,
+            8
+          ],
+          "point_digits_confidence": 0.9987,
+          "points_read": "9:8",
+          "games_read": "1:0"
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.951738,
+          "score": [
+            9,
+            8
+          ],
+          "ocr_confidence": 0.997,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8121,
+          "point_digits": [
+            9,
+            8
+          ],
+          "point_digits_confidence": 0.9987,
+          "points_read": "9:8",
+          "games_read": "1:0"
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.951738,
+          "score": [
+            9,
+            8
+          ],
+          "ocr_confidence": 0.997,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.8121,
+          "point_digits": [
+            9,
+            8
+          ],
+          "point_digits_confidence": 0.9987,
+          "points_read": "9:8",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "4K-FzG11g3s-0": {
+      "time_s": 391.237,
+      "frame_sha256_bgr": "a10fd2586ca4ae29428b249f5527253eac8a744e668151d26c973d196e4c50ea",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.928898,
+          "score": [
+            10,
+            10
+          ],
+          "ocr_confidence": 0.9996,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.7642,
+          "point_digits": [
+            10,
+            10
+          ],
+          "point_digits_confidence": 0.9622,
+          "points_read": "10:10",
+          "games_read": "0:0"
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.928898,
+          "score": [
+            10,
+            10
+          ],
+          "ocr_confidence": 0.9996,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.7642,
+          "point_digits": [
+            10,
+            10
+          ],
+          "point_digits_confidence": 0.9622,
+          "points_read": "10:10",
+          "games_read": "0:0"
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.91718,
+          "score": [
+            10,
+            10
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.7642,
+          "point_digits": [
+            10,
+            10
+          ],
+          "point_digits_confidence": 0.9622,
+          "points_read": "10:10",
+          "games_read": "0:0"
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.91718,
+          "score": [
+            10,
+            10
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.7642,
+          "point_digits": [
+            10,
+            10
+          ],
+          "point_digits_confidence": 0.9622,
+          "points_read": "10:10",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "4K-FzG11g3s-1": {
+      "time_s": 1134.896,
+      "frame_sha256_bgr": "e5cda104accba9b5309f1f92ce293065093b66eb8cb61bdf2f861e865150beb0",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.963654,
+          "score": [
+            2,
+            8
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "points_read": "2:8",
+          "games_read": "1:1"
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.963654,
+          "score": [
+            2,
+            8
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "points_read": "2:8",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.964647,
+          "score": [
+            2,
+            8
+          ],
+          "ocr_confidence": 0.9991,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "points_read": "2:8",
+          "games_read": "1:1"
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.964647,
+          "score": [
+            2,
+            8
+          ],
+          "ocr_confidence": 0.9991,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9996,
+          "points_read": "2:8",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "37tr9lUgn6Q": {
+      "time_s": 868.04,
+      "frame_sha256_bgr": "060604a3a8853d52d64a1658c55d624aba6268f4328777accf4c1735d44895c7",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9983,
+          "game_wins": [
+            2,
+            0
+          ],
+          "game_wins_confidence": 0.8934,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9992,
+          "points_read": "3:3",
+          "games_read": "2:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9983,
+          "game_wins": [
+            2,
+            0
+          ],
+          "game_wins_confidence": 0.8934,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9992,
+          "points_read": "3:3",
+          "games_read": "2:0"
+        }
+      }
+    },
+    "37tr9lUgn6Q-0": {
+      "time_s": 311.465,
+      "frame_sha256_bgr": "be2595085fe8ef860daaf6dc3624fb3b466583ee3d138c61b96ab9b1fed590a2",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            9,
+            6
+          ],
+          "ocr_confidence": 0.987,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.8597,
+          "points_read": "9:6",
+          "games_read": "0:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            9,
+            6
+          ],
+          "ocr_confidence": 0.987,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.8597,
+          "point_digits": [
+            9,
+            6
+          ],
+          "point_digits_confidence": 0.9183,
+          "points_read": "9:6",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "37tr9lUgn6Q-1": {
+      "time_s": 969.238,
+      "frame_sha256_bgr": "13db7682baa8a8c99ab28b1abdc65135249a5d92bddc76a2e8a574c8c8acfb0a",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "0HGrR5SzrhM": {
+      "time_s": 1409.45,
+      "frame_sha256_bgr": "da48484ae9058243644dad6cebfcd8b9548aaac6c350e568948e78af89a04425",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "game_wins": [
+            4,
+            7
+          ],
+          "game_wins_confidence": 0.9996,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            4,
+            7
+          ],
+          "ocr_confidence": 0.9989,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            41,
+            7
+          ],
+          "point_digits_confidence": 0.8105,
+          "points_read": "4:7",
+          "games_read": "1:2"
+        }
+      }
+    },
+    "0HGrR5SzrhM-0": {
+      "time_s": 1186.675,
+      "frame_sha256_bgr": "2ac4e6058f0d077508d4d4ed362492331afd1da78dd84dc151a36194a4ea5d6c",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.9998,
+          "points_read": null,
+          "games_read": "1:2"
+        }
+      }
+    },
+    "0HGrR5SzrhM-1": {
+      "time_s": 2711.601,
+      "frame_sha256_bgr": "b4104e98b061c6a1642ab41c8701ac1e46962daa14b6ed517da01f8b67682027",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "mt_0QdeBqsA": {
+      "time_s": 570.08,
+      "frame_sha256_bgr": "d330aaee685d90c6217e300b4fe1e71ff473c58efade712c7cf6d471d18dd707",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            8,
+            6
+          ],
+          "ocr_confidence": 0.9957,
+          "point_digits": [
+            8,
+            6
+          ],
+          "point_digits_confidence": 0.9992,
+          "points_read": "8:6",
+          "games_read": null
+        }
+      }
+    },
+    "mt_0QdeBqsA-0": {
+      "time_s": 372.545,
+      "frame_sha256_bgr": "46ffd9c07838b21e6c88937b1351f6a4836400f05da464603056d227364d42da",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            2
+          ],
+          "ocr_confidence": 0.9989,
+          "point_digits": [
+            3,
+            2
+          ],
+          "point_digits_confidence": 0.9875,
+          "points_read": "3:2",
+          "games_read": null
+        }
+      }
+    },
+    "mt_0QdeBqsA-1": {
+      "time_s": 945.139,
+      "frame_sha256_bgr": "7c6fe633253a4bb684a322e2fdc380796f4fd3a89065580108b77e07d1ba82a1",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            4,
+            8
+          ],
+          "ocr_confidence": 0.9993,
+          "point_digits": [
+            4,
+            8
+          ],
+          "point_digits_confidence": 0.9991,
+          "points_read": "4:8",
+          "games_read": null
+        }
+      }
+    },
+    "4jrrJFO2wu0": {
+      "time_s": 1056.51,
+      "frame_sha256_bgr": "22c21efc0a4bde69c0ee2a1c2b2be795faa3a2b9b33add1f91749ea2e1173dd4",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.968024,
+          "score": [
+            4,
+            9
+          ],
+          "ocr_confidence": 0.9971,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9985,
+          "point_digits": [
+            4,
+            9
+          ],
+          "point_digits_confidence": 0.9998,
+          "points_read": "4:9",
+          "games_read": "1:1"
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.968024,
+          "score": [
+            4,
+            9
+          ],
+          "ocr_confidence": 0.9971,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9985,
+          "point_digits": [
+            4,
+            9
+          ],
+          "point_digits_confidence": 0.9998,
+          "points_read": "4:9",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.957498,
+          "score": [
+            4,
+            9
+          ],
+          "ocr_confidence": 0.9971,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9985,
+          "point_digits": [
+            4,
+            9
+          ],
+          "point_digits_confidence": 0.9998,
+          "points_read": "4:9",
+          "games_read": "1:1"
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.957498,
+          "score": [
+            4,
+            9
+          ],
+          "ocr_confidence": 0.9971,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9985,
+          "point_digits": [
+            4,
+            9
+          ],
+          "point_digits_confidence": 0.9998,
+          "points_read": "4:9",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "4jrrJFO2wu0-0": {
+      "time_s": 334.395,
+      "frame_sha256_bgr": "1beaa06ae77b512ae83d394652cbe4ee874dd1ea9f59246d340d0f18bf989d7d",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.948957,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.9922,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "2:3",
+          "games_read": "0:1"
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.948957,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.9922,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "2:3",
+          "games_read": "0:1"
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.944389,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.9922,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "2:3",
+          "games_read": "0:1"
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.944389,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.9922,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "2:3",
+          "games_read": "0:1"
+        }
+      }
+    },
+    "4jrrJFO2wu0-1": {
+      "time_s": 1391.058,
+      "frame_sha256_bgr": "9e1714578f9ec3fc30d78de45fa1b083e887ba74883b3afacbc448cb3243fb63",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.950348,
+          "score": [
+            6,
+            7
+          ],
+          "ocr_confidence": 0.9981,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            6,
+            7
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "6:7",
+          "games_read": "1:2"
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.950348,
+          "score": [
+            6,
+            7
+          ],
+          "ocr_confidence": 0.9981,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            6,
+            7
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "6:7",
+          "games_read": "1:2"
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.939821,
+          "score": [
+            6,
+            7
+          ],
+          "ocr_confidence": 0.9974,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            6,
+            7
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "6:7",
+          "games_read": "1:2"
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.939821,
+          "score": [
+            6,
+            7
+          ],
+          "ocr_confidence": 0.9974,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.9995,
+          "point_digits": [
+            6,
+            7
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "6:7",
+          "games_read": "1:2"
+        }
+      }
+    },
+    "EHwUA8Xs5zk": {
+      "time_s": 608.37,
+      "frame_sha256_bgr": "7a7e0654c6fa6bc6e78ed46c7d74d2c2888a98b3c223c83f5e432a704759760e",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "game_wins": [
+            5,
+            7
+          ],
+          "game_wins_confidence": 0.9996,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            5,
+            7
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.922,
+          "point_digits": [
+            5,
+            7
+          ],
+          "point_digits_confidence": 0.9986,
+          "points_read": "5:7",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "EHwUA8Xs5zk-0": {
+      "time_s": 591.139,
+      "frame_sha256_bgr": "90fc5de9888295b0ff636323c0cd9eea426a460d8ac41ec74113e69891ea0d38",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "EHwUA8Xs5zk-1": {
+      "time_s": 1122.08,
+      "frame_sha256_bgr": "8e864b578fd02b29fb76fab4f5b5526f8b2ace0109875e524af28eeadcf554f3",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "W0aHdOKKg4s": {
+      "time_s": 827.57,
+      "frame_sha256_bgr": "3493483b8e264fdc2a7c5af8dbb991d36ff5ae72375b55d29f884c2118d124b8",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            7,
+            5
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9965,
+          "point_digits": [
+            7,
+            5
+          ],
+          "point_digits_confidence": 0.9999,
+          "points_read": "7:5",
+          "games_read": "1:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            7,
+            5
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9965,
+          "point_digits": [
+            7,
+            5
+          ],
+          "point_digits_confidence": 0.9999,
+          "points_read": "7:5",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "W0aHdOKKg4s-0": {
+      "time_s": 391.785,
+      "frame_sha256_bgr": "c37a654dfc55d5323b0882d8591259324be58215d2fb33deac60de80fbf8f6ed",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9993,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.9364,
+          "point_digits": [
+            3,
+            7
+          ],
+          "point_digits_confidence": 0.9995,
+          "points_read": "3:7",
+          "games_read": "1:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9991,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.9364,
+          "point_digits": [
+            3,
+            7
+          ],
+          "point_digits_confidence": 0.9995,
+          "points_read": "3:7",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "W0aHdOKKg4s-1": {
+      "time_s": 961.65,
+      "frame_sha256_bgr": "7a254a37c6e851e210e02c7925608a2743920738fd3d1911bdf573d29c2df9e0",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            1,
+            2
+          ],
+          "ocr_confidence": 0.9725,
+          "game_wins": [
+            2,
+            1
+          ],
+          "game_wins_confidence": 0.9994,
+          "point_digits": [
+            1,
+            2
+          ],
+          "point_digits_confidence": 0.9993,
+          "points_read": "1:2",
+          "games_read": "2:1"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            1,
+            2
+          ],
+          "ocr_confidence": 0.9893,
+          "game_wins": [
+            2,
+            1
+          ],
+          "game_wins_confidence": 0.9994,
+          "point_digits": [
+            1,
+            2
+          ],
+          "point_digits_confidence": 0.9933,
+          "points_read": "1:2",
+          "games_read": "2:1"
+        }
+      }
+    },
+    "iyh1vhFtRE4": {
+      "time_s": 1337.95,
+      "frame_sha256_bgr": "ff16754091dc0a9020d7d5e591c1f3203094205396d3399cb0f7a5b2c82cc8f8",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9976,
+          "game_wins": [
+            1,
+            2
+          ],
+          "game_wins_confidence": 0.5578,
+          "points_read": "3:3",
+          "games_read": null
+        }
+      }
+    },
+    "iyh1vhFtRE4-0": {
+      "time_s": 688.918,
+      "frame_sha256_bgr": "f65a947968b0a5ca14540e8cf2b6e31f2a3b312b8aad580cc8b3551c6a9adbfb",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.070109,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.070109,
+          "score": [
+            0,
+            7
+          ],
+          "ocr_confidence": 0.8754,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.303,
+          "points_read": "0:7",
+          "games_read": null
+        }
+      }
+    },
+    "iyh1vhFtRE4-1": {
+      "time_s": 1831.835,
+      "frame_sha256_bgr": "692c6d95eecdc3a6a26ca03177475a7ab017942f7df6458faab6b858f9e93bfa",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.407746,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.407746,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9752,
+          "points_read": "3:7",
+          "games_read": null
+        }
+      }
+    },
+    "iqyvRo-0tfI": {
+      "time_s": 1300.97,
+      "frame_sha256_bgr": "c68bd29ab72075119f40fbb3e0109b1aaa79bef3043ce21738739a615a718097",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.633962,
+          "score": [
+            9,
+            7
+          ],
+          "ocr_confidence": 0.999,
+          "point_digits": [
+            9,
+            7
+          ],
+          "point_digits_confidence": 0.9997,
+          "points_read": "9:7",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.633962,
+          "score": [
+            9,
+            7
+          ],
+          "ocr_confidence": 0.999,
+          "point_digits": [
+            9,
+            7
+          ],
+          "point_digits_confidence": 0.9997,
+          "points_read": "9:7",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.950348,
+          "score": [
+            9,
+            7
+          ],
+          "ocr_confidence": 0.9992,
+          "point_digits": [
+            9,
+            7
+          ],
+          "point_digits_confidence": 0.9997,
+          "points_read": "9:7",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.950348,
+          "score": [
+            9,
+            7
+          ],
+          "ocr_confidence": 0.9992,
+          "point_digits": [
+            9,
+            7
+          ],
+          "point_digits_confidence": 0.9997,
+          "points_read": "9:7",
+          "games_read": null
+        }
+      }
+    },
+    "iqyvRo-0tfI-0": {
+      "time_s": 796.225,
+      "frame_sha256_bgr": "a710afb7417eb6ae47dd0689aaa99f8c3ae6a9dde5d32d296a2a598ba6da6214",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.61708,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9992,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9984,
+          "points_read": "2:3",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.61708,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9992,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9984,
+          "points_read": "2:3",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.927309,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9992,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9984,
+          "points_read": "2:3",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.927309,
+          "score": [
+            2,
+            3
+          ],
+          "ocr_confidence": 0.9992,
+          "point_digits": [
+            2,
+            3
+          ],
+          "point_digits_confidence": 0.9984,
+          "points_read": "2:3",
+          "games_read": null
+        }
+      }
+    },
+    "iqyvRo-0tfI-1": {
+      "time_s": 2209.769,
+      "frame_sha256_bgr": "6e205c48c4b3cfa5cd28d0ac6665a12ce91ad3a0afec1fa35a3a4e0e39b84c3f",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.622244,
+          "score": [
+            10,
+            8
+          ],
+          "ocr_confidence": 0.9993,
+          "point_digits": [
+            10,
+            8
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:8",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.622244,
+          "score": [
+            10,
+            8
+          ],
+          "ocr_confidence": 0.9993,
+          "point_digits": [
+            10,
+            8
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:8",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.932473,
+          "score": [
+            10,
+            8
+          ],
+          "ocr_confidence": 0.9994,
+          "point_digits": [
+            10,
+            8
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:8",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.932473,
+          "score": [
+            10,
+            8
+          ],
+          "ocr_confidence": 0.9994,
+          "point_digits": [
+            10,
+            8
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "10:8",
+          "games_read": null
+        }
+      }
+    },
+    "IonHgwnbPus": {
+      "time_s": 2154.27,
+      "frame_sha256_bgr": "d360f5ea0af937b3c6e90925fdf4341472e44c9dad5d8ec4fa9884dd17b1157e",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.755313,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.8729,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.6945,
+          "points_read": "1:0",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.755313,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.8729,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.6945,
+          "points_read": "1:0",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.933466,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.8231,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.6945,
+          "points_read": "1:0",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.933466,
+          "score": [
+            1,
+            0
+          ],
+          "ocr_confidence": 0.8231,
+          "point_digits": [
+            1,
+            0
+          ],
+          "point_digits_confidence": 0.6945,
+          "points_read": "1:0",
+          "games_read": null
+        }
+      }
+    },
+    "IonHgwnbPus-0": {
+      "time_s": 962.217,
+      "frame_sha256_bgr": "ae615fb2c93f9daf97d43d6724a95674e82c56e94fcf7d63506c181b7b537d99",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.757498,
+          "score": [
+            8,
+            5
+          ],
+          "ocr_confidence": 0.9995,
+          "point_digits": [
+            8,
+            5
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "8:5",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.757498,
+          "score": [
+            8,
+            5
+          ],
+          "ocr_confidence": 0.9995,
+          "point_digits": [
+            8,
+            5
+          ],
+          "point_digits_confidence": 0.9996,
+          "points_read": "8:5",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.93565,
+          "score": [
+            8,
+            5
+          ],
+          "ocr_confidence": 0.9995,
+          "points_read": "8:5",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.93565,
+          "score": [
+            8,
+            5
+          ],
+          "ocr_confidence": 0.9995,
+          "points_read": "8:5",
+          "games_read": null
+        }
+      }
+    },
+    "IonHgwnbPus-1": {
+      "time_s": 3215.773,
+      "frame_sha256_bgr": "80efa4d17fdce02d7d44383233cdf44a2dcc816b0abb397893d4b82ab649e2c5",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.753525,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.999,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9989,
+          "points_read": "3:3",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.753525,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.999,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9989,
+          "points_read": "3:3",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.934062,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9989,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9989,
+          "points_read": "3:3",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.934062,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9989,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9989,
+          "points_read": "3:3",
+          "games_read": null
+        }
+      }
+    },
+    "NECm7JgWuIk": {
+      "time_s": 301.98,
+      "frame_sha256_bgr": "1eb19ba61c8cfde22fa437bdeb82ff0e27cd64ea20af20362461186e3c979dd0",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.92711,
+          "score": [
+            5,
+            7
+          ],
+          "ocr_confidence": 0.9987,
+          "points_read": "5:7",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.92711,
+          "score": [
+            5,
+            7
+          ],
+          "ocr_confidence": 0.9987,
+          "points_read": "5:7",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.906852,
+          "score": [
+            5,
+            7
+          ],
+          "ocr_confidence": 0.9987,
+          "points_read": "5:7",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.906852,
+          "score": [
+            5,
+            7
+          ],
+          "ocr_confidence": 0.9987,
+          "points_read": "5:7",
+          "games_read": null
+        }
+      }
+    },
+    "NECm7JgWuIk-0": {
+      "time_s": 1293.383,
+      "frame_sha256_bgr": "9b39e1a395f3aff6a6ba973a2b62e6ec5124670ec50803b3d8e19a9a12e4ad98",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "NECm7JgWuIk-1": {
+      "time_s": 2924.095,
+      "frame_sha256_bgr": "426ff4d3d65a55b1e2cd448f0c81a47b0a8269fce3ff06406bc1d6c9ab3bd27c",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.945382,
+          "score": [
+            11,
+            11
+          ],
+          "ocr_confidence": 0.9983,
+          "points_read": "11:11",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.945382,
+          "score": [
+            11,
+            11
+          ],
+          "ocr_confidence": 0.9983,
+          "points_read": "11:11",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.930288,
+          "score": [
+            11,
+            11
+          ],
+          "ocr_confidence": 0.9985,
+          "points_read": "11:11",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.930288,
+          "score": [
+            11,
+            11
+          ],
+          "ocr_confidence": 0.9985,
+          "points_read": "11:11",
+          "games_read": null
+        }
+      }
+    },
+    "IvyvgK22iCY": {
+      "time_s": 1443.83,
+      "frame_sha256_bgr": "ee45cd0cc960b3d0b4135c6c3b4208414d40225d4d161ae76c93243a69f99a2c",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.943992,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9987,
+          "points_read": "3:7",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.943992,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9987,
+          "points_read": "3:7",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.926912,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "3:7",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.926912,
+          "score": [
+            3,
+            7
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "3:7",
+          "games_read": null
+        }
+      }
+    },
+    "IvyvgK22iCY-0": {
+      "time_s": 752.396,
+      "frame_sha256_bgr": "290b565a8aa22361ce75e46fe2052f1abc8fafa5b65494d96a35faefca3b27a2",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.955909,
+          "score": [
+            0,
+            1
+          ],
+          "ocr_confidence": 0.9389,
+          "points_read": "0:1",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.955909,
+          "score": [
+            0,
+            1
+          ],
+          "ocr_confidence": 0.9389,
+          "points_read": "0:1",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.944786,
+          "score": [
+            0,
+            1
+          ],
+          "ocr_confidence": 0.9499,
+          "points_read": "0:1",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.944786,
+          "score": [
+            0,
+            1
+          ],
+          "ocr_confidence": 0.9499,
+          "points_read": "0:1",
+          "games_read": null
+        }
+      }
+    },
+    "IvyvgK22iCY-1": {
+      "time_s": 1724.034,
+      "frame_sha256_bgr": "08d2eeef46f30b1e5e20a729278e9ce435ac612dcffc43d084aabb1d76038c79",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.927309,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9986,
+          "points_read": "3:3",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.927309,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9986,
+          "points_read": "3:3",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.906852,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9992,
+          "points_read": "3:3",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.906852,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9992,
+          "points_read": "3:3",
+          "games_read": null
+        }
+      }
+    },
+    "z68RC6WzroA": {
+      "time_s": 1562.67,
+      "frame_sha256_bgr": "682890c8ceef1fda3c512564d80b9aa706051990c0c6bcb7b2e23cf3647250f5",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.946375,
+          "score": [
+            10,
+            7
+          ],
+          "ocr_confidence": 0.9991,
+          "points_read": "10:7",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.946375,
+          "score": [
+            10,
+            7
+          ],
+          "ocr_confidence": 0.9991,
+          "points_read": "10:7",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.925919,
+          "score": [
+            10,
+            7
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "10:7",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.925919,
+          "score": [
+            10,
+            7
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "10:7",
+          "games_read": null
+        }
+      }
+    },
+    "z68RC6WzroA-0": {
+      "time_s": 1137.025,
+      "frame_sha256_bgr": "b586fa2d7561aae289551dbce8d5f1b3bac3885bee9ee7ebb45379922fcafae5",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.024429,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.024429,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.024429,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.024429,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "z68RC6WzroA-1": {
+      "time_s": 1782.52,
+      "frame_sha256_bgr": "07cfa94b7118a9ad1e3de063edfaea42f2852d389aebe046981bbb20c5a362be",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.936246,
+          "score": [
+            4,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "4:3",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.936246,
+          "score": [
+            4,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "4:3",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.906256,
+          "score": [
+            4,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "4:3",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.906256,
+          "score": [
+            4,
+            3
+          ],
+          "ocr_confidence": 0.9993,
+          "points_read": "4:3",
+          "games_read": null
+        }
+      }
+    },
+    "GfaSz4TKlpc": {
+      "time_s": 1098.45,
+      "frame_sha256_bgr": "d0c3d6ba642f9bc2628a0bb7f7acae9c253bc98d11f92313659e1528b2cf3acc",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.990268,
+          "score": [
+            0,
+            2
+          ],
+          "ocr_confidence": 0.5692,
+          "points_read": "0:2",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.990268,
+          "score": [
+            0,
+            2
+          ],
+          "ocr_confidence": 0.5692,
+          "points_read": "0:2",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            3,
+            2
+          ],
+          "ocr_confidence": 0.9937,
+          "point_digits": [
+            3,
+            2
+          ],
+          "point_digits_confidence": 0.9995,
+          "points_read": "3:2",
+          "games_read": null
+        }
+      }
+    },
+    "GfaSz4TKlpc-0": {
+      "time_s": 1074.274,
+      "frame_sha256_bgr": "228a3bed9fcefed37cf1281e02d435349809d4661de1bb2a0d0f7b8770a4b0a0",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.000199,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.994439,
+          "score": [
+            0,
+            2
+          ],
+          "ocr_confidence": 0.6913,
+          "points_read": "0:2",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.994439,
+          "score": [
+            0,
+            2
+          ],
+          "ocr_confidence": 0.6913,
+          "points_read": "0:2",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000199,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000199,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9996,
+          "points_read": "2:2",
+          "games_read": null
+        }
+      }
+    },
+    "GfaSz4TKlpc-1": {
+      "time_s": 1460.134,
+      "frame_sha256_bgr": "89020cc5e4045724cbca0b739c5d464dafad8828dac13f7a510604259fc0274f",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.000199,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.989672,
+          "score": [
+            1,
+            2
+          ],
+          "ocr_confidence": 0.9978,
+          "points_read": "1:2",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.989672,
+          "score": [
+            1,
+            2
+          ],
+          "ocr_confidence": 0.9978,
+          "points_read": "1:2",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000397,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000397,
+          "score": [
+            0,
+            3
+          ],
+          "ocr_confidence": 0.5925,
+          "points_read": "0:3",
+          "games_read": null
+        }
+      }
+    },
+    "KCGdLksBH7s": {
+      "time_s": 2222.92,
+      "frame_sha256_bgr": "32690cb0722f27f1e34efc2a35a61b978fa37b564e8e56ab80a77944a0a01d1d",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.991261,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9995,
+          "points_read": "2:2",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.991261,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9995,
+          "points_read": "2:2",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "KCGdLksBH7s-0": {
+      "time_s": 2032.667,
+      "frame_sha256_bgr": "315e26233402264706dce4aa5e9b09b2aadeebbbe3fb8dcff5024b21909737da",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.993049,
+          "score": [
+            2,
+            1
+          ],
+          "ocr_confidence": 0.9959,
+          "points_read": "2:1",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.993049,
+          "score": [
+            2,
+            1
+          ],
+          "ocr_confidence": 0.9959,
+          "points_read": "2:1",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000397,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000397,
+          "score": [
+            4,
+            7
+          ],
+          "ocr_confidence": 0.9995,
+          "point_digits": [
+            4,
+            7
+          ],
+          "point_digits_confidence": 0.9993,
+          "points_read": "4:7",
+          "games_read": null
+        }
+      }
+    },
+    "KCGdLksBH7s-1": {
+      "time_s": 2805.198,
+      "frame_sha256_bgr": "8dab43f754814e2298e76ecb135bc3dcf2acf0f5999a28ecbe46f447b798cf1e",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.99285,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9993,
+          "point_digits": [
+            2,
+            2
+          ],
+          "point_digits_confidence": 0.9843,
+          "points_read": "2:2",
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.99285,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9993,
+          "point_digits": [
+            2,
+            2
+          ],
+          "point_digits_confidence": 0.9843,
+          "points_read": "2:2",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000397,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.000397,
+          "score": [
+            6,
+            6
+          ],
+          "ocr_confidence": 0.9985,
+          "point_digits": [
+            9,
+            9
+          ],
+          "point_digits_confidence": 0.9967,
+          "points_read": "9:9",
+          "games_read": null
+        }
+      }
+    },
+    "I5h-9DZjfM0": {
+      "time_s": 2139.03,
+      "frame_sha256_bgr": "ce6d1902c28cd00eab687c726ba29f2e3078b9f98fa9ed91250cd1e38dcaa802",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            5,
+            3
+          ],
+          "ocr_confidence": 0.9772,
+          "game_wins": [
+            0,
+            3
+          ],
+          "game_wins_confidence": 0.9012,
+          "point_digits": [
+            5,
+            3
+          ],
+          "point_digits_confidence": 0.9771,
+          "points_read": "5:3",
+          "games_read": "0:3"
+        }
+      }
+    },
+    "I5h-9DZjfM0-0": {
+      "time_s": 1693.84,
+      "frame_sha256_bgr": "ec0d9093b31620b4c7f86f452f2b80043d8a89d811b165a8c431c198f5835996",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "game_wins": [
+            0,
+            2
+          ],
+          "game_wins_confidence": 0.8952,
+          "point_digits": [
+            1,
+            6
+          ],
+          "point_digits_confidence": 0.929,
+          "points_read": "1:6",
+          "games_read": "0:2"
+        }
+      }
+    },
+    "I5h-9DZjfM0-1": {
+      "time_s": 3571.471,
+      "frame_sha256_bgr": "807f6968aac53435f4b41a47f9e0bf1e7a2558845ba7334049dfff1680c326ee",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "yH5utxpY5s8": {
+      "time_s": 1206.26,
+      "frame_sha256_bgr": "88f8e9852ba87c3e88da4ccb22ed64604964e3b06d9cd0854ac39b6005ad88ec",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.333664,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.333664,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.333664,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.928898,
+          "score": [
+            7,
+            7
+          ],
+          "ocr_confidence": 0.9981,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.8743,
+          "point_digits": [
+            7,
+            7
+          ],
+          "point_digits_confidence": 0.9824,
+          "points_read": "7:7",
+          "games_read": "0:1"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.928898,
+          "score": [
+            7,
+            7
+          ],
+          "ocr_confidence": 0.9981,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.8743,
+          "point_digits": [
+            7,
+            7
+          ],
+          "point_digits_confidence": 0.9824,
+          "points_read": "7:7",
+          "games_read": "0:1"
+        }
+      }
+    },
+    "yH5utxpY5s8-0": {
+      "time_s": 1267.484,
+      "frame_sha256_bgr": "bae869af52a8288537c25477ea64b283a8055250ac0425899f7ed914aba6695a",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.309633,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.309633,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.309633,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.932075,
+          "score": [
+            8,
+            8
+          ],
+          "ocr_confidence": 0.9996,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.8756,
+          "point_digits": [
+            8,
+            8
+          ],
+          "point_digits_confidence": 0.9729,
+          "points_read": "8:8",
+          "games_read": "0:1"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.932075,
+          "score": [
+            8,
+            8
+          ],
+          "ocr_confidence": 0.9996,
+          "game_wins": [
+            0,
+            1
+          ],
+          "game_wins_confidence": 0.8756,
+          "point_digits": [
+            8,
+            8
+          ],
+          "point_digits_confidence": 0.9729,
+          "points_read": "8:8",
+          "games_read": "0:1"
+        }
+      }
+    },
+    "yH5utxpY5s8-1": {
+      "time_s": 2791.692,
+      "frame_sha256_bgr": "b1a8ca1844db8c5d27c1467f3a4d7e35372d52e6075f9f31196835753869418b",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.314002,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.314002,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.314002,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.915194,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            2,
+            2
+          ],
+          "game_wins_confidence": 0.9999,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9717,
+          "points_read": "3:3",
+          "games_read": "2:2"
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": true,
+          "counter_fraction": 0.915194,
+          "score": [
+            3,
+            3
+          ],
+          "ocr_confidence": 0.9995,
+          "game_wins": [
+            2,
+            2
+          ],
+          "game_wins_confidence": 0.9999,
+          "point_digits": [
+            3,
+            3
+          ],
+          "point_digits_confidence": 0.9717,
+          "points_read": "3:3",
+          "games_read": "2:2"
+        }
+      }
+    },
+    "uNqHlkYpIc8": {
+      "time_s": 1344.03,
+      "frame_sha256_bgr": "8fba117c4f3b56b22cc76d7388bc00e7b1844fd2e495f0ab90a78a6bb663a5c2",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            8,
+            7
+          ],
+          "ocr_confidence": 0.9984,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9945,
+          "point_digits": [
+            8,
+            7
+          ],
+          "point_digits_confidence": 0.9429,
+          "points_read": "8:7",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "uNqHlkYpIc8-0": {
+      "time_s": 1189.508,
+      "frame_sha256_bgr": "cba34ba7bf1f00bb5cd0874f6a4a38f54dfd29a6fc40ae8d1586829b9cbe77f2",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            5,
+            4
+          ],
+          "ocr_confidence": 0.9922,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9942,
+          "point_digits": [
+            5,
+            4
+          ],
+          "point_digits_confidence": 0.9878,
+          "points_read": "5:4",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "uNqHlkYpIc8-1": {
+      "time_s": 2419.387,
+      "frame_sha256_bgr": "84bd745de29a9af2fc9f9b3c64261f109368caf32e5e81240c20ed3d99f72f6a",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            4,
+            9
+          ],
+          "ocr_confidence": 0.9935,
+          "game_wins": [
+            1,
+            3
+          ],
+          "game_wins_confidence": 0.9932,
+          "points_read": "4:9",
+          "games_read": "1:3"
+        }
+      }
+    },
+    "Sl3DMQUgMfU": {
+      "time_s": 1257.05,
+      "frame_sha256_bgr": "b170746e296f0ab448949243c113b8aa2b6dae727b32901bc8678c53fc8acab2",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.758491,
+          "score": [
+            0,
+            2
+          ],
+          "ocr_confidence": 0.6398,
+          "points_read": "0:2",
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.758491,
+          "score": [
+            0,
+            2
+          ],
+          "ocr_confidence": 0.6398,
+          "points_read": "0:2",
+          "games_read": null
+        }
+      }
+    },
+    "Sl3DMQUgMfU-0": {
+      "time_s": 573.335,
+      "frame_sha256_bgr": "a08e79c1a63ec32ac88eb33c8ae56f5d567085e92998659fcc8f08fa55d873ac",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.179543,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.179543,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.967428,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.967428,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "Sl3DMQUgMfU-1": {
+      "time_s": 1881.764,
+      "frame_sha256_bgr": "20a891903809cae0e189d83860c0ceaee9bf9422a04ae065f869419176b1ff26",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.851837,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "red",
+          "visible": true,
+          "counter_fraction": 0.851837,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.476465,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "red",
+          "visible": false,
+          "counter_fraction": 0.476465,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        }
+      }
+    },
+    "lN8uwGVbB1k": {
+      "time_s": 1169.89,
+      "frame_sha256_bgr": "b7079f48190344a8de4d2ace5cdd9fec4ffdb0894cdcbda890e796dceb982d29",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.003972,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.003972,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.003972,
+          "score": null,
+          "ocr_confidence": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.006554,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.006554,
+          "score": [
+            9,
+            5
+          ],
+          "ocr_confidence": 0.9899,
+          "game_wins": [
+            1,
+            1
+          ],
+          "game_wins_confidence": 0.9973,
+          "point_digits": [
+            9,
+            5
+          ],
+          "point_digits_confidence": 0.9744,
+          "points_read": "9:5",
+          "games_read": "1:1"
+        }
+      }
+    },
+    "lN8uwGVbB1k-0": {
+      "time_s": 370.331,
+      "frame_sha256_bgr": "17d3a23cb124e29c6cba197ffc18694c5be897af4c9f263af315e45eeaec1354",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.005561,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.005561,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.005561,
+          "score": [
+            0,
+            0
+          ],
+          "ocr_confidence": 0.6648,
+          "points_read": "0:0",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.015492,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.015492,
+          "score": [
+            7,
+            9
+          ],
+          "ocr_confidence": 0.9979,
+          "game_wins": [
+            0,
+            0
+          ],
+          "game_wins_confidence": 0.8966,
+          "point_digits": [
+            7,
+            9
+          ],
+          "point_digits_confidence": 0.8048,
+          "points_read": "7:9",
+          "games_read": "0:0"
+        }
+      }
+    },
+    "lN8uwGVbB1k-1": {
+      "time_s": 2240.45,
+      "frame_sha256_bgr": "5559dfd561a322cee3bc7f59f87227e6491a00d3fcf4a3a92a9e0051b67bd8ed",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.0,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9995,
+          "point_digits": [
+            2,
+            2
+          ],
+          "point_digits_confidence": 0.9979,
+          "points_read": "2:2",
+          "games_read": null
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.004965,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.004965,
+          "score": [
+            5,
+            9
+          ],
+          "ocr_confidence": 0.9994,
+          "point_digits": [
+            5,
+            9
+          ],
+          "point_digits_confidence": 0.7678,
+          "points_read": "5:9",
+          "games_read": null
+        }
+      }
+    },
+    "UXCBIC-J7Mk": {
+      "time_s": 675.43,
+      "frame_sha256_bgr": "9dab69f76c53095f8e0149cc2d6c2a3d773e39b3955fb07125d9070ee5a96c3a",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.011519,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.011519,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.011519,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.9975,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.9546,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.7548,
+          "points_read": "7:4",
+          "games_read": "1:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.011122,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.011122,
+          "score": [
+            7,
+            4
+          ],
+          "ocr_confidence": 0.9983,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.9546,
+          "point_digits": [
+            7,
+            4
+          ],
+          "point_digits_confidence": 0.5838,
+          "points_read": "7:4",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "UXCBIC-J7Mk-0": {
+      "time_s": 443.051,
+      "frame_sha256_bgr": "03855e7a2a58b77d914b4eb5f02a7237e51e1909b8a11e4e68fa4cc0700dc598",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.008342,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.008342,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.008342,
+          "score": [
+            1,
+            2
+          ],
+          "ocr_confidence": 0.9133,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.9178,
+          "point_digits": [
+            1,
+            2
+          ],
+          "point_digits_confidence": 0.905,
+          "points_read": "1:2",
+          "games_read": "1:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.008342,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.008342,
+          "score": [
+            1,
+            2
+          ],
+          "ocr_confidence": 0.9024,
+          "game_wins": [
+            1,
+            0
+          ],
+          "game_wins_confidence": 0.9178,
+          "point_digits": [
+            1,
+            2
+          ],
+          "point_digits_confidence": 0.9447,
+          "points_read": "1:2",
+          "games_read": "1:0"
+        }
+      }
+    },
+    "UXCBIC-J7Mk-1": {
+      "time_s": 979.366,
+      "frame_sha256_bgr": "70031389e5e35cec9c6a36aaa45a09bf580c2b884f59d877150a7d57afbb87d8",
+      "reads": {
+        "fixed": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.029196,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.029196,
+          "points_read": null,
+          "games_read": null
+        },
+        "auto_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.029196,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9996,
+          "game_wins": [
+            2,
+            0
+          ],
+          "game_wins_confidence": 0.9869,
+          "point_digits": [
+            2,
+            2
+          ],
+          "point_digits_confidence": 0.9581,
+          "points_read": "2:2",
+          "games_read": "2:0"
+        },
+        "centered": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.020258,
+          "points_read": null,
+          "games_read": null
+        },
+        "centered_ungated": {
+          "counter_color": "magenta",
+          "visible": false,
+          "counter_fraction": 0.020258,
+          "score": [
+            2,
+            2
+          ],
+          "ocr_confidence": 0.9994,
+          "game_wins": [
+            2,
+            0
+          ],
+          "game_wins_confidence": 0.9869,
+          "point_digits": [
+            2,
+            2
+          ],
+          "point_digits_confidence": 0.9804,
+          "points_read": "2:2",
+          "games_read": "2:0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 192" width="504pt" height="192pt" role="img" aria-labelledby="tt dd">
+<title id="tt">Joint score recognition on the same 45 readable frames</title>
+<desc id="dd">In a Doha example, a plausible two-number reading is the game count. Matching four aligned cells recovers both columns. The chart reports exact joint matches out of 45 natural samples.</desc>
+<rect width="504" height="192" fill="#fff"/>
+<g font-family="Times New Roman, Times, serif" font-size="10" fill="#202C32">
+<text x="8" y="16" font-size="12" font-weight="bold">A   Reading the wrong column</text>
+<text x="8" y="34">Doha final · natural sample 1 · screen order</text>
+<g text-anchor="middle"><text x="104" y="55">Games</text><text x="160" y="55">Points</text></g>
+<g stroke="#202C32" stroke-opacity=".35" fill="none"><path d="M8 62H189V121H8Z M8 91H189 M76 62V121 M132 62V121"/></g>
+<text x="14" y="80">Sun</text><text x="14" y="109">Wang</text>
+<g font-size="13" text-anchor="middle" font-weight="bold">
+<text x="104" y="81">2</text><text x="104" y="110">1</text>
+<text x="160" y="81">4</text><text x="160" y="110">7</text></g>
+<rect x="79" y="64" width="50" height="55" fill="none" stroke="#9D4527" stroke-width="1.6" stroke-dasharray="3 2"/>
+<path d="M104 119V132H8" fill="none" stroke="#9D4527"/>
+<text x="8" y="145" fill="#9D4527">Original point read   2–1</text>
+<text x="8" y="162" fill="#006A5D" font-weight="bold">Grid read   2–1 games, 4–7 points</text>
+<path d="M222 8V168" stroke="#202C32" opacity=".3"/>
+<text x="235" y="16" font-size="12" font-weight="bold">B   Both columns correct</text>
+<text x="235" y="34">Exact matches out of 45 readable natural frames</text>
+<g stroke="#202C32" stroke-width=".6" opacity=".22"><path d="M334 47V147 M397 47V147 M460 47V147"/></g>
+<g text-anchor="middle"><text x="334" y="159">0</text><text x="397" y="159">18</text><text x="460" y="159">36</text></g>
+<text x="235" y="60">Original</text><text x="235" y="80">No color gate</text><text x="235" y="100">Grid · luminance</text><text x="235" y="120">Grid · extrema</text><text x="235" y="140">Grid · combined</text>
+<g fill="#235A87"><rect x="334" y="52" width="21" height="9"/><rect x="334" y="72" width="42" height="9"/></g>
+<g fill="#006A5D"><rect x="334" y="92" width="87.5" height="9"/><rect x="334" y="112" width="115.5" height="9"/><rect x="334" y="132" width="115.5" height="9"/></g>
+<text x="361" y="60">6</text><text x="382" y="80">12</text><text x="428" y="100">25</text><text x="456" y="120">33</text><text x="456" y="140">33</text>
+<path d="M8 170H496" stroke="#202C32" opacity=".4"/>
+<text x="8" y="184" font-size="9.5">An additional 17 frames had no readable point score. None of the five methods returned points on those frames.</text>
+</g></svg>

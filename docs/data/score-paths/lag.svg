@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504pt" height="185pt" viewBox="0 0 504 185" role="img" aria-labelledby="title desc">
+<title id="title">Comparable score chains, different timing errors</title>
+<desc id="desc">Empirical cumulative distributions of the difference between the estimated event end and the annotated segment end. Calibrating the first five points improves endpoint timing but can lower interval IoU on later games.</desc>
+<rect width="504" height="185" fill="#FFFFFF"/>
+<g font-family="Times New Roman, Times, serif" font-size="9.5" fill="#202C32">
+<text x="7" y="15" font-size="11.5" font-weight="bold">A   End-time residual by scoring event</text>
+<text x="7" y="30">Matched by game and post-point score, 86 per match</text>
+<text x="266" y="15" font-size="11.5" font-weight="bold">B   Transfer from the first five points</text>
+<text x="266" y="30">Games 2–5 only · counts of one-to-one matches</text>
+<path d="M42 47H248 M42 94H248 M42 141H248 M42 47V141 M71.43 47V141" fill="none" stroke="#202C32" stroke-opacity=".35" stroke-width=".5"/>
+<g text-anchor="end"><text x="37" y="50">100%</text><text x="37" y="97">50%</text><text x="37" y="144">0%</text></g>
+<path d="M130.29 47V141" stroke="#202C32" stroke-dasharray="2 3" stroke-width=".6" fill="none"/>
+<g text-anchor="middle"><text x="42" y="154">−1</text><text x="71.43" y="154">0</text><text x="130.29" y="154">2</text><text x="189.14" y="154">4</text><text x="248" y="154">6</text>
+<text x="145" y="170">Estimated end − reference end (s)</text></g>
+<path d="M42 141 H110.57 V139.91 H114.1 V138.81 H117.63 V137.72 H118.81 V136.63 H118.81 V135.53 H118.81 V134.44 H119.99 V133.35 H119.99 V132.26 H119.99 V131.16 H120.57 V130.07 H121.16 V128.98 H123.52 V127.88 H123.52 V126.79 H125.28 V125.70 H125.28 V124.60 H125.87 V123.51 H125.87 V122.42 H125.87 V121.33 H126.46 V120.23 H126.46 V119.14 H127.64 V118.05 H129.4 V116.95 H129.99 V115.86 H130.58 V114.77 H130.58 V113.67 H130.58 V112.58 H131.76 V111.49 H132.93 V110.40 H132.93 V109.30 H133.52 V108.21 H133.52 V107.12 H134.7 V106.02 H135.29 V104.93 H135.88 V103.84 H135.88 V102.74 H136.47 V101.65 H136.47 V100.56 H136.47 V99.47 H137.05 V98.37 H137.05 V97.28 H137.05 V96.19 H138.23 V95.09 H138.82 V94.00 H138.82 V92.91 H138.82 V91.81 H138.82 V90.72 H139.41 V89.63 H139.41 V88.53 H140.59 V87.44 H141.17 V86.35 H141.17 V85.26 H141.76 V84.16 H142.35 V83.07 H142.94 V81.98 H142.94 V80.88 H143.53 V79.79 H144.12 V78.70 H144.71 V77.60 H147.06 V76.51 H147.65 V75.42 H148.83 V74.33 H148.83 V73.23 H149.41 V72.14 H150.0 V71.05 H151.77 V69.95 H151.77 V68.86 H154.12 V67.77 H155.89 V66.67 H157.07 V65.58 H162.66 V64.49 H165.89 V63.40 H205.33 V62.30 H214.16 V61.21 H242.7 V60.12 H248" stroke="#235A87" stroke-width="1.5" fill="none"/>
+<path d="M42 141 H60.83 V139.91 H70.84 V138.81 H75.25 V137.72 H77.02 V136.63 H82.91 V135.53 H84.08 V134.44 H84.67 V133.35 H84.67 V132.26 H85.26 V131.16 H85.26 V130.07 H85.26 V128.98 H85.26 V127.88 H85.26 V126.79 H85.26 V125.70 H85.85 V124.60 H87.61 V123.51 H87.61 V122.42 H88.2 V121.33 H88.2 V120.23 H88.79 V119.14 H88.79 V118.05 H88.79 V116.95 H89.38 V115.86 H89.38 V114.77 H89.97 V113.67 H90.56 V112.58 H90.56 V111.49 H91.73 V110.40 H92.32 V109.30 H92.32 V108.21 H92.32 V107.12 H92.91 V106.02 H92.91 V104.93 H93.5 V103.84 H93.5 V102.74 H93.5 V101.65 H94.09 V100.56 H94.68 V99.47 H95.27 V98.37 H95.27 V97.28 H95.85 V96.19 H96.44 V95.09 H97.03 V94.00 H97.03 V92.91 H97.03 V91.81 H97.62 V90.72 H98.8 V89.63 H98.8 V88.53 H99.97 V87.44 H99.97 V86.35 H99.97 V85.26 H100.56 V84.16 H100.56 V83.07 H101.15 V81.98 H101.74 V80.88 H102.33 V79.79 H104.09 V78.70 H104.68 V77.60 H105.86 V76.51 H106.45 V75.42 H107.04 V74.33 H107.04 V73.23 H107.63 V72.14 H107.63 V71.05 H109.98 V69.95 H109.98 V68.86 H110.57 V67.77 H111.16 V66.67 H114.1 V65.58 H114.69 V64.49 H115.28 V63.40 H116.45 V62.30 H117.63 V61.21 H117.63 V60.12 H118.22 V59.02 H119.4 V57.93 H119.4 V56.84 H122.34 V55.74 H140.0 V54.65 H148.83 V53.56 H153.53 V52.47 H175.02 V51.37 H182.37 V50.28 H243.88 V49.19 H248" stroke="#006A5D" stroke-width="1.5" fill="none"/>
+<text x="162" y="112" fill="#235A87">Budapest +2.29 s</text>
+<text x="162" y="125" fill="#006A5D">Macao +0.87 s</text>
+<path d="M257 40V176" stroke="#202C32" stroke-opacity=".3" stroke-width=".6"/>
+<g text-anchor="middle">
+<text x="383" y="52">End within 2 s</text><text x="463" y="52">tIoU ≥ 0.5</text>
+<text x="383" y="66">Before → after</text><text x="463" y="66">Before → after</text></g>
+<path d="M266 72H498 M266 124H498" stroke="#202C32" stroke-opacity=".45" stroke-width=".65"/>
+<g font-size="10">
+<text x="267" y="90" fill="#235A87">Budapest (70)</text><text x="267" y="112" fill="#006A5D">Macao (71)</text>
+<g text-anchor="middle"><text x="383" y="90">16 → 55</text><text x="463" y="90">17 → 31</text>
+<text x="383" y="112">62 → 64</text><text x="463" y="112" fill="#9D4527" font-weight="bold">42 → 33</text></g></g>
+<text x="267" y="140">Each shift uses five labeled points from game 1.</text>
+<text x="267" y="155">The same translation applies to both endpoints.</text>
+<text x="267" y="170" font-style="italic">Exploratory calibration with additional labels.</text>
+</g></svg>
