@@ -12,7 +12,7 @@ RallyMark helps table tennis players review a match one rally at a time. Jump to
 
 The research behind the player studies [Localizing Rallies in Table Tennis Broadcasts with Score-Transition Constraints](docs/paper/submission/README.md). The practical goal is to reduce time spent searching and correcting jumps while preserving the evidence players need to review their decisions.
 
-![RallyMark playing rally 3 of 15 at 00:37, with a 2–0 pre-rally score and a timeline of detected intervals](docs/assets/demo/rally-player.webp)
+![RallyMark playing rally 3 of 15 at 00:37, with a 2–0 pre-rally score and a timeline of detected intervals](docs/assets/demo/rally-player.png)
 
 *Kuai Man vs Nina Mittelham. The selected rally begins at 35.50 s and ends at 40.75 s. The frame shows the exchange at 37.18 s. The source is the WTT Champions Frankfurt 2026 broadcast.*
 

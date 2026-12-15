@@ -14,6 +14,7 @@ Read README.md for setup, handbook/architecture.md for service boundaries, and h
 ## Engineering
 
 - apps/web owns browser interactions. services/api owns sessions, media and orchestration. services/algorithm owns inference and its durable jobs. Keep service database schemas and Python dependencies separate.
+- Use PNG for screenshots in repository Markdown. This GitLab instance rewrites relative WebP references to HTML blob pages. Check rendered images after publication.
 - Keep generated contract types derived from the API. Run scripts/contracts.py after public API changes and commit the generated result.
 - Preserve task idempotency, per-task configuration snapshots and ownership checks. Algorithm execution never reads ground truth.
 - Playback navigation is a state machine. User scrubbing turns automatic skipping off; programmatic seeks do not. Cover changed transitions with focused tests.
