@@ -4,6 +4,7 @@ Read README.md for setup, handbook/architecture.md for service boundaries, and h
 
 ## Research
 
+- RallyMark names the review product. Academic titles describe the localization problem and method. Distinguish indexed footage, inference and seek latencies, and the time athletes need to complete a review at comparable accuracy. Only a timed user study can support the last claim.
 - Start from the [contribution map](docs/paper/submission/contributions.md). The paper covers the full method from broadcast to rally index. Distinguish upstream FTT and OCR, our fusion and game segmentation, experimental learned pruning, and proposed reinspection. Label earlier RallyMark variants as internal ablations. Never infer authorship from a vendor directory or claim exclusive training data without evidence.
 - Read the [paper narrative](docs/paper/submission/story.md), [research questions](docs/paper/submission/learning.md), and the [evidence audit](docs/010-learned-selection.md#从增量损失回到整段漏球) before designing a comparison. Treat all previously inspected material as development evidence for the decisions it informed.
 - Before running a new study, record the hypothesis, split by source and event, primary metric, strongest deployable comparator, cost and quality limits, failure accounting, and stopping rule. Freeze these before opening held-out labels. Record exploratory changes separately, including negative results.

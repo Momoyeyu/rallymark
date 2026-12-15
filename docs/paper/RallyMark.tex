@@ -8,7 +8,7 @@
     \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}}
 \fi
 \usepackage[colorlinks=true,allcolors=teal]{hyperref}
-\hypersetup{pdftitle={RallyMark: Score-constrained rally indexing for table tennis broadcasts}}
+\hypersetup{pdftitle={Localizing Rallies in Table Tennis Broadcasts with Score-Transition Constraints},pdfsubject={Temporal localization for match review}}
 \raggedbottom
 \makeatletter
 \def\ps@pprintTitle{%
@@ -18,10 +18,10 @@
 \makeatother
 \begin{document}
 \begin{frontmatter}
-\title{RallyMark: Score-constrained rally indexing for table tennis broadcasts}
+\title{Localizing Rallies in Table Tennis Broadcasts with Score-Transition Constraints}
 \author{RallyMark Project}
 \begin{abstract}
-Navigating a table tennis broadcast requires a start time for each rally and a way to recover plays that a detector misses. RallyMark indexes rallies on the original video timeline by combining temporal action proposals with changes in the televised scoreboard. A point increment supplies evidence for a rally ending. Changes in the game counter establish where to restart the point sequence. On six development clips with 121 annotated rallies, score-constrained fusion and parameter selection yield 113 one-to-one matches at temporal intersection over union of at least 0.5. The predictions overlap all 121 reference rallies and cover 87.86\% of annotated playing time. On three complete replays, all 12 predicted game boundaries lie inside manually verified intervals between games. Seven of the 15 correct terminal scores were inferred. These measurements distinguish recovery of a scoring event from accurate localization of the play around it.
+Players reviewing serve returns need to find the beginning of each rally without repeatedly searching through breaks and replays. We present a temporal localization method that combines action proposals with delayed score transitions. The score difference between trusted observations constrains whether an intervening fragment warrants a separate marker. Game boundaries reset these constraints. On six development clips with 121 annotated rallies, 113 predictions match a reference at temporal intersection over union of at least 0.5. The index covers 87.86\% of annotated play. All 12 game boundaries across three complete broadcasts fall within manually verified changeover intervals. These results quantify localization and coverage. Measuring the time players save requires a timed review task.
 \end{abstract}
 \begin{keyword}
 Table tennis \sep Temporal action detection \sep Scoreboard recognition \sep Video navigation
@@ -29,9 +29,9 @@ Table tennis \sep Temporal action detection \sep Scoreboard recognition \sep Vid
 \end{frontmatter}
 
 \section{Introduction}
-A viewer reviewing a serve needs the seconds leading up to the point. A scoreboard update can locate the outcome, yet it can arrive late and provides little direct evidence about when the serve began. Motion proposals can supply that evidence, but several proposals may describe a single play. Both errors matter in a player that automatically skips gaps.
+To compare good and bad returns, a player needs to revisit every serve received in a game. A late start forces a backward seek. A missing rally may go unnoticed and change the set of returns being compared. The practical goal is to reduce time spent finding the right footage while preserving the evidence needed to analyze play.
 
-RallyMark combines a pretrained temporal action detector (TAD) with an optical character recognition (OCR) pipeline for broadcast graphics. It returns ordered start and end times with score labels. The player seeks within the original recording, so a viewer can inspect a missed play by scrubbing. The method addresses two distinct ambiguities: whether a fragment between scoring events is a separate rally, and whether a drop in the point score marks a new game.
+A score update locates the outcome, yet it may arrive late and says little about when the serve began. Motion proposals can supply that evidence, but several proposals may describe one point. We combine a pretrained temporal action detector (TAD) with optical character recognition (OCR) of broadcast graphics to recover ordered intervals and score labels on the original video clock.
 
 TTNet detects short events such as bounces~\cite{ttnet}, and P$^2$ANet benchmarks dense actions~\cite{p2anet}. For rally segmentation, EventAnchor uses score transitions and scene boundaries~\cite{eventanchor}. Oba et al.\ combine score changes and visual cues~\cite{oba}. TT4D refines point clips with ball trajectories~\cite{tt4d}. In tennis, SmartTennisTV uses neighboring legal states to correct scores~\cite{smarttennis}.
 
@@ -48,7 +48,7 @@ Our approach uses the score difference between two reliable transitions to decid
 \subsection{Action and score observations}
 We use the released FTT dual-adapter detector for inference~\cite{ftt}. The publisher reports training adapters, fusion and detection layers for 35 epochs with frozen VideoMAEv2-G and V-JEPA2.1 encoders. The released development split contains 224 training, 56 validation and 63 test segments. We keep the detector weights fixed. Overlapping windows of 768 frames at stride 384 yield at most 200 rally proposals after global non-maximum suppression.
 
-The upstream package includes a seed-based grouping routine for motion proposals and a separate scoreboard reader with temporal stability checks and a fixed lookback. It also includes experimental visual start estimators. RallyMark connects both proposal streams by temporal overlap and checks the resulting groups against the game score.
+The upstream package includes a seed-based grouping routine for motion proposals and a separate scoreboard reader with temporal stability checks and a fixed lookback. It also includes experimental visual start estimators. Our method connects both proposal streams by temporal overlap and checks the resulting groups against the game score.
 
 On supported 1080p graphics, our layout calibration samples up to 12 frames in the first minute to find a consistently positioned magenta or red game-counter column. Recognition runs at two frames per second. We extend the reader to extract the digits for each player's games won and points, using RapidOCR and color-specific preprocessing. Stable states require three equal readings within three seconds. A legal increment credits one point to one player. For an ordinary update at time $t$ in a confirmed game, the OCR proposal ends at $t-0.75$~s, with a configurable lookback for the start. A missing scoreboard leaves action proposals available for navigation.
 
@@ -76,7 +76,7 @@ Six 1080p women's singles clips contain 121 manually annotated rallies and 592~s
 
 \begin{table}[t]
 \centering
-\caption{RallyMark ablations on the same six development clips. All rows use our protected fusion. The last two hold the corrected OCR and shared settings fixed and toggle the score stage. Matching uses tIoU $\geq 0.5$.}
+\caption{Internal ablations on the same six development clips. All rows use our protected fusion. The last two hold the corrected OCR and shared settings fixed and toggle the score stage. Matching uses tIoU $\geq 0.5$.}
 \label{tab:abl}
 \small\setlength{\tabcolsep}{3.2pt}
 \begin{tabular}{@{}lrrrrr@{}}
@@ -135,7 +135,16 @@ The first cut in Fig.~\ref{fig:cut} illustrates the cost of a late partition. St
 
 The seven-game replay exposed a separate failure upstream of the score rules. Its red counter used dark digits. A locator calibrated only for magenta missed all 12 opening calibration samples. With a red-column mask and a dark-digit extraction path, the final pipeline placed all six cuts inside their reference windows and directly read the 10--12 and 12--10 extended-game scores. The five- and seven-game replays produced 87 and 136 rally intervals, of which 81 and 130 respectively corresponded to distinct OCR point proposals. Agreement with the total points scored cannot detect a missed point offset by a duplicate.
 
-\section{Runtime and scope}
+\section{From localization to match review}
+
+RallyMark is the review application that implements the method. Players can move between rally starts, skip gaps and scrub back to inspect the original footage. The player leaves the recording intact and lets the athlete decide which exchanges to replay.
+
+\paragraph{Footage and review time}
+The six development clips total 41~min 55~s, with 9~min 52~s of annotated play. The union of indexed intervals spans 10~min 50~s. It includes 520.153~s inside the references and 129.975~s outside them. Another 71.847~s of annotated play fall outside the index. The difference in running time cannot be counted as time saved by an athlete.
+
+A direct test would ask players to identify all serves received in a game and record their responses. We would compare indexed navigation with manual seeking and playback speed controls on counterbalanced recordings. Task time should be interpreted alongside accuracy, missing returns and incomplete attempts. First-use timing includes video processing. Subsequent reviews can reuse the index.
+
+\paragraph{Analysis latency}
 On a single RTX 4090 D, browser-to-result time for a 260~s clip was 446.23 and 442.09~s across two serial runs. Parallel TAD and OCR with bounded decoder prefetch yielded 158.18 and 155.73~s on the same input~\cite{evidence}. TAD remained the dominant branch (136.03 and 133.21~s). On four RTX 4080 SUPER GPUs, assigning all four to one job reduced mean TAD time from 136.61 to 61.73~s across three runs per configuration. In a four-job batch trial, one GPU per job finished all jobs in 141.81~s, versus 263.09~s when all four GPUs served each job in sequence.
 
 \paragraph{Navigation latency}

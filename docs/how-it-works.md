@@ -1,6 +1,6 @@
 # RallyMark 如何从比赛转播中定位回合
 
-RallyMark 在原片上标记每个回合的起止时间。时序动作检测（TAD）提供候选区间，记分牌 OCR 提供局数、得分和计分时刻，两类证据在同一时间轴上融合。 我们设计的融合方法先在时间上连接两路证据，再用相邻得分事件判断哪些碎片属于同一球。[上游与本项目的分工](paper/submission/contributions.md)
+运动员想逐球回看接发球时，需要反复寻找发球起点。RallyMark 把每一球标在原片上，支持连播和手动回查。本文方法结合时序动作检测（TAD）和记分牌 OCR，先在时间上连接两路证据，再用相邻得分事件判断哪些碎片属于同一球。[方法来源](paper/submission/contributions.md) · [怎样验证复盘是否省时](005-playback-and-system-validation.md#运动员复盘时间)
 
 ![图一。原视频分别进入动作定位和比分识别，随后生成带局号的回合区间。](assets/how-it-works/pipeline.svg)
 

@@ -1,4 +1,6 @@
-# RallyMark technical report
+# Localizing Rallies in Table Tennis Broadcasts with Score-Transition Constraints
+
+RallyMark is the application used to demonstrate the method. The paper studies rally localization under delayed and incomplete scoreboard updates. Athlete review time is a separate outcome with a [proposed evaluation](../005-playback-and-system-validation.md#运动员复盘时间). The existing PDF and source filenames are retained for stable links.
 
 [Method contributions (中文)](submission/contributions.md) · [Paper narrative (中文)](submission/story.md) · [Conference outline (中文)](submission/README.md) · [Evaluation criteria (中文)](submission/learning.md)
 

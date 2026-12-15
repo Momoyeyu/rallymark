@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 286" width="504pt" height="286pt" role="img" aria-labelledby="title desc">
-  <title id="title">When should a rally be reviewed?</title>
+  <title id="title">Rally coverage and the ambiguity of delayed scores</title>
   <desc id="desc">A measured example from the eleventh rally of the Harimoto clip shows two hits with 4.500 and 9.298 seconds of reference coverage. In a separate schematic, two plausible alignments disagree on which action is live. Rechecking the first action could distinguish them.</desc>
   <rect width="504" height="286" fill="#FFFFFF"/>
   <g font-family="Times New Roman, Times, serif" font-size="10" fill="#202C32">
@@ -60,7 +60,7 @@
       <text x="314" y="244" fill="#006A5D" font-weight="bold">Live</text>
     </g>
     <path d="M9 258H495" stroke="#202C32" stroke-opacity=".55" stroke-width=".6"/>
-    <text x="9" y="275" fill="#235A87" font-weight="bold" font-size="11">Test</text>
-    <text x="38" y="275" font-size="10">With a fixed review budget, does checking a disputed action recover more live rallies?</text>
+    <text x="9" y="275" fill="#235A87" font-weight="bold" font-size="11">Goal</text>
+    <text x="38" y="275" font-size="10">Can a player reach the serve without searching backward or missing an exchange?</text>
   </g>
 </svg>

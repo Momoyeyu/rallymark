@@ -1,5 +1,5 @@
 <h1 align="center">RallyMark</h1>
-<p align="center"><strong>Rally-by-rally navigation for table tennis broadcasts</strong></p>
+<p align="center"><strong>Spend less time finding the serve. Review every rally at your own pace.</strong></p>
 <p align="center">
   <a href="#run-the-demo">Run the demo</a> &nbsp;·&nbsp;
   <a href="docs/how-it-works.md">Illustrated method · 算法图解</a> &nbsp;·&nbsp;
@@ -8,7 +8,9 @@
   <a href="https://www.modelscope.ai/models/momoyeyu/rallymark">Model weights</a>
 </p>
 
-RallyMark is a research demo that turns a table tennis broadcast into a rally index on the original video clock. Its player seeks to the previous or next rally in one tap, can skip the gaps automatically, and lets the viewer scrub back to a missed exchange.
+RallyMark helps table tennis players review a match one rally at a time. Jump to a serve, replay a return, or move straight to the next point. Every marker stays on the original recording, so you can scrub back whenever a start is late or a rally is missing.
+
+The research behind the player studies [Localizing Rallies in Table Tennis Broadcasts with Score-Transition Constraints](docs/paper/submission/README.md). The practical goal is to reduce time spent searching and correcting jumps while preserving the evidence players need to review their decisions.
 
 ![RallyMark playing rally 3 of 15 at 00:37, with a 2–0 pre-rally score and a timeline of detected intervals](docs/assets/demo/rally-player.webp)
 
@@ -20,7 +22,11 @@ RallyMark is a research demo that turns a table tennis broadcast into a rally in
 
 The FTT detector proposes where play takes place. A scoreboard update helps locate its end. When the games-won counter advances and the point score restarts, RallyMark looks for a break between action proposals to place the game boundary. Inside each game, the points between two reliable scoreboard readings constrain how many separate rallies could have occurred. Isolated action proposals can still recover play while the scoreboard is hidden. [Illustrated walkthrough](docs/how-it-works.md) · [Released detector and training provenance](services/algorithm/vendor/PROVENANCE.md#released-detector)
 
-## Experimental results
+## What the index covers
+
+Across six development clips totaling **41 min 55 s**, one evaluated configuration marked **10 min 50 s** of footage and covered **87.86%** of annotated rally time. About 72 seconds of annotated play fell outside the marked intervals. A timed study with athletes is needed to measure actual review time saved. [Footage breakdown and review protocol](docs/005-playback-and-system-validation.md#运动员复盘时间)
+
+## Algorithm evaluation
 
 | Question | Evaluation material | Observed result |
 | --- | --- | --- |
