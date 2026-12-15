@@ -1,6 +1,6 @@
 # RallyMark technical report
 
-The [conference submission outline (中文)](submission/README.md) covers target venues, related work, draft figures and the proposed evaluation.
+[Paper narrative (中文)](submission/story.md) · [Conference outline (中文)](submission/README.md) · [Evaluation criteria (中文)](submission/learning.md)
 
 [Read the paper](RallyMark.pdf) · [LaTeX source](RallyMark.tex) · [References](references.bib) · [Experimental evidence](../data/README.md)
 

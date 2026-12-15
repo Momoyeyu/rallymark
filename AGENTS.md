@@ -4,9 +4,9 @@ Read README.md for setup, handbook/architecture.md for service boundaries, and h
 
 ## Research
 
-- Read [research questions](docs/paper/submission/learning.md) and the [evidence audit](docs/010-learned-selection.md#从增量损失回到整段漏球) before designing a comparison. Treat all previously inspected material as development evidence for the decisions it informed.
+- Read the [paper narrative](docs/paper/submission/story.md), [research questions](docs/paper/submission/learning.md), and the [evidence audit](docs/010-learned-selection.md#从增量损失回到整段漏球) before designing a comparison. Treat all previously inspected material as development evidence for the decisions it informed.
 - Before running a new study, record the hypothesis, split by source and event, primary metric, strongest deployable comparator, cost and quality limits, failure accounting, and stopping rule. Freeze these before opening held-out labels. Record exploratory changes separately, including negative results.
-- Treat 10× as a research target. Report absolute counts and end-to-end errors alongside stage-specific gains. Preserve original inputs, code and configuration hashes, and publish a reproducible technical report under docs/ for each algorithm change.
+- Test whether end-to-end miss risk can reach 1/100 of the frozen baseline, with 1/10 as an intermediate target. Never substitute speed, cost, or stage-only gains for it. Report absolute counts and end-to-end errors alongside stage-specific gains. Preserve original inputs, code and configuration hashes, and publish a reproducible technical report under docs/ for each algorithm change.
 - Confirm the research budget with the user before starting a new experiment, including an AutoDL pilot. Start with the smallest informative ablation. Escalate resource blockers to the user before changing the experiment or increasing spend.
 
 ## Engineering
