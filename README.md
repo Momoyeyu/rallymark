@@ -24,10 +24,10 @@ The FTT detector proposes where play takes place. A scoreboard update helps loca
 
 | Question | Evaluation material | Observed result |
 | --- | --- | --- |
-| Do score constraints improve rally localization? | Six development clips, 121 manually marked rallies, one-to-one interval matching at IoU ≥ 0.5 | The protected-candidate baseline gave 111 TP / 32 FP / 10 FN. With score constraints and parameter selection, this became **113 / 8 / 8**, or **0.9339 micro-F1**. |
+| What does the score stage add to our fusion? | Six development clips, 121 marked rallies, corrected OCR and fixed shared settings, tIoU ≥ 0.5 | Our protected fusion alone gave 111 TP / 32 FP / 10 FN. Enabling score constraints gave **113 / 8 / 8** (micro-F1 **0.9339**). [Paired ablation](docs/006-score-ablation.md) |
 | Can the method separate consecutive games? | Three full broadcasts, 15 games, 12 manually checked changeover windows | **12/12** boundaries fell within their windows. All **15/15** terminal scores agreed with the reference, including seven recovered by scoring rules. |
 
-The clips and full broadcasts above informed method development. The separate 38-match catalog documents material available for further evaluation, including which matches have point-level annotations. [Interval evaluation](docs/001-rally-detection.md) · [Full-match evaluation](docs/002-multi-game.md) · [Broadcast catalog](docs/data/datasets/wtt-full-matches/README.md)
+The clips and full broadcasts above informed method development. The 38-match catalog includes the three full replays. It records sources and annotation coverage. The ablation above compares two RallyMark variants. Independent comparisons with other systems remain open. [Interval evaluation](docs/001-rally-detection.md) · [Full-match evaluation](docs/002-multi-game.md) · [Broadcast catalog](docs/data/datasets/wtt-full-matches/README.md)
 
 ## Run the demo
 
@@ -47,10 +47,11 @@ To review existing predictions on a laptop, pair a source video with its analysi
 | Resource | Contents |
 | --- | --- |
 | [Technical report](docs/paper/RallyMark.pdf) · [LaTeX source](docs/paper/) | Method, evaluation protocols, results and limitations |
+| [Method contributions](docs/paper/submission/contributions.md) · [Paper narrative](docs/paper/submission/story.md) | Upstream assets, our algorithm, internal ablations and open research questions |
 | [Experiments](docs/README.md) · [Evidence index](docs/data/README.md) | Detection and score ablations, inference latency, input encoding and playback measurements |
 | [Evaluation tools](scripts/experiments/README.md) | Replay frozen predictions, search postprocessing parameters and export review metadata |
 | [Architecture](handbook/architecture.md) · [Operations](handbook/operations.md) | React player, FastAPI business service and independently deployable GPU inference worker |
 
 ## Attribution
 
-RallyMark builds on yubodata’s FTT dual-adapter detector and scoreboard OCR release. The application adds scoreboard-based game segmentation, score-constrained rally fusion and an interactive review system. Source revisions, checkpoint fingerprints and third-party terms are documented alongside the code. [FTT release](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw) · [Provenance](services/algorithm/vendor/PROVENANCE.md) · [Apache 2.0](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+RallyMark builds on yubodata’s FTT dual-adapter detector and scoreboard OCR release. We developed cross-stream interval fusion, protection for isolated motion proposals, score-constrained fragment handling, game segmentation and an interactive review system. The learned selector is a separate experiment. Source revisions, checkpoint fingerprints and third-party terms are documented alongside the code. [FTT release](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw) · [Provenance](services/algorithm/vendor/PROVENANCE.md) · [Apache 2.0](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

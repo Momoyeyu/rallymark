@@ -8,12 +8,18 @@ RallyMark loads yubodata’s FTT dual-adapter checkpoint from ModelScope revisio
 The inference entry point checks the checkpoint format, dataset identifier,
 seed 42 and zero-based epoch index 34. [Published asset hashes](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw/resolve/6dec70ce6e949b0762b22385e62ddc491a02d3f2/SHA256_MANIFEST.json) · [Checkpoint loader](ftt/code/scripts/infer_ftt_single_video_20261110.py)
 
-The release describes a 343-segment FTT split with 224 training segments,
+The release distinguishes its 343-segment development split from the earlier 400-segment version. It lists 224 training segments,
 56 validation segments and 63 reserved for testing. The authors report
 freezing the VideoMAEv2-G and V-JEPA2.1 backbones and training internal
 adapters, fusion and hierarchical detection and relation layers. They report
 35 epochs on four A100 GPUs and approximately 1,484 seconds per epoch.
 RallyMark uses the released weights for inference. [Upstream model card](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw/resolve/6dec70ce6e949b0762b22385e62ddc491a02d3f2/README.md) · [Upstream training report](https://www.modelscope.ai/models/yubodata/ftt-dual-adapter-tad-ocr-15raw/resolve/6dec70ce6e949b0762b22385e62ddc491a02d3f2/FTT_training_report.md)
+
+## Where the joint method starts
+
+The [initial import](https://github.com/Momoyeyu/ftt-demo/tree/079a10f) preserves the upstream detector, confidence-seeded motion grouping, stable scoreboard readings, legal point filtering and fixed lookback. The release also includes experimental start refinement and local high-rate OCR near score changes. Its default CLI writes motion and scoreboard outputs separately.
+
+The experimental and application repositories share one research lineage. Joint interval fusion, ranked orphan protection, score-constrained fragment absorption, deletion and score inference were developed for this project. The files `code/postprocess_rallies.py` and `code/ftt_score_rules.py` were copied from the project's experimental repository into the vendor tree. Game partitioning and terminal recovery are in [scoreboard_games.py](../src/rallymark_algorithm/scoreboard_games.py). See the [revision and evidence map](../../../docs/paper/submission/contributions.md).
 
 ## RallyMark integration
 

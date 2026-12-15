@@ -33,7 +33,9 @@ A viewer reviewing a serve needs the seconds leading up to the point. A scoreboa
 
 RallyMark combines a pretrained temporal action detector (TAD) with an optical character recognition (OCR) pipeline for broadcast graphics. It returns ordered start and end times with score labels. The player seeks within the original recording, so a viewer can inspect a missed play by scrubbing. The method addresses two distinct ambiguities: whether a fragment between scoring events is a separate rally, and whether a drop in the point score marks a new game.
 
-Prior work includes TTNet's localization of the ball and short events such as net hits and bounces~\cite{ttnet}, and the fine-grained action labels in the P$^2$ANet broadcast benchmark~\cite{p2anet}. Rally-level indexing has a different unit of observation. Multiple strokes may comprise one point, while a camera replay may depict those strokes again without changing the score. We use the rules of scoring to constrain which intervals the player exposes as separate rallies.
+TTNet detects short events such as bounces~\cite{ttnet}, and P$^2$ANet benchmarks dense actions~\cite{p2anet}. For rally segmentation, EventAnchor uses score transitions and scene boundaries~\cite{eventanchor}. Oba et al.\ combine score changes and visual cues~\cite{oba}. TT4D refines point clips with ball trajectories~\cite{tt4d}. In tennis, SmartTennisTV uses neighboring legal states to correct scores~\cite{smarttennis}.
+
+Our approach uses the score difference between two reliable transitions to decide which visual intervals should remain separate. It joins neighboring fragments before removing unsupported markers, keeps ambiguous plays, and resets the constraints at detected game boundaries. We evaluate these decisions through paired ablations. A head-to-head comparison with prior systems on independent broadcasts remains open.
 
 \begin{figure}[tbp]
 \centering
@@ -44,9 +46,11 @@ Prior work includes TTNet's localization of the ball and short events such as ne
 
 \section{Method}
 \subsection{Action and score observations}
-RallyMark uses the rally head of the released FTT dual-adapter detector~\cite{ftt}. Its two encoders (VideoMAEv2-G and V-JEPA2.1) remain frozen during FTT training. The release trains internal adapters, fuses the resulting features, and applies hierarchical detection heads. The publisher reports 224 training segments and 56 validation segments, with 35 epochs on four A100 GPUs. Inference processes overlapping 768-frame windows with stride 384, maps proposals back to the original clock and performs global non-maximum suppression. The resulting list contains at most 200 rally candidates across the recording.
+We use the released FTT dual-adapter detector for inference~\cite{ftt}. The publisher reports training adapters, fusion and detection layers for 35 epochs with frozen VideoMAEv2-G and V-JEPA2.1 encoders. The released development split contains 224 training, 56 validation and 63 test segments. We keep the detector weights fixed. Overlapping windows of 768 frames at stride 384 yield at most 200 rally proposals after global non-maximum suppression.
 
-On supported 1080p graphics, the OCR branch samples up to 12 frames in the first minute to find a consistently positioned magenta or red game-counter column. Recognition runs at two frames per second. The pipeline extracts the digits for each player's games won and points, using RapidOCR and color-specific preprocessing. Stable states require three equal readings within three seconds. A legal increment credits one point to one player. For an ordinary update at time $t$ in a confirmed game, the OCR proposal ends at $t-0.75$~s, with a configurable lookback for the start. A missing scoreboard leaves action proposals available for navigation.
+The upstream package includes a seed-based grouping routine for motion proposals and a separate scoreboard reader with temporal stability checks and a fixed lookback. It also includes experimental visual start estimators. RallyMark connects both proposal streams by temporal overlap and checks the resulting groups against the game score.
+
+On supported 1080p graphics, our layout calibration samples up to 12 frames in the first minute to find a consistently positioned magenta or red game-counter column. Recognition runs at two frames per second. We extend the reader to extract the digits for each player's games won and points, using RapidOCR and color-specific preprocessing. Stable states require three equal readings within three seconds. A legal increment credits one point to one player. For an ordinary update at time $t$ in a confirmed game, the OCR proposal ends at $t-0.75$~s, with a configurable lookback for the start. A missing scoreboard leaves action proposals available for navigation.
 
 \subsection{Locating the game boundary}
 A candidate transition requires a one-game increase and subsequent low point scores that resume increasing. A credible terminal point reading can precede the new game counter by up to 12~s. During the interval between game completion and point-score restart, the algorithm seeks the earliest gap of at least 0.5~s outside TAD proposals with confidence at least 0.075. It falls back to the interval midpoint if no gap qualifies. Each valid cut partitions the original time axis. A TAD proposal belongs to the game containing its midpoint and is clipped to that game before fusion. Missing or inconsistent cuts trigger full-timeline fusion.
@@ -60,7 +64,11 @@ Within each game (or the full timeline on fallback), take the top $N$ action pro
 \end{equation}
 where $s_i$ and $e_i$ denote the start and end of a proposal. This also retains standalone OCR groups. Consider remaining TAD-only groups in descending confidence. Drop short groups. Accept a surviving group if it is farther than $G$ seconds from all accepted intervals or contains a proposal in the protected top $M$. Newly accepted groups participate in subsequent distance checks.
 
-A high-confidence, unambiguous OCR transition forms an anchor with a score before and after the rally. Between two consistent anchors, nearby TAD fragments may extend the anchor intervals. If the earlier post-point score equals the later pre-point score, the remaining candidates in that gap can be discarded. If the scores permit intervening points, the method preserves candidates and assigns a score only where the available evidence fixes it uniquely. Contradictions preserve uncertain plays. The games-won counter also helps resolve missing terminal scores when exactly one legal point for the winning side would end the game. Inferred scores retain their provenance. After aggregation, output intervals must have positive duration, remain ordered and lie within the media timeline. A manual seek disables automatic skipping, allowing inspection of portions with weak evidence.
+A reliable, unambiguous score transition forms an anchor. Let $p_i^+$ be the two scores after anchor $i$, and $p_j^-$ the two scores before the next anchor $j$. Within a consistent game, the number of intervening points is
+\begin{equation}
+ b_{ij}=\sum_{r=1}^2 (p_{j,r}^- - p_{i,r}^+).
+\end{equation}
+We first absorb adjacent motion fragments into the nearest eligible anchor at either end. For $b_{ij}=0$, we discard the remaining intervening markers. For $b_{ij}>0$, we keep the candidates. If their count agrees with $b_{ij}$, we fill each pre-rally score that has a unique feasible value. Contradictory readings or a reset suspend this check. The index distinguishes observed, inferred and unknown scores. Confirmed game partitions disable the whole-recording prefix and suffix pruning rules.
 
 \section{Evaluation}
 \subsection{Rally intervals on six development clips}
@@ -68,21 +76,21 @@ Six 1080p women's singles clips contain 121 manually annotated rallies and 592~s
 
 \begin{table}[t]
 \centering
-\caption{Interval detection on the six development clips. The last condition changes both the score rules and their operating parameters. Counts and F1 use tIoU $\geq 0.5$.}
+\caption{RallyMark ablations on the same six development clips. All rows use our protected fusion. The last two hold the corrected OCR and shared settings fixed and toggle the score stage. Matching uses tIoU $\geq 0.5$.}
 \label{tab:abl}
 \small\setlength{\tabcolsep}{3.2pt}
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
 Condition & TP & FP & FN & F1 & Time recall \\
 \midrule
-Protected proposals & 111 & 32 & 10 & .841 & .868 \\
-Corrected OCR & 111 & 32 & 10 & .841 & .872 \\
-Score rules + tuning & 113 & 8 & 8 & .934 & .879 \\
+Fusion + protection & 111 & 32 & 10 & .841 & .868 \\
++ OCR correction & 111 & 32 & 10 & .841 & .872 \\
++ Score constraints & 113 & 8 & 8 & .934 & .879 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-A three-stage search considered 11,653 score-filter configurations~\cite{evidence}. The selected setting retained $N=200$ candidates, protected $M=100$, and excluded unprotected groups within $G=9$~s. The minimum duration was 0.5~s, the fragment gap 1~s, and the score-confidence threshold 0.8. Correcting OCR handling of scores beyond 11 alone added scoring proposals on two clips but left the pooled event counts unchanged. The combined score rules and tuned parameters reduced unmatched predictions from 32 to eight (Table~\ref{tab:abl}). At tIoU 0.3, all 121 references were matched with zero unmatched predictions.
+We selected the operating point from 11,653 development configurations~\cite{evidence}, with $N=200$, $M=100$, $G=9$~s, minimum duration 0.5~s, fragment gap 1~s and score confidence 0.8. Table~\ref{tab:abl} reports an internal comparison. In a frozen-input replay, enabling score constraints reduced the number of markers from 143 to 121. Twelve fragments joined neighboring intervals and ten markers were removed. Two more references cleared the matching threshold. Without the prefix and suffix checks, the score stage yielded 14 unmatched predictions and eight unmatched references. At another operating point, unmatched references stayed at eight with or without score filtering.
 
 \begin{figure}[t]
 \centering
@@ -92,6 +100,9 @@ A three-stage search considered 11,653 score-filter configurations~\cite{evidenc
 \end{figure}
 
 The two metrics expose different errors (Fig.~\ref{fig:interval}). For example, the final rally in the Chen clip spans only two annotated seconds. The OCR-led interval covers both seconds, but its tIoU of 0.444 misses the event threshold. Conversely, an interval can exceed the tIoU threshold while omitting part of the serve. Clip-level event F1 therefore cannot establish how much of the play is available under automatic skipping.
+
+\paragraph{Why merge before pruning?}
+With identical corrected score readings and a 60~s edge window, both the merging and non-merging variants returned 121 markers with perfect F1 at tIoU 0.3. Yet on the eleventh rally of the Harimoto clip, the non-merging variant retained only 4.5~s of a ten-second reference. Motion evidence ended 0.9~s before the score-derived interval began. Absorbing the preceding fragment moved the start from 225.250~s to 220.452~s and retained 9.298~s. Across six clips, merging added 12.844~s of reference coverage at the cost of 6.639~s outside the annotations.
 
 \paragraph{Role of protected proposals}
 With identical calibrated OCR and no score filtering, a two-second exclusion radius without rank protection produced 37 false positives at tIoU 0.3. Increasing the radius to seven seconds reduced that count to eight but removed three rallies entirely. At the same seven-second radius, protecting the top 100 proposals restored overlap with all references and raised the false-positive count to 31. Filtering short orphans (minimum 0.5~s) reduced that count to 23. These controls isolate the tradeoff that motivates score-based pruning: proximity alone can remove genuine points.
@@ -117,9 +128,8 @@ Sun Yingsha / Wang Yidi & 7 & 6/6 & 4 & 3 \\
 
 All 12 boundaries and 15 terminal scores agreed with the references (Table~\ref{tab:games}). In the Kuai Man replay, OCR briefly returned 11--6 after a reliable 10--9 reading. Her games-won increment established a win, and only 11--9 could follow the preceding point legally. Figure~\ref{fig:cut} shows the first boundary in this replay.
 
-Only the Kuai Man replay has manually timed point updates across its three games. A predicted end could match one update at time $t$ in $[t-4.5,t+1]$~s. Game-aware predictions also had to carry the correct game index. The earlier full-timeline system found 48 of 50 updates in 51 candidates. With revised OCR and game-aware fusion, 50 of 50 matched in 53 candidates. Three remained unmatched in each run. This protocol measures scoring-event timing. The other two replays support game-boundary and terminal-score checks using their available references.
+Only the Kuai Man replay has manually timed point updates across its three games. A predicted end could match one update at time $t$ in $[t-4.5,t+1]$~s. Game-aware predictions also had to carry the correct game index. Our earlier full-timeline variant found 48 of 50 updates in 51 candidates. With revised OCR and game-aware fusion, 50 of 50 matched in 53 candidates. Three remained unmatched in each run. This protocol measures scoring-event timing. The other two replays support game-boundary and terminal-score checks using their available references.
 
-\balance
 \subsection{Failure modes}
 The first cut in Fig.~\ref{fig:cut} illustrates the cost of a late partition. Stable low point values may first appear on screen after the next serve. In a replay of the three-game output, choosing the midpoint of each transition window allocated parts of the next opening rallies to the preceding games. Selecting the earliest qualifying gap reduced 55 candidates to 53 while retaining the matches to all 50 point updates.
 
@@ -131,8 +141,46 @@ On a single RTX 4090 D, browser-to-result time for a 260~s clip was 446.23 and 4
 \paragraph{Navigation latency}
 In a desktop Chromium mobile viewport with a fixed 8~Mbps link and 80~ms latency, preloading the next rally reduced median seek wait from 1.918~s to 1.101~s across 21 seeks per condition. Maximum transfer per trial rose from 29.24 to 29.48~MB. This is a browser-level measurement on an emulated network, separate from worker inference time and from playback behavior on physical phones.
 
+\paragraph{Rule verification}
+We specified 42 input-output cases covering ambiguous scores, missing readings, game resets and fragment chains. For small states we enumerated possible scoring sequences independently of the interval implementation. These tests check whether an inferred label is forced by the stated assumptions. They cannot detect a confident but erroneous input that satisfies those assumptions. The \href{https://github.com/Momoyeyu/ftt-demo/blob/a00ceda/docs/001-score-postprocessing-correctness.md}{companion study} records the tests and the long-chain stress cases.
+
+\section{Where the score constraints fail}
+
+\paragraph{Reading the wrong column}
+A high-confidence digit can come from the wrong counter. In one Doha frame the reader reported the games won (2--2) in place of the point score (1--0) at confidence 0.9995. We tested a prototype that locates a two-by-two digit grid before reading the cells. Across 31 broadcasts we sampled 62 frames with stratified time sampling. On the 45 frames with human-readable points, joint correctness for games and points rose from 6 to 33. The prototype returned no result on the other 12. Layout development used the same broadcasts. These are frame-level results~\cite{evidence}.
+
+\paragraph{Right score, wrong time}
+On two five-game recordings from the \href{https://centralelyon.github.io/table-tennis/}{LIRIS collection}, we scaled 720p images for the OCR branch and evaluated score proposals alone. The greedy decoder produced 86 candidates per recording that could be paired by game and post-point score. Only 24 of 88 and 78 of 89 reference points, respectively, had a predicted end within two seconds of the annotated segment end. This endpoint need not coincide with the final stroke.
+
+\balance
+\paragraph{Learning when to stop pruning}
+We also studied whether a second-stage selector can preserve play when a plausible scoreboard lags behind. Let $M(S)$ denote the largest one-to-one match count between a fixed proposal set $S$ and references, requiring a single interval to cover at least half of each matched reference. On training clips we labeled proposal $i$ by
+\begin{equation}
+ y_i=M(S)-M(S\setminus\{i\}).
+\end{equation}
+We fit a logistic regression while holding out one clip and its perturbations per fold. At inference, a threshold chosen on the training folds determined the deletion count. The detector and OCR weights did not change.
+
+\begin{table}[ht]
+\centering
+\caption{Synthetic one-point lag persisting to the end of a clip. The 76 replays reuse six development clips. Misses use the half-coverage match. Residual FP use a separate tIoU threshold of 0.3.}
+\label{tab:lag}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & Deleted & Misses & Residual FP \\
+\midrule
+Keep all remaining candidates & 0 & 20 & 144 \\
+Local score rule & 203 & 75 & 7 \\
+TAD ranking, borrowed count & 149 & 28 & 7 \\
+Learned selector & 149 & 26 & 7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of 1,598 repeated reference occurrences, 20 were already unmatched before direct deletion. Ranking by motion confidence with the learned deletion count for each replay missed only two more occurrences than the learned selector, both on one clip (Table~\ref{tab:lag}). In a different stress test with four consecutive missing updates, the local rule missed 78 occurrences and the learned selector missed 81. These experiments separate deletion quantity from ranking. They do not estimate natural failure rates.
+
 \paragraph{External validity}
-The six clips informed parameter selection, and the three full replays informed rule development. Their scores describe behavior on development material. Whole-second annotations limit assessments of short intervals. Scoreboard layout, visibility and update timing vary across competitions. Extended periods without readable scores place greater weight on the globally capped action proposals. Independent broadcasts with rally start and end annotations are needed to estimate cross-event coverage.
+The six clips informed parameter selection, and the three full replays informed rule development. Their scores describe behavior on development material. Whole-second annotations limit assessments of short intervals. Scoreboard layout, visibility and update timing vary across competitions. Extended periods without readable scores place greater weight on the globally capped action proposals. An independent evaluation needs complete rally boundaries. The four-cell locator and learned selector are research prototypes, separate from the rule-based results in Sections 3 and 4.
 
 \section{Availability}
 The \href{https://github.com/Momoyeyu/rallymark}{repository} contains the application, the implementation of the score rules, and versioned experimental artifacts~\cite{evidence}. The evidence index records match identifiers, conditions, interval annotations, predicted rallies and source hashes. The accompanying 38-record broadcast catalog describes available material, including the three reference replays. The evaluation denominators above refer only to the stated annotated subsets.

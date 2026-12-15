@@ -1,6 +1,6 @@
 # RallyMark technical report
 
-[Paper narrative (中文)](submission/story.md) · [Conference outline (中文)](submission/README.md) · [Evaluation criteria (中文)](submission/learning.md)
+[Method contributions (中文)](submission/contributions.md) · [Paper narrative (中文)](submission/story.md) · [Conference outline (中文)](submission/README.md) · [Evaluation criteria (中文)](submission/learning.md)
 
 [Read the paper](RallyMark.pdf) · [LaTeX source](RallyMark.tex) · [References](references.bib) · [Experimental evidence](../data/README.md)
 

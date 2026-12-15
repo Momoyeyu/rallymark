@@ -12,7 +12,7 @@
 <text x="195" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Min. length</text>
 <text x="255" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">FP at tIoU 0.3</text>
 <text x="391" y="68" text-anchor="start" font-size="9.8" fill="#202C32" font-weight="bold">Zero-overlap rallies</text>
-<text x="9" y="89" text-anchor="start" font-size="10" fill="#202C32">Baseline</text>
+<text x="9" y="89" text-anchor="start" font-size="10" fill="#202C32">Initial fusion</text>
 <text x="119" y="89" text-anchor="middle" font-size="9.7" fill="#202C32">2 s</text>
 <text x="162" y="89" text-anchor="middle" font-size="9.7" fill="#202C32">0</text>
 <text x="214" y="89" text-anchor="middle" font-size="9.7" fill="#202C32">0 s</text>

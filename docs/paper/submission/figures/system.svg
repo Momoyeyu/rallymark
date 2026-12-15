@@ -15,13 +15,13 @@
 <path d="M94,133 L99,131 L94,129" fill="none" stroke="#006A5D" stroke-width="1" opacity="1"/>
 <rect x="103" y="36" width="126" height="52" fill="#235A87" fill-opacity="0.07" stroke="none" stroke-width="0.7"/>
 <rect x="103" y="36" width="2.3" height="52" fill="#235A87" fill-opacity="1" stroke="none" stroke-width="0.7"/>
-<text x="111" y="51" text-anchor="start" font-size="11" fill="#235A87" font-weight="bold">Motion proposals</text>
+<text x="111" y="51" text-anchor="start" font-size="11" fill="#235A87" font-weight="bold">FTT proposals</text>
 <text x="111" y="67" text-anchor="start" font-size="9.4" fill="#202C32">768-frame windows</text>
 <text x="111" y="79" text-anchor="start" font-size="9.4" fill="#202C32">384-frame stride</text>
 <rect x="103" y="108" width="126" height="52" fill="#006A5D" fill-opacity="0.07" stroke="none" stroke-width="0.7"/>
 <rect x="103" y="108" width="2.3" height="52" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
-<text x="111" y="123" text-anchor="start" font-size="11" fill="#006A5D" font-weight="bold">Score observations</text>
-<text x="111" y="139" text-anchor="start" font-size="9.4" fill="#202C32">2 samples per second</text>
+<text x="111" y="123" text-anchor="start" font-size="11" fill="#006A5D" font-weight="bold">Scoreboard OCR</text>
+<text x="111" y="139" text-anchor="start" font-size="9.4" fill="#202C32">2 Hz + layout calibration</text>
 <text x="111" y="151" text-anchor="start" font-size="9.4" fill="#202C32">Points and games won</text>
 <path d="M230,60 L242,60 L242,77 L251,77" fill="none" stroke="#235A87" stroke-width="1" opacity="1"/>
 <path d="M246,79 L251,77 L246,75" fill="none" stroke="#235A87" stroke-width="1" opacity="1"/>
@@ -29,7 +29,7 @@
 <path d="M246,114 L251,112 L246,110" fill="none" stroke="#006A5D" stroke-width="1" opacity="1"/>
 <g id="fusion">
 <rect x="255" y="53" width="123" height="83" fill="#202C32" fill-opacity="0.065" stroke="none" stroke-width="0.7"/>
-<text x="265" y="71" text-anchor="start" font-size="11" fill="#202C32" font-weight="bold">Score-aware fusion</text>
+<text x="265" y="71" text-anchor="start" font-size="11" fill="#202C32" font-weight="bold">RallyMark fusion</text>
 <text x="265" y="88" text-anchor="start" font-size="9.5" fill="#202C32">Confirm game changes.</text>
 <text x="265" y="101" text-anchor="start" font-size="9.5" fill="#202C32">Match rallies to points.</text>
 <text x="265" y="114" text-anchor="start" font-size="9.5" fill="#202C32">Retain uncertain play.</text>
