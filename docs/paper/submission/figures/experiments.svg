@@ -33,7 +33,7 @@
 <text x="16" y="201" text-anchor="start" font-size="9" fill="#202C32">Can an indexed rally be reached and played?</text>
 <rect x="257" y="178" width="2" height="27" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
 <text x="264" y="187" text-anchor="start" font-size="10" fill="#006A5D" font-weight="bold">Overall performance</text>
-<text x="264" y="201" text-anchor="start" font-size="9" fill="#202C32">Measure interval F1, coverage and extra markers.</text>
+<text x="264" y="201" text-anchor="start" font-size="9" fill="#202C32">Count missed rallies, extra jumps and replay time.</text>
 <rect x="9" y="215" width="2" height="27" fill="#006A5D" fill-opacity="1" stroke="none" stroke-width="0.7"/>
 <text x="16" y="224" text-anchor="start" font-size="10" fill="#006A5D" font-weight="bold">Ablation</text>
 <text x="16" y="238" text-anchor="start" font-size="9" fill="#202C32">Toggle one rule with the same input proposals.</text>

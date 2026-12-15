@@ -2,6 +2,15 @@
 
 Read README.md for setup, handbook/architecture.md for service boundaries, and handbook/operations.md before deployment work.
 
+## Research
+
+- Read [research questions](docs/paper/submission/learning.md) and the [evidence audit](docs/010-learned-selection.md#从增量损失回到整段漏球) before designing a comparison. Treat all previously inspected material as development evidence for the decisions it informed.
+- Before running a new study, record the hypothesis, split by source and event, primary metric, strongest deployable comparator, cost and quality limits, failure accounting, and stopping rule. Freeze these before opening held-out labels. Record exploratory changes separately, including negative results.
+- Treat 10× as a research target. Report absolute counts and end-to-end errors alongside stage-specific gains. Preserve original inputs, code and configuration hashes, and publish a reproducible technical report under docs/ for each algorithm change.
+- Confirm the research budget with the user before starting a new experiment, including an AutoDL pilot. Start with the smallest informative ablation. Escalate resource blockers to the user before changing the experiment or increasing spend.
+
+## Engineering
+
 - apps/web owns browser interactions. services/api owns sessions, media and orchestration. services/algorithm owns inference and its durable jobs. Keep service database schemas and Python dependencies separate.
 - Keep generated contract types derived from the API. Run scripts/contracts.py after public API changes and commit the generated result.
 - Preserve task idempotency, per-task configuration snapshots and ownership checks. Algorithm execution never reads ground truth.
